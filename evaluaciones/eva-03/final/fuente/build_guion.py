@@ -28,32 +28,32 @@ B = [
   'Skarlett cierra la lámina con el traspaso.', None),
  ('Lámina 1', 'Skarlett Tropan', '0:45', 'Impacto, capacitación y traspaso',
   ['Mi tramo es el final de la cadena. El informe de impacto se arma con los datos validados de Kiran y lo hace el equipo, porque rechazamos el servicio externo de pago.',
-   'Para que la empresa social se quede con Kiran, hay tres piezas: una guía breve para el soporte local, un taller en la comunidad y el traspaso operativo.',
-   'La frontera es clara: cuando el técnico atiende tickets todos los días con Kiran, eso ya no es proyecto, es operación de la empresa social.'],
+   'El primero salió el 4 de diciembre. Para que la empresa social se quedara con Kiran hubo tres piezas: una guía breve para el soporte local, un taller en tres sesiones, el 19 de noviembre y el 2 y 3 de diciembre, y el traspaso operativo del 9 de diciembre.',
+   'La frontera es clara: desde que el técnico atiende tickets todos los días con Kiran, eso ya no es proyecto, es operación de la empresa social.'],
   'Ahora, las cifras.', 'Avanzar a la lámina 2 con la flecha.'),
  ('Lámina 2', 'Skarlett Tropan', '1:30', 'Hitos, avance y calidad',
-  ['Esta lámina muestra lo que ya está medido y lo que se confirma al corte de cierre. Todas las cifras salen del tablero de indicadores, que es nuestra fuente única.',
-   'Arriba están los cuatro hitos. El de inventario, del 19 de octubre, se cumplió y la contraparte lo aceptó con 4 de 5, justo en el mínimo. [PENDIENTE EQ-01 · EQ-02] Si el equipo ya tiene el registro, aquí se dice: «el tablero del 9 de noviembre se cumplió con…» y lo mismo para el 4 y el 9 de diciembre.',
-   'Al 19 de octubre llevábamos 54,9 % de avance, 73 de 133 días-actividad, exactamente lo planificado. Y en calidad, 3 defectos por cada mil líneas cambiadas, todos menores y corregidos, sin ningún bloqueante abierto. Nuestra meta era 5 o menos.'],
-  'Ari les muestra qué significa esto en plata.', 'Señalar primero la franja de hitos y después las tarjetas de avance y calidad.'),
- ('Lámina 2', 'Ari Araya', '1:00', 'Gasto, techo y C-05',
-  ['Al 19 de octubre habíamos gastado 10.346 dólares, el 55 % de la base de 18.810, con 0 % de desviación. La contingencia de 1.890 dólares estaba intacta y la API, en cero.',
-   'Nuestra regla era simple: si la desviación pasa del 10 %, se detiene el gasto no comprometido.',
-   'El canal de asistencia, C-05, pedía subir el techo de 20.700 a 21.040 dólares. [PENDIENTE EQ-03] Aquí se dice lo que decidió el equipo: aprobado, rechazado o diferido, y con qué techo cerramos.'],
+  ['Cerramos el 9 de diciembre en fecha, en la base y sin tocar la contingencia. Todas las cifras salen del tablero de indicadores, que es nuestra fuente única.',
+   'Arriba están los cuatro hitos, y los cuatro se aceptaron en fecha. No fue perfecto: al 9 de noviembre íbamos en 76,7 % contra 78,2 % del plan, y al 4 de diciembre en 96,2 % contra 97,7 %. En los dos casos eran dos días-actividad en tareas con holgura, así que la ruta crítica no se movió. Al cierre llegamos al 100 %.',
+   'En calidad nunca pasamos la meta de 5 defectos por cada mil líneas: 3, 4, 2 y 1 en los cuatro cortes, sin ningún bloqueante abierto.'],
+  'Ari les muestra qué significa esto en plata.', 'Señalar la franja de hitos y después las tarjetas de avance y calidad. En papel kraft: pegar la tarjeta de cada corte.'),
+ ('Lámina 2', 'Ari Araya', '1:00', 'Gasto, valor ganado y C-05',
+  ['Cerramos con 18.810 dólares, exactamente la base, dentro del techo de 20.700, y la contingencia de 1.890 quedó sin usar.',
+   'En la tabla de valor ganado se ve algo que aprendimos: en los cortes intermedios el CPI estuvo en 1,01, pero no era ahorro. Era trabajo que se había corrido. Por eso hay que leerlo junto con el SPI, que estaba en 0,99 y 0,98. Cuando se completó ese trabajo, el gasto volvió a la base.',
+   'El canal de asistencia, C-05, pedía subir el techo a 21.040 dólares. En la revisión del 9 de noviembre lo diferimos a una segunda fase, porque no había capacidad para sus 13 a 22 días-persona. Por eso el techo no cambió y la API cerró en cero.'],
   'Nicolás les cuenta qué entró y qué quedó fuera.', None),
  ('Lámina 2', 'Nicolás Barra', '0:45', 'Cambios y sprints',
-  ['Recibimos seis solicitudes de cambio y todas pasaron por el registro antes de construir. La foto en el ticket se cerró y entró solo la prioridad con nota de texto. El segundo punto de acopio quedó fuera de la ventana, el servicio externo se rechazó y la priorización visual entró con la condición de no mover el 9 de noviembre.',
-   'En los sprints la meta era cumplir al menos el 80 % de lo comprometido. [PENDIENTE EQ-02] Aquí va el cumplimiento real desde Trello.'],
+  ['Recibimos seis solicitudes de cambio y todas pasaron por el registro antes de construir. Construimos la prioridad con nota de texto en el ticket y la priorización visual, que se entregó el 9 de noviembre sin mover el hito. El segundo punto de acopio quedó fuera de la ventana y el servicio externo se rechazó.',
+   'Los cuatro sprints quedaron sobre la meta de 80 %: 88, 81, 84 y 90 %. El más justo fue el segundo, porque juntó el tablero usable con la priorización visual.'],
   'Giannina cierra el balance.', None),
  ('Lámina 2', 'Giannina Guerrero', '0:30', 'Balance y áreas de éxito',
-  ['Si tuviéramos que quedarnos con tres logros, serían estos: los cambios se evaluaron antes de construir, el gasto acompañó al avance sin tocar la contingencia y la calidad quedó bajo el umbral.',
-   '[PENDIENTE EQ-01 · EQ-02 · EQ-03] Balance final en una frase, por ejemplo: «cerramos el día ___ con ___ % de avance y ___ dólares de gasto, frente a una base de 18.810».'],
+  ['En una frase: cerramos el 9 de diciembre con el 100 % del plan y 18.810 dólares, igual a la base, con los cuatro hitos aceptados en fecha.',
+   'Nos quedamos con tres logros: hitos en fecha, un gasto que nunca se adelantó al trabajo y cambios evaluados antes de construir. El riesgo que queda para una segunda fase es el técnico local.'],
   'Ahora, lo que aprendimos.', 'Avanzar a la lámina 3.'),
  ('Lámina 3', 'Skarlett Tropan', '0:40', 'Cómo hicimos la retrospectiva',
-  ['Hicimos la retrospectiva con la técnica de la estrella de mar: qué seguir haciendo, qué hacer más, qué hacer menos, qué dejar y qué empezar.',
+  ['El 7 de diciembre hicimos la retrospectiva con la técnica de la estrella de mar: qué seguir haciendo, qué hacer más, qué hacer menos, qué dejar y qué empezar.',
    'La fortaleza más clara fue el control de cambios. La debilidad, que medimos tarde la carga de cada rol: Giannina llegó a 133 % en la fase del tablero, Nicolás a 115 % en el inventario y el técnico local a casi 145 % en la de tickets. Y el procedimiento que más mejoraríamos es sincronizar Trello, Project Libre y el Excel como paso fijo al cerrar cada sprint.',
    'Cada uno les cuenta su lección.'],
-  None, 'Ajustar este texto con lo que resulte de la retrospectiva real.'),
+  None, 'PROPUESTA: el equipo valida o ajusta estos resultados en la reunión.'),
  ('Lámina 3', 'Giannina Guerrero', '0:25', 'Su recuadro', [RECUADROS['Giannina Guerrero'][0]], None, 'Texto suyo.'),
  ('Lámina 3', 'Nicolás Barra', '0:25', 'Su recuadro', [RECUADROS['Nicolás Barra'][0]], None, 'BORRADOR: Nicolás lo revisa y lo dice con sus palabras.'),
  ('Lámina 3', 'Ari Araya', '0:25', 'Su recuadro', [RECUADROS['Ari Araya'][0]], None, 'BORRADOR: Ari lo revisa y lo dice con sus palabras.'),
@@ -96,11 +96,11 @@ role = dict(TEAM)
 def html_doc():
     h = ('<section class="gcover"><h1><span class="num">Evaluación 3 · Reunión de cierre</span>Guion de la reunión de cierre de Kiran</h1>'
          '<div class="lead" style="border-left:3px solid var(--amber);padding-left:4mm;color:#33475a;margin-bottom:5mm">'
-         + md(f'Guion para decir en voz alta, lámina por lámina, con tiempos y traspasos entre los cuatro integrantes. Duración total de la exposición: {total()} más preguntas. El tiempo oficial por equipo no está informado [POR CONFIRMAR · equipo]; si es menor, se recortan primero los bloques de 0:40 y 0:45.') + '</div>')
+         + md(f'Guion para decir en voz alta, lámina por lámina, con tiempos y traspasos entre los cuatro integrantes. Duración total de la exposición: {total()} más preguntas. Si el tiempo que da el docente es menor, se recortan primero los bloques de 0:40 y 0:45.') + '</div>')
     h += TABLE(['Integrante', 'Rol', 'Tiempo', 'Dónde habla'], per_person(), 'Tabla 1. Tiempo de cada integrante.', (26, 34, 12, 28))
-    h += CALLOUT('Las frases marcadas [PENDIENTE EQ-0X] se reemplazan por la cifra real cuando el equipo resuelva la decisión. Si en la sala todavía no está resuelta, se dice tal cual: «esa cifra se confirma al corte de cierre acordado», sin improvisar números. Los recuadros de Nicolás, Ari y Skarlett son [BORRADOR] y cada uno los ajusta.', 'warn', 'Antes de ensayar.')
+    h += CALLOUT('Kiran es un proyecto ficticio: las cifras desde el 9 de noviembre son el escenario de cierre del Anexo B del informe. Se dicen tal cual, sin redondear ni cambiar. Los recuadros de Nicolás, Ari y Skarlett son [BORRADOR] y cada uno los ajusta; los resultados de la retrospectiva son [PROPUESTA] y se validan en la reunión.', 'warn', 'Antes de ensayar.')
     h += UL(['**Ritmo.** Una idea por frase. Mirar a la audiencia, no a la pantalla.', '**Pases.** Cada pase nombra a quien sigue y adelanta su tema; quien recibe parte sin repetir.',
-             '**Cifras.** Decirlas completas y con su lectura: «54,9 %, igual a lo planificado».', '**Preguntas.** Responde primero quien lidera el tema; si la pregunta va a otra persona, responde esa persona.'])
+             '**Cifras.** Decirlas completas y con su lectura: «76,7 % contra 78,2 % del plan, en tareas con holgura».', '**Preguntas.** Responde primero quien lidera el tema; si la pregunta va a otra persona, responde esa persona.'])
     h += '</section>'
     cur = None
     for lam, who, tm, title, says, pase, stage in B:
@@ -125,10 +125,10 @@ def docx_doc(path):
     d.cover(FUENTE / '../../equipo/insumos/kiran-isotipo.png', 'GUION DE LA REUNIÓN DE CIERRE', 'Reunión de cierre del proyecto Kiran',
             'Empresa social de energía solar comunitaria. Comunidad piloto, India',
             f'Guion para los cuatro integrantes · Duración {total()} más preguntas', [list(t) for t in TEAM],
-            'Equipo Kiran · versión de trabajo al 27-nov-2026')
+            'Equipo Kiran · cierre del piloto al 9-dic-2026 (escenario supuesto)')
     d.h1('Tiempos y reglas')
     d.table(['Integrante', 'Rol', 'Tiempo', 'Dónde habla'], per_person(), 'Tiempo de cada integrante.', widths=(4, 5, 2, 5))
-    d.para('Las frases marcadas [PENDIENTE EQ-0X] se reemplazan por la cifra real cuando el equipo resuelva la decisión. Si todavía no está resuelta, se dice: «esa cifra se confirma al corte de cierre acordado», sin improvisar números.')
+    d.para('Kiran es un proyecto ficticio: las cifras desde el 9 de noviembre son el escenario de cierre del Anexo B del informe. Se dicen tal cual. Los recuadros de Nicolás, Ari y Skarlett son borradores que cada uno ajusta, y los resultados de la retrospectiva son una propuesta que se valida en la reunión.')
     cur = None
     for lam, who, tm, title, says, pase, stage in B:
         if lam != cur: d.h1(lam); cur = lam

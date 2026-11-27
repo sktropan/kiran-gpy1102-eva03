@@ -2,7 +2,7 @@
 
 GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernández · Equipo Kiran.
 
-29 preguntas que podría hacer un profesor de gestión, con respuesta modelo breve y quién del equipo responde primero. Las respuestas no sustituyen el estudio del conjunto: cualquiera puede recibir cualquier pregunta. Los marcadores `[PENDIENTE EQ-0X]` se reemplazan por la cifra real cuando el equipo resuelva la decisión.
+31 preguntas que podría hacer un profesor de gestión, con respuesta modelo breve y quién del equipo responde primero. Las respuestas no sustituyen el estudio del conjunto: cualquiera puede recibir cualquier pregunta. Desde el 9 de noviembre, las cifras son el escenario de cierre del Anexo B del informe (Kiran es un proyecto ficticio).
 
 ## Alcance
 
@@ -38,33 +38,45 @@ GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernán
 
 *Responde: Ari.*
 
-**6. Si la reunión es antes del 9 de diciembre, ¿cómo pueden hablar de cierre?**
+**6. Si iban atrasados al 9 de noviembre y al 4 de diciembre, ¿cómo cumplieron los hitos en fecha?**
 
-> Lo decimos explícitamente: informamos como cumplidos los hitos que ya ocurrieron con su registro y los demás como compromiso vigente. La fecha de corte la acordó el equipo [PENDIENTE EQ-01].
+> Porque el atraso estaba en tareas con holgura, no en la ruta crítica. Al 9 de noviembre eran 2 días-actividad en los indicadores de impacto (camino C, 25 días de holgura). Al 4 de diciembre, la prueba en terreno tomó 9 días contra 8, y ese día lo cubrió el 20 % de capacidad libre del sprint; lo que quedó pendiente fue el formato final de la exportación y la guía, que no son críticos.
 
 *Responde: Giannina.*
 
+**7. ¿Las cifras posteriores al 19 de octubre son reales?**
+
+> Kiran es un proyecto ficticio del curso. Lo informado en la Evaluación 2 llega al 19 de octubre; desde ahí armamos un escenario de cierre con la regla, las metas y los valores planificados del tablero de la Evaluación 2, y cada supuesto está explicado con su fuente en el Anexo B del informe.
+
+*Responde: Skarlett.*
+
 ## Costos y techo
 
-**7. ¿Cuánto llevaban gastado y cómo saben que está bien?**
+**8. ¿Cuánto llevaban gastado y cómo saben que está bien?**
 
-> Al 19 de octubre, US$ 10.346, el 55 % de la base de US$ 18.810, con 54,9 % de avance. El gasto acompaña al trabajo hecho, con 0 % de desviación. Las cifras de cierre son [PENDIENTE EQ-02].
+> Cerramos con US$ 18.810, igual a la base y dentro del techo de US$ 20.700, sin usar la contingencia. Lo sabemos por el valor ganado: el CPI nunca bajó de 1, así que el gasto nunca se adelantó al trabajo hecho.
 
 *Responde: Ari.*
 
-**8. ¿La contingencia es 10 % o 12 %?**
+**9. ¿La contingencia es 10 % o 12 %?**
 
 > 10 %: US$ 1.890 sobre la base de US$ 18.810. La Evaluación 1 la rotuló como 12 %; lo registramos como corrección de la línea base, sin cambiar montos. De ahí sale una lección: una sola fuente por cifra.
 
 *Responde: Ari.*
 
-**9. ¿Qué hacen si el gasto se desvía?**
+**10. Su CPI fue 1,01 en dos cortes. ¿Ahorraron?**
+
+> No. Con el SPI bajo 1, un CPI sobre 1 indica que parte del trabajo estaba corrida, no que saliera más barato. El EAC del 9 de noviembre daba US$ 18.675, pero al completar ese trabajo el gasto volvió a la base: US$ 18.810. Por eso leemos los dos índices juntos.
+
+*Responde: Ari.*
+
+**11. ¿Qué hacen si el gasto se desvía?**
 
 > Si la desviación supera el 10 % del techo, se detiene el gasto no comprometido y se analiza la causa. Si la medida cambia la línea base, pasa al registro de cambios.
 
 *Responde: Ari.*
 
-**10. ¿Cuánto ahorra el canal de asistencia?**
+**12. ¿Cuánto ahorra el canal de asistencia?**
 
 > No declaramos un ahorro fijo porque no está medido. La regla es medir primero una línea base de consultas con el tablero en uso y después comparar el soporte evitado con el gasto real de nube. Si dos revisiones seguidas muestran que cuesta más de lo que ahorra, se suspende.
 
@@ -72,19 +84,19 @@ GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernán
 
 ## Cambios (C-05)
 
-**11. ¿Qué pasó con C-05?**
+**13. ¿Qué pasó con C-05?**
 
-> Pedía un canal de asistencia con preguntas frecuentes y subir el techo a US$ 21.040. Quedó condicionado a la priorización visual, al tope de API, a un corpus curado y a la autorización del financiamiento. Sin autorización no se construye. Decisión final: [PENDIENTE EQ-03].
+> Pedía un canal de asistencia con preguntas frecuentes y subir el techo a US$ 21.040. En la revisión del 9 de noviembre lo diferimos a una segunda fase: el S2 había quedado en 81 %, el técnico local venía planificado en 144,7 % y no había capacidad para 13 a 22 días-persona. Como no se construyó, el techo siguió en US$ 20.700 y la API cerró en US$ 0.
 
 *Responde: Nicolás.*
 
-**12. Explíquenme su proceso de control de cambios con un ejemplo.**
+**14. Explíquenme su proceso de control de cambios con un ejemplo.**
 
 > Identificar, evaluar en alcance, tiempo, costo, calidad y riesgo, decidir y, si se aprueba, actualizar el plan antes de construir (PMBOK 4.6). Ejemplo: la foto en el ticket (C-01) movía el modelo de datos y el almacenamiento y empujaba el 4 de diciembre; se rechazó y entró solo la prioridad con nota de texto, reemplazando una historia equivalente.
 
 *Responde: Giannina.*
 
-**13. ¿Por qué la priorización visual va antes del canal de asistencia?**
+**15. ¿Por qué la priorización visual va antes del canal de asistencia?**
 
 > Porque lo que el canal no resuelve escala a una persona, y esa persona necesita ver en la cola qué atender primero. Sin cola, el canal solo traslada el desorden.
 
@@ -92,25 +104,25 @@ GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernán
 
 ## Calidad y KPI
 
-**14. ¿Qué significa 3 defectos por cada 1.000 líneas?**
+**16. ¿Qué significa 1 defecto por cada 1.000 líneas al cierre?**
 
-> Que por cada mil líneas de código agregadas o modificadas en el periodo encontramos 3 defectos, todos menores y corregidos, sin bloqueantes. La meta es 5 o menos y cero bloqueantes; si se pasa, el periodo siguiente parte corrigiendo.
+> Que por cada mil líneas de código agregadas o modificadas en el periodo encontramos 1 defecto, sin bloqueantes. En los cuatro cortes fueron 3, 4, 2 y 1; el 4 del tablero vino de dos ajustes de usabilidad. La meta es 5 o menos y cero bloqueantes; si se pasa, el periodo siguiente parte corrigiendo.
 
 *Responde: Skarlett.*
 
-**15. ¿Cómo evitan que Trello, Project Libre y el Excel digan cosas distintas?**
+**17. ¿Cómo evitan que Trello, Project Libre y el Excel digan cosas distintas?**
 
 > Con un paso fijo al cerrar cada corte: Nicolás exporta Trello, Giannina confirma Project Libre, Ari el gasto, y yo cruzo las tres fuentes en el tablero de KPI. Si no calzan, la cifra no se publica hasta explicar la diferencia.
 
 *Responde: Skarlett.*
 
-**16. ¿Qué indicadores usan para aceptar un hito?**
+**18. ¿Qué indicadores usan para aceptar un hito?**
 
 > Puntaje de contraparte de al menos 4 de 5, atraso de hasta 3 días hábiles con causa escrita, desviación bajo 10 %, defectos bajo el umbral sin bloqueantes y sprint con al menos 80 % de lo comprometido.
 
 *Responde: Skarlett.*
 
-**17. ¿Por qué el primer hito se aceptó con 4 y no con 5?**
+**19. ¿Por qué el primer hito se aceptó con 4 y no con 5?**
 
 > Porque la contraparte evaluó el inventario validado con el mínimo de aceptación. El hito se cerró, pero con poco margen. Nuestra lectura es que en los cortes siguientes conviene validar antes con el soporte local (paquete 2.4), para no llegar justo al mínimo.
 
@@ -118,13 +130,13 @@ GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernán
 
 ## Riesgos
 
-**18. ¿Cuál fue el recurso más frágil del proyecto?**
+**20. ¿Cuál fue el recurso más frágil del proyecto?**
 
-> El técnico local, a 0,4 de jornada. En la fase de tickets e informe llegaba a 144,7 % de su capacidad. Propusimos mantener la primera sesión del taller el 19 de noviembre y mover las otras dos al 2 y 3 de diciembre, donde había holgura.
+> El técnico local, a 0,4 de jornada. En la fase de tickets e informe llegaba a 144,7 % de su capacidad. Por eso hicimos el taller en tres sesiones, el 19 de noviembre y el 2 y 3 de diciembre, y la prueba en terreno tomó un día más de lo planificado. Es el riesgo principal para una segunda fase.
 
 *Responde: Nicolás.*
 
-**19. ¿Qué pasa si en terreno no hay señal?**
+**21. ¿Qué pasa si en terreno no hay señal?**
 
 > El técnico registra sin conexión y se sincroniza por lotes cuando vuelve la red. Si esa carga falla, el inventario miente; por eso la validación con el soporte local está en el plan.
 
@@ -132,13 +144,13 @@ GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernán
 
 ## Integración
 
-**20. ¿Cómo se relacionan los componentes de Kiran con los flujos de la empresa social?**
+**22. ¿Cómo se relacionan los componentes de Kiran con los flujos de la empresa social?**
 
 > El técnico registra el estado del kit; el inventario alimenta el tablero; el soporte local prioriza y asigna tickets; los tickets cerrados alimentan el informe que la dirección envía a donantes. Kiran reemplaza flujos informales, como la lista de kits y la mensajería del soporte, pero no al técnico.
 
 *Responde: Giannina.*
 
-**21. ¿Qué procesos del PMBOK de integración aplicaron?**
+**23. ¿Qué procesos del PMBOK de integración aplicaron?**
 
 > Acta (4.1), plan y línea base (4.2), dirección del trabajo con sprints (4.3), conocimiento en el repositorio y las lecciones (4.4), monitoreo con el tablero de KPI (4.5), control integrado de cambios (4.6) y cierre (4.7).
 
@@ -146,27 +158,27 @@ GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernán
 
 ## Cierre
 
-**22. ¿Qué documentos dejan para el cierre?**
+**24. ¿Qué documentos dejan para el cierre?**
 
 > Informe final, documentación técnica (módulos, estados, pruebas), manual breve para técnico, soporte local y dirección, registro de cambios, tablero de KPI, lecciones aprendidas y acta de cierre con firmas de la dirección, la directora del proyecto y la contraparte.
 
 *Responde: Skarlett.*
 
-**23. ¿Cuál es el balance de cierre?**
+**25. ¿Cuál es el balance de cierre?**
 
-> Al 19 de octubre, todo en verde: avance y gasto según plan, hito aceptado y calidad bajo el umbral. El balance final, con los cuatro hitos y el estado de C-05, es [PENDIENTE EQ-01 · EQ-02 · EQ-03]. Áreas de éxito: control de cambios, gasto al ritmo del avance y calidad.
+> Cerramos el 9 de diciembre con el 100 % del plan y US$ 18.810, igual a la base, sin usar la contingencia, con los cuatro hitos aceptados en fecha y C-05 diferido a una segunda fase. Hubo desvíos chicos y explicados en los cortes intermedios (SPI 0,99 y 0,98). Áreas de éxito: hitos en fecha, gasto que no se adelantó al trabajo y control de cambios.
 
 *Responde: Giannina.*
 
 ## Lecciones
 
-**24. ¿Cuál es la lección más importante del equipo?**
+**26. ¿Cuál es la lección más importante del equipo?**
 
 > Medir la capacidad por rol desde la línea base. Giannina llegó a 133,3 %, Nicolás a 115,4 % y el técnico a 144,7 %. En el próximo proyecto, la matriz rol por fase se arma con la línea base y se revisa antes de aceptar cada cambio.
 
 *Responde: Skarlett.*
 
-**25. ¿Qué técnica de retrospectiva usaron y por qué?**
+**27. ¿Qué técnica de retrospectiva usaron y por qué?**
 
 > La estrella de mar, que propone el material del curso: separa lo que conviene seguir, hacer más, hacer menos, dejar y empezar. Así salen acciones y no solo quejas. Terminamos con un plan de acción con responsable.
 
@@ -174,25 +186,25 @@ GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernán
 
 ## Rol de cada uno
 
-**26. Giannina, ¿qué fue lo más difícil de dirigir?**
+**28. Giannina, ¿qué fue lo más difícil de dirigir?**
 
 > Asumir dirección y frontend sin medir la carga desde el inicio. Lo corregimos con reasignación formal y con el límite de dos trabajos en curso por persona.
 
 *Responde: Giannina.*
 
-**27. Nicolás, ¿qué habría pasado sin control de cambios en el backend?**
+**29. Nicolás, ¿qué habría pasado sin control de cambios en el backend?**
 
 > Pedidos como la foto en el ticket o el lago de datos completo habrían entrado al backlog sin capacidad, desplazando las pruebas o el primer informe.
 
 *Responde: Nicolás.*
 
-**28. Ari, ¿qué parte del gasto es de proyecto y cuál de operación?**
+**30. Ari, ¿qué parte del gasto es de proyecto y cuál de operación?**
 
 > La puesta en marcha (ambientes, despliegue, integración) cierra con el proyecto. El consumo recurrente de nube y API, y el soporte humano, pasan a la operación de la empresa social.
 
 *Responde: Ari.*
 
-**29. Skarlett, ¿cómo aseguraste la calidad de cada incremento?**
+**31. Skarlett, ¿cómo aseguraste la calidad de cada incremento?**
 
 > Con la definición de terminado: un incremento no se cerraba sin mi evidencia de prueba. Además medí la densidad de defectos en cada periodo y sincronicé el tablero de KPI antes de cada corte.
 

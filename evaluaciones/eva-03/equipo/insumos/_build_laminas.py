@@ -1,8 +1,8 @@
 """Arma equipo/laminas/index.html a partir de las láminas de Giannina.
 - Lámina 1 y 3: contenido de Giannina sin cambios de texto. Se agregan marcadores de revisión
   y se completan los espacios en blanco de la lámina 3 con borradores marcados.
-- Lámina 2: infografía de cierre (E03-L2-05), con cifras solo al 19-oct-2026 (Eva 2).
-Regla: nada posterior al 19-oct se escribe como dato; va como [PENDIENTE EQ-0X].
+- Lámina 2: infografía de cierre (E03-L2-05). Cifras al 19-oct-2026 reales (Eva 2); desde el 9-nov,
+  escenario de cierre supuesto (proyecto ficticio), igual al de final/fuente/_comun.py.
 """
 import re, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
@@ -78,6 +78,19 @@ CSS = r'''
 .person .mine.draft{font-size:15px;color:#3d4f5e}
 .person.draft{border-left:4px dashed var(--amber)}
 .revnote{margin-top:6px}
+.lowrow3{display:grid;grid-template-columns:1.12fr 1fr 1fr;gap:16px;min-height:0}
+.lowrow3 .chg{grid-template-columns:repeat(2,1fr);gap:8px}
+.lowrow3 .c{padding:8px 10px}
+.lowrow3 .c b{font-size:15px}
+.lowrow3 .c span{font-size:14px;margin-top:2px}
+.lowrow3 .succ{gap:10px}
+.evm{width:100%;border-collapse:collapse;margin-top:10px;font:500 16px/1.2 var(--font-data);color:var(--navy)}
+.evm th{font:600 13px/1 var(--font-data);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:right;padding:6px 6px;border-bottom:2px solid var(--line)}
+.evm td{text-align:right;padding:7px 6px;border-bottom:1px solid var(--line-soft)}
+.evm th:first-child,.evm td:first-child{text-align:left}
+.evm td.w{color:var(--amber-ink);font-weight:600}
+.evm tr.fin td{font-weight:700;border-bottom:0}
+.m.fin{background:#eef5f0}
 '''
 
 # ---------- Lámina 2 ----------
@@ -85,45 +98,53 @@ L2 = f'''
 <section class="slide" id="l2" data-n="2" aria-label="Lámina 2. Datos y métricas de cierre">
   <div class="frame">
     <div class="topline"><span class="section-tag">02 · Cierre</span><span class="tl-right">Datos y métricas de cierre<img src="assets/kiran-isotipo.svg" alt="" class="tl-k"></span></div>
-    <h2>Cifras de cierre: lo que ya está medido y lo que falta confirmar.</h2>
+    <h2>Cerramos en fecha, en la base y sin tocar la contingencia.</h2>
     <div class="l2">
-      <div class="cutbar">Corte informado <b class="cur">19 oct 2026</b> Corte de cierre {P('EQ-01','fecha que acuerde el equipo')}<span class="src">Fuente única: Tablero-KPI-Kiran.xlsx y registro de cambios C-01 a C-06</span></div>
+      <div class="cutbar">Cortes <b>19 oct</b><b>9 nov</b><b>4 dic</b><b class="cur">9 dic · cierre</b><span class="src">Fuente única: Tablero-KPI-Kiran.xlsx · desde el 9 nov, escenario de cierre supuesto (Anexo B)</span></div>
       <div>
         <div class="ms">
-          <div class="m done"><span class="d">19 oct 2026</span><strong>Inventario validado</strong><span class="pl">Plan: 54,9 % de avance</span><span class="st"><span class="ok-chip">Cumplido · puntaje 4 / 5</span></span></div>
-          <div class="m next"><span class="d">9 nov 2026</span><strong>Tablero operativo</strong><span class="pl">Plan: 78,2 % · US$ 14.672</span><span class="st">{P('EQ-01 · EQ-02','real y puntaje')}</span></div>
-          <div class="m next"><span class="d">4 dic 2026</span><strong>Tickets, pruebas e informe</strong><span class="pl">Plan: 97,7 % · US$ 18.434</span><span class="st">{P('EQ-01 · EQ-02','real y puntaje')}</span></div>
-          <div class="m next"><span class="d">5 al 9 dic 2026</span><strong>Cierre y traspaso</strong><span class="pl">Plan: 100 % · US$ 18.810</span><span class="st">{P('EQ-01 · EQ-02','real y puntaje')}</span></div>
+          <div class="m done"><span class="d">19 oct 2026</span><strong>Inventario validado</strong><span class="pl">Plan 54,9 % · real 54,9 %<br>US$ 10.346 · SPI 1,00 · CPI 1,00</span><span class="st"><span class="ok-chip">Cumplido · 4 / 5</span></span></div>
+          <div class="m done"><span class="d">9 nov 2026</span><strong>Tablero operativo</strong><span class="pl">Plan 78,2 % · real 76,7 %<br>US$ 14.380 · SPI 0,99 · CPI 1,01</span><span class="st"><span class="ok-chip">Cumplido en fecha · 4 / 5</span></span></div>
+          <div class="m done"><span class="d">4 dic 2026</span><strong>Tickets, pruebas e informe</strong><span class="pl">Plan 97,7 % · real 96,2 %<br>US$ 17.930 · SPI 0,98 · CPI 1,01</span><span class="st"><span class="ok-chip">Cumplido en fecha · 4 / 5</span></span></div>
+          <div class="m done fin"><span class="d">9 dic 2026</span><strong>Cierre y traspaso</strong><span class="pl">Plan 100 % · real 100 %<br>US$ 18.810 · SPI 1,00 · CPI 1,00</span><span class="st"><span class="ok-chip">Acta firmada · 5 / 5</span></span></div>
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:16px;min-height:0">
         <div class="kpis">
-          <div class="kpi core"><span class="h">{I_PCT}Avance al 19 oct</span><span class="v">54,9 %</span><span class="r">73 de 133 días-actividad, igual al plan. Lo más pesado venía después.</span><span class="u">Al cierre: {P('EQ-02')}</span></div>
-          <div class="kpi"><span class="h">{I_COIN}Gasto frente al techo</span><span class="v">US$ 10.346</span>
-            <div class="bar" title="Gasto sobre techo"><i style="width:50%"></i><span class="mk" style="left:90.87%" title="Base"></span><span class="mk t" style="left:99.6%" title="Techo"></span></div>
-            <span class="u">55 % de la base US$ 18.810 · techo US$ 20.700</span><span class="r">Desviación 0 %. Umbral de detención: 10 %.</span></div>
-          <div class="kpi"><span class="h">{I_SHIELD}Contingencia y API</span><span class="v">US$ 0<small>usados</small></span><span class="r">Contingencia de US$ 1.890 sin uso. API en US$ 0 frente a un tope de US$ 120.</span><span class="u">Al cierre: {P('EQ-02 · EQ-03')}</span></div>
-          <div class="kpi"><span class="h">{I_BUG}Calidad</span><span class="v">3<small>por 1.000 líneas</small></span><span class="r">Todos menores y corregidos. 0 bloqueantes abiertos. Meta: 5 o menos.</span><span class="u">Al cierre: {P('EQ-02')}</span></div>
+          <div class="kpi core"><span class="h">{I_PCT}Avance al cierre</span><span class="v">100 %</span><span class="r">133 de 133 días-actividad. Los atrasos de 2 días fueron en tareas con holgura.</span><span class="u">Ruta crítica sin moverse</span></div>
+          <div class="kpi"><span class="h">{I_COIN}Gasto frente al techo</span><span class="v">US$ 18.810</span>
+            <div class="bar" title="Gasto sobre techo"><i style="width:90.87%"></i><span class="mk t" style="left:99.6%" title="Techo"></span></div>
+            <span class="u">Igual a la base · techo US$ 20.700</span><span class="r">Desviación 0 %. Umbral de detención: 10 %.</span></div>
+          <div class="kpi"><span class="h">{I_SHIELD}Contingencia y API</span><span class="v">US$ 0<small>usados</small></span><span class="r">US$ 1.890 de contingencia liberados. API en US$ 0: C-05 pasó a fase 2.</span><span class="u">Techo sin subir a US$ 21.040</span></div>
+          <div class="kpi"><span class="h">{I_BUG}Calidad</span><span class="v">1<small>por 1.000 líneas</small></span><span class="r">3 → 4 → 2 → 1 en los cuatro cortes. Cero bloqueantes. Meta: 5 o menos.</span><span class="u">Sprints 88 · 81 · 84 · 90 %</span></div>
         </div>
-        <div class="lowrow">
-          <div class="card tight"><span class="kick">{I_BRANCH}Estado de los cambios</span>
-            <div class="chg">
-              <div class="c ok"><b>C-01 · prioridad y nota</b><span>Condicionada a sustituir una historia. La fotografía se cerró.</span></div>
-              <div class="c no"><b>C-02 · segundo acopio</b><span>Fuera de la ventana del piloto.</span></div>
-              <div class="c no"><b>C-03 · servicio externo</b><span>Rechazado. El informe lo hace el equipo.</span></div>
-              <div class="c ok"><b>C-04 · regla de capacidad</b><span>Vigente: bloqueo de más de 5 días se reasigna.</span></div>
-              <div class="c ok"><b>C-06 · priorización visual</b><span>Aprobada con condición, sin mover el 9 nov.</span></div>
-              <div class="c wait"><b>C-05 · canal de asistencia</b><span>Techo solicitado US$ 21.040 sin aprobar. {P('EQ-03')}</span></div>
-            </div>
-            <p class="caption" style="margin-top:10px;font-size:15px">Sprints (meta 80 %) e integridad de kits: {P('EQ-02','los carga Nicolás desde Trello')}</p>
+        <div class="lowrow3">
+          <div class="card tight"><span class="kick">{I_PCT}Valor ganado por corte (US$)</span>
+            <table class="evm"><thead><tr><th>Corte</th><th>PV</th><th>EV</th><th>AC</th><th>SPI</th><th>CPI</th></tr></thead><tbody>
+              <tr><td>19 oct</td><td>10.346</td><td>10.346</td><td>10.346</td><td>1,00</td><td>1,00</td></tr>
+              <tr><td>9 nov</td><td>14.672</td><td>14.484</td><td>14.380</td><td class="w">0,99</td><td>1,01</td></tr>
+              <tr><td>4 dic</td><td>18.434</td><td>18.058</td><td>17.930</td><td class="w">0,98</td><td>1,01</td></tr>
+              <tr class="fin"><td>9 dic</td><td>18.810</td><td>18.810</td><td>18.810</td><td>1,00</td><td>1,00</td></tr>
+            </tbody></table>
+            <p class="caption" style="margin-top:8px;font-size:14.5px">CPI 1,01 no era ahorro: era trabajo corrido. Al completarlo, el gasto volvió a la base.</p>
           </div>
-          <div class="card tight"><span class="kick">{I_STAR}Áreas de éxito al 19 oct</span>
+          <div class="card tight"><span class="kick">{I_BRANCH}Cambios al cierre</span>
+            <div class="chg">
+              <div class="c ok"><b>C-01b · prioridad y nota</b><span>Construida en S3.</span></div>
+              <div class="c ok"><b>C-06 · priorización visual</b><span>Entregada el 9 nov.</span></div>
+              <div class="c ok"><b>C-04 · regla de capacidad</b><span>Aplicada en S2.</span></div>
+              <div class="c wait"><b>C-05 · canal de asistencia</b><span>Diferido a fase 2.</span></div>
+              <div class="c no"><b>C-02 · segundo acopio</b><span>Fuera de ventana.</span></div>
+              <div class="c no"><b>C-03 · servicio externo</b><span>Rechazado.</span></div>
+            </div>
+          </div>
+          <div class="card tight"><span class="kick">{I_STAR}Áreas de éxito</span>
             <ul class="succ">
-              <li><span class="n-num sm">1</span><div><strong>Cambios antes de construir</strong><span>Seis solicitudes pasaron por el registro. Ninguna se construyó por fuera.</span></div></li>
-              <li><span class="n-num sm">2</span><div><strong>Gasto al ritmo del avance</strong><span>55 % del gasto con 54,9 % del trabajo, sin tocar la contingencia.</span></div></li>
-              <li><span class="n-num sm">3</span><div><strong>Calidad bajo el umbral</strong><span>3 defectos por 1.000 líneas y ningún bloqueante abierto.</span></div></li>
+              <li><span class="n-num sm">1</span><div><strong>Cuatro hitos en fecha</strong><span>Ningún corte reabierto.</span></div></li>
+              <li><span class="n-num sm">2</span><div><strong>Gasto detrás del trabajo</strong><span>CPI ≥ 1 en cada corte.</span></div></li>
+              <li><span class="n-num sm">3</span><div><strong>Cambios antes de construir</strong><span>Seis fichas, nada por fuera.</span></div></li>
             </ul>
-            <div class="balance"><b>Balance de cierre.</b> Se escribe cuando el equipo acuerde el corte, las cifras y el estado de C-05. {P('EQ-01 · EQ-02 · EQ-03')}</div>
+            <div class="balance"><b>Riesgo que queda.</b> El técnico local, planificado en 144,7 %. Una fase 2 parte por ahí.</div>
           </div>
         </div>
       </div>
@@ -134,16 +155,16 @@ L2 = f'''
 '''
 
 # ---------- Lámina 3: completar espacios en blanco ----------
-DT = '<span class="draft-tag">Borrador para la retrospectiva · validan los cuatro (E03-L3-01)</span>'
+DT = '<span class="draft-tag">Propuesta de la retro del 7 dic · se valida en la reunión</span>'
 COLS = {
  'Lo que el equipo hizo bien y conviene repetir.': [
    'Evaluamos cada solicitud (C-01 a C-06) en alcance, tiempo, costo y calidad antes de construir.',
    'Reglas de control con umbral y acción escritos: 3 días de atraso, 10 % de desviación, puntaje 4 / 5, 5 defectos por 1.000 líneas.',
-   'Al 19 oct, gasto conforme al avance (0 % de desviación) y contingencia intacta.'],
+   'Cuatro hitos en fecha y cierre en la base, con la contingencia intacta.'],
  'Lo que nos costó o nos frenó durante la gestión.': [
    'Medimos la carga por rol tarde: Giannina 133,3 %, Nicolás 115,4 % y técnico local 144,7 % en su fase.',
    'Una misma cifra con dos rótulos: la contingencia figuró como 12 % y es 10 % de la base.',
-   'El primer hito se aceptó justo en el mínimo, con 4 / 5.'],
+   'Leímos el CPI de 1,01 como ahorro cuando era trabajo corrido; faltó mirarlo junto con el SPI.'],
  'Qué cambiaríamos en un próximo proyecto y cómo.': [
    'Armar la matriz de carga por rol junto con la línea base y revisarla antes de aceptar cada cambio.',
    'Sincronizar Trello, Project Libre y Excel como paso fijo del cierre de sprint, con responsable y fecha.',
@@ -151,8 +172,8 @@ COLS = {
 }
 PEOPLE = {
  'Nicolás Barra': 'Sostuve el inventario con 115,4 % de carga sin mover la ruta crítica, pero lo vimos cuando ya estaba encima. En el próximo proyecto estimo cada cambio técnico, como C-05, antes de que entre al backlog y reviso la carga del sprint antes de comprometer historias.',
- 'Skarlett Tropan': 'Medir la calidad con un umbral fijo, 5 defectos por 1.000 líneas y cero bloqueantes, nos dejó cerrar el primer corte con evidencia y no con opinión. En el próximo proyecto dejo la sincronización de Trello con el Excel como paso fijo de cada sprint y saco el informe de impacto de esa misma fuente.',
- 'Ari Araya': 'Registrar el gasto cada quincena y tener escrita la regla de detener el gasto no comprometido sobre 10 % nos dejó en 0 % de desviación al 19 de octubre. En el próximo proyecto fijo el tope de API y la lectura de consumo antes de habilitar cualquier servicio de nube.',
+ 'Skarlett Tropan': 'Medir la calidad con un umbral fijo, 5 defectos por 1.000 líneas y cero bloqueantes, nos dejó cerrar cada corte con evidencia y no con opinión. En el próximo proyecto dejo la sincronización de Trello con el Excel como paso fijo de cada sprint y saco el informe de impacto de esa misma fuente.',
+ 'Ari Araya': 'Registrar el gasto cada quincena y tener escrita la regla de detención sobre 10 % nos dejó cerrar en la base, sin tocar la contingencia. Aprendí que un CPI sobre 1 con el trabajo atrasado no es ahorro. En el próximo proyecto fijo el tope de API y la lectura de consumo antes de habilitar cualquier servicio de nube.',
 }
 
 def build():
@@ -164,22 +185,7 @@ def build():
     marker = '<section class="slide" id="l3"'
     assert marker in h
     h = h.replace(marker, L2 + '\n' + marker, 1)
-    # L1: nota de revisión en el pie, sin tocar el texto de Giannina
-    cap1 = 'Los números corresponden a las cuentas de la EDT del plan.</p>'
-    assert cap1 in h
-    h = h.replace(cap1, 'Los números corresponden a las cuentas de la EDT del plan. ' +
-                  P('EQ-01', 'los hitos posteriores al 19 oct se marcan como cumplidos solo con el corte acordado') + '</p>', 1)
-    # L3 resultados: marcador junto a cifras posteriores al 19 oct
-    for s in ['Del inventario del 19 de octubre al cierre del 9 de diciembre.</span>',
-              '100 % del plan con US$ 18.810, igual a la base y sin desviación.</span>',
-              'El canal de asistencia pasó a segunda fase.</span>']:
-        assert s in h, s
-    h = h.replace('Del inventario del 19 de octubre al cierre del 9 de diciembre.</span>',
-                  'Del inventario del 19 de octubre al cierre del 9 de diciembre.</span><span class="revnote">' + P('EQ-01') + '</span>', 1)
-    h = h.replace('100 % del plan con US$ 18.810, igual a la base y sin desviación.</span>',
-                  '100 % del plan con US$ 18.810, igual a la base y sin desviación.</span><span class="revnote">' + P('EQ-02') + '</span>', 1)
-    h = h.replace('El canal de asistencia pasó a segunda fase.</span>',
-                  'El canal de asistencia pasó a segunda fase.</span><span class="revnote">' + P('EQ-03') + '</span>', 1)
+    # L1 y L3 de Giannina: sin cambios (sus cifras de cierre coinciden con el escenario).
     # L3 columnas
     for guide, items in COLS.items():
         old = f'<p class="guide">{guide}</p><div class="write"></div>'

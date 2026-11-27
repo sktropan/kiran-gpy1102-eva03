@@ -1,57 +1,49 @@
 # Autorrevisión de la entrega final · Eva 3 · Kiran
 
-Revisé la entrega tres veces, cada vez desde un rol distinto: estudiante de informática, diseñadora y profesor de gestión. Este archivo deja registro de lo que se vio y de lo que se corrigió. La pauta oficial de la Eva 3 no está en el repo (`pericles/pendientes.md` lo confirma), así que el rol docente evalúa con los indicadores IL3.1 a IL3.4 de la Unidad 3 y los ítems del `BACKLOG.md`, con la misma escala de niveles que usaba la pauta de la Eva 2.
+Revisión en tres roles: estudiante de informática, diseñadora y profesor de gestión. La pauta oficial de la Eva 3 no está en el repo ni en el material del curso descargado, así que el rol docente evalúa con los indicadores IL3.1 a IL3.4 de la Unidad 3 y los ítems de `BACKLOG.md`, con la escala de niveles de la pauta de la Eva 2.
+
+**Cambio de esta versión (27-nov-2026).** Kiran es un proyecto ficticio, así que los marcadores PENDIENTE y POR CONFIRMAR se reemplazaron por un escenario de cierre supuesto, construido con la Evaluación 2 y alineado con el material de Giannina (detalle en el Anexo B del documento).
 
 ## a) Estudiante de informática · coherencia técnica
 
 | Revisión | Resultado |
 |---|---|
-| Flujo de datos de la lámina 1 frente al capítulo 2 y al manual | Es la misma cadena en las tres piezas: terreno → inventario → tablero → tickets → impacto → traspaso. El ejemplo del kit en falla se repite igual. |
-| Estados del kit | Se usan los mismos estados en el capítulo 3, el manual y las respuestas. C-06 solo cambia la visualización, no los estados. |
-| C-05 (canal de asistencia) | No aparece como algo construido. Queda como cambio en evaluación, con su costo estimado (US$ 200–340) y con el techo pendiente en EQ-03. |
-| Stack tecnológico | No se inventó. Queda como `[POR CONFIRMAR · Nicolás y Ari]` en el capítulo 3. |
-| Cifras | Las comparé con el Tablero-KPI y el informe de la Eva 2: 54,9 % (73/133), US$ 10.346, contingencia de 10 % (US$ 1.890), PERT 5/7/13 → 7,67 → 8 d, ruta crítica de 63 d. |
-| Hitos | La Eva 1 tenía un hito "tickets en terreno · 1-dic". La Eva 2 lo consolidó en "tickets, pruebas y primer informe · 4-dic". Se usó la versión de la Eva 2, que es la línea base vigente. Conviene saberlo por si el docente lo pregunta. |
-| Ajuste hecho | En la pregunta "¿por qué 4 de 5?" se quitó una interpretación que no tenía respaldo ("nos dijo que necesitaba más validación"). La reemplacé por una lectura prudente: el hito se cumplió con poco margen y conviene validar antes con el soporte local. |
-| Ajuste hecho | Capacidad del técnico local: el dato es 144,7 % y en el guion se dice "casi 145 %", para no presentar un redondeo como cifra exacta. |
-| Ajuste hecho | Respuesta 3 de Giannina en el Anexo A: estaba escrita en tercera persona dentro de una respuesta en primera persona. Quedó en primera persona. |
+| Valor ganado | PV del Tablero-KPI (base × avance plan en % entero). EV con la misma regla sobre el avance real; AC del Excel. SPI y CPI recalculados: 0,99 / 1,01 al 9-nov; 0,98 / 1,01 al 4-dic; 1,00 / 1,00 al cierre. |
+| Ruta crítica | Los atrasos van en tareas con holgura: camino C (5.1–5.2) al 9-nov; 5.3 y 7.1 al 4-dic. La prueba 4.4, que es crítica, tomó 9 días dentro del PERT 5 / 7 / 13 y se cubrió con el 20 % de capacidad libre del S4, como dice la capa Scrum de la Eva 1. Por eso los hitos se cumplen en fecha. |
+| CPI sobre 1 con SPI bajo 1 | Se explica como trabajo corrido, no ahorro. El EAC del 9-nov (US$ 18.675) subestima el cierre (US$ 18.810), y eso se usa como lección. |
+| C-05 | Diferido en la revisión del 9-nov por la regla de viabilidad de la Eva 2 (capacidad, hitos, financiamiento). No aparece como construido; la API queda en US$ 0 y el techo en US$ 20.700. |
+| Estados del kit y cambios | C-01b y C-06 implementados sin tocar los estados. C-04 se aplica en S2, de forma coherente con la sobrecarga de Giannina (133,3 %). |
+| Tecnología | Google Cloud con ambientes de pruebas y piloto, según la Eva 2 (§3.4 e insumo de C-05). Queda declarado como supuesto S-10. |
+| Cifras cruzadas | Revisé por script que avance, PV, EV, AC, SPI y CPI son iguales en el documento, el deck, el guion, las preguntas, el informe del equipo y la parte de Skarlett. |
 
 ## b) Diseñadora · jerarquía, legibilidad y consistencia
 
 | Revisión | Resultado |
 |---|---|
-| Sistema visual | Las cuatro piezas usan la paleta Kiran (navy #10263d, ámbar #e59a24, papel), Montserrat e IBM Plex con fuentes locales, el isotipo K y el mismo encabezado y pie. |
-| Marcadores | Se ven igual en todas las piezas: ámbar para *Pendiente EQ*, borde punteado para *Borrador* y gris para *Por confirmar*. |
-| Corrección | El marcador en la barra de corte de la lámina 2 heredaba la caja de `.cutbar b` y salía con doble borde. Se le quitó esa herencia. |
-| Corrección | Los marcadores se cortaban a mitad de línea en tablas y preguntas, con el punto separado del texto. Ahora usan `inline-block` y bajan completos a la línea siguiente. |
-| Corrección | El índice ocupaba 2 páginas; se compactó en una. La última página tenía una sola referencia huérfana; se ajustó el tamaño de las referencias y el documento quedó en 25 páginas. |
-| Corrección | Logo de la portada agrandado a 380 px. En la lámina de cierre se bajó el bloque de preguntas para que no quedara vacía la mitad inferior. Los números de los círculos de "áreas de éxito" vuelven a verse. |
-| Corrección | En el Anexo A, el título y el marcador de cada integrante quedaron separados, para que el `**` no rompa el estilo. |
-| Revisión a ojo | Revisé los 5 PNG de 1920×1080 y no hay texto cortado ni desbordado. Revisé todas las páginas del PDF en miniatura y a 75 dpi las páginas con tablas: no hay celdas desbordadas. |
-| Observación aceptada | Algunos capítulos terminan con espacio libre porque cada capítulo parte en página nueva. Es intencional, para que se lea mejor. |
+| Lámina 2 rehecha | Título con el balance. Franja de cuatro hitos ya cumplidos con plan, real, SPI y CPI. Cuatro KPI. Una fila inferior con tabla de valor ganado, cambios al cierre y áreas de éxito. Los índices bajo 1 van en ámbar. Revisé el PNG de 1920×1080 y no hay texto cortado. |
+| Lámina 3 | Las columnas dicen «Propuesta de la retro del 7 dic · se valida en la reunión». Los recuadros de los demás siguen en borrador punteado. |
+| Documento | Nueva tabla numérica alineada a la derecha, con cifras tabulares y la fila de cierre en negrita. La tabla larga de supuestos puede cortarse entre páginas, porque antes dejaba una página en blanco. El índice sigue en una página. |
+| Marcadores | Ya no hay píldoras ámbar de pendiente. Solo quedan borrador, propuesta y la fecha del ensayo. |
+| Sistema visual | Paleta Kiran, Montserrat e IBM Plex locales, isotipo K, encabezado y pie iguales en las cuatro piezas. |
 
 ## c) Profesor de gestión · evaluación estimada
 
-Escala de 1 a 7. La columna "Hoy" evalúa la entrega tal como está. La columna "Con pendientes resueltos" supone que el equipo llenó los marcadores EQ, hizo la retrospectiva y ensayó.
+| Criterio (fuente) | Evidencia en la entrega | Nota estimada |
+|---|---|---|
+| Integración del proyecto · IL3.1, lámina 1 | Mapa de integración, PMBOK 4.1–4.7 con evidencia, dependencias, requisitos (compatibilidad, interoperabilidad, escalabilidad) y riesgos | 6,7 |
+| Datos y métricas de cierre · lámina 2 | Hitos con plan y real, valor ganado (PV, EV, AC, SV, CV, SPI, CPI), desvíos con causa, cierre financiero, sprints, calidad y cambios | 6,7 |
+| Retrospectiva y lecciones · IL3.2, lámina 3 | Estrella de mar, resultados, plan de acción con responsable y cuatro recuadros. Sigue siendo una propuesta hasta validarla. | 6,3 → 6,8 validada |
+| Documentación de cierre · IL3.3 | Documentación técnica, manual, checklist cumplido y acta de cierre completa | 6,7 |
+| Comunicación de resultados · IL3.4 | Deck, guion para los 4, audiencias y formato mixto con papel kraft decidido | 6,6 |
+| Reunión y respuestas individuales | 4 respuestas por integrante y 31 preguntas probables. Depende del ensayo. | 6,2 → 6,8 ensayada |
+| Coherencia, formato y referencias | Una sola fuente por cifra, supuestos trazables a la Eva 2, APA | 6,8 |
+| **Estimado global** | | **≈ 6,6 hoy · 6,8–7,0 con borradores revisados, retro validada y ensayo** |
 
-| Criterio (fuente) | Evidencia en la entrega | Hoy | Con pendientes resueltos |
-|---|---|---|---|
-| Integración del proyecto · IL3.1, lámina 1 | Mapa de integración, procesos PMBOK 4.1–4.7, dependencias, requisitos (compatibilidad, interoperabilidad, escalabilidad) y riesgos de integración | 6,5 | 7,0 |
-| Datos y métricas de cierre · lámina 2 | Corte real al 19-oct, valores planificados por hito y cambios C-01 a C-06. Faltan las cifras posteriores al 19-oct. | 5,0 | 6,8 |
-| Retrospectiva y lecciones · IL3.2, lámina 3 | Método estrella de mar, plan de acción y los cuatro recuadros. La sesión de retro aún no se hizo y los resultados son borrador. | 5,6 | 6,8 |
-| Documentación de cierre · IL3.3 | Documentación técnica, manual breve, checklist y acta de cierre. Falta confirmar el stack y no hay firmas. | 6,2 | 6,9 |
-| Comunicación de resultados · IL3.4 | Deck, guion para los 4, audiencias y apoyo analógico propuesto. El formato está pendiente (EQ-04). | 6,2 | 6,9 |
-| Reunión y respuestas individuales | 4 respuestas por integrante y 29 preguntas probables con quién responde. Las respuestas son borradores. | 5,8 | 6,8 |
-| Coherencia, formato y referencias | Una sola fuente por cifra, APA, índice, diseño consistente | 6,7 | 7,0 |
-| **Estimado global** | | **≈ 6,0** | **≈ 6,8–7,0** |
+**Lo que todavía puede bajar la nota**
 
-**Lo que hoy baja la nota**
+1. Leer los borradores sin hacerlos propios. Cada integrante debe decir su recuadro y sus respuestas con sus palabras.
+2. No saber explicar el CPI de 1,01 o por qué los hitos se cumplieron con SPI bajo 1. Las dos respuestas están en el banco de preguntas.
+3. Llegar sin el papel kraft que pide 3.4.2.
+4. Que alguien diga «se siguió el plan exacto en cada corte», como dice la tabla 3 del guion de Giannina. Si preguntan, esa tabla muestra el plan y los reales son 76,7 % y 96,2 %.
 
-1. Presentar con marcadores *Pendiente*. Al 27-nov el corte del 9-nov ya debería tener datos reales, así que hay que cerrar EQ-01 y EQ-02 antes de la reunión.
-2. La retrospectiva todavía no se hace. Sin ella, la lámina 3 y la IL3.2 quedan como propuesta.
-3. Sin apoyo visual análogo, la IL3.4 queda incompleta (3.4.2 lo pide). Hay que decidir EQ-04 y armar el papel kraft.
-4. Si las respuestas no se ensayan, la defensa individual pierde. Cada integrante tiene que decir su borrador con sus palabras.
-
-**Lo que se agregó para subir la nota:** la tabla PMBOK 4.1–4.7 con evidencia, los requisitos de integración de la Unidad 3.1.1, la documentación técnica y el manual (3.3.2), el acta de cierre, el plan de acción de la retro (3.2.2), la propuesta de apoyo análogo (3.4.2), la tabla de audiencias, el guion con tiempos y relevos, y el banco de preguntas.
-
-**Riesgo de coherencia:** el material de Giannina (lámina 3, README y guion) asume que el cierre es el 9-dic, con plan igual al real y C-05 diferido. No se modificó su contenido; solo se marcó que depende de EQ-01 a EQ-03. Si el equipo decide otra fecha de corte, hay que ajustar su texto junto con ella.
+**Coherencia con Giannina.** No se modificó su material. Su cierre (9-dic, 100 %, US$ 18.810, contingencia sin uso, cuatro hitos en fecha con puntaje ≥ 4, C-05 diferido, techo US$ 20.700) coincide con el escenario.

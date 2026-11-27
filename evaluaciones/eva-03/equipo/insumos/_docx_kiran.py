@@ -34,7 +34,7 @@ def _cell_shade(cell, fill):
     tcpr = cell._tc.get_or_add_tcPr(); shd = OxmlElement('w:shd')
     shd.set(qn('w:val'), 'clear'); shd.set(qn('w:color'), 'auto'); shd.set(qn('w:fill'), fill); tcpr.append(shd)
 
-MARK = re.compile(r'(\[(?:PENDIENTE|POR CONFIRMAR|BORRADOR)[^\]]*\])')
+MARK = re.compile(r'(\[(?:PENDIENTE|POR CONFIRMAR|BORRADOR|PROPUESTA)[^\]]*\])')
 BOLD = re.compile(r'(\*\*[^*]+\*\*)')
 
 def add_rich(p, text, size=12, color=None, bold=False, italic=False):
