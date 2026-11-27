@@ -2,14 +2,18 @@
 
 Piezas de Skarlett Tropan (Calidad e impacto) para la reunión de cierre del proyecto Kiran. GPY1102 Gestión de Proyectos de Software, sección 001-V. Docente Juan Bautista Sáez Fernández.
 
-| Ítem del backlog | Pieza | Estado |
-| --- | --- | --- |
-| E03-L1-03 | Insumo de impacto, capacitación y traspaso a la operación | Pendiente |
-| E03-L2-03 | Cifras de calidad y sincronización del tablero con Excel | Pendiente |
-| E03-L2-05 | Infografía de cierre (lámina 2) | Pendiente |
-| E03-L3-01 | Retrospectiva del equipo (facilita) | Pendiente |
-| E03-L3-05 | Recuadro de lecciones de Skarlett | Pendiente |
-| E03-DEF-04 | Respuestas de Skarlett a las cuatro preguntas | Pendiente |
-| E03-PRE-01 | Composición visual de las tres láminas (con Giannina) | Pendiente |
+El paquete completo del equipo (las tres láminas e informe de todos los ítems) está en `../equipo/`. Este documento reúne solo lo que está a cargo de Skarlett.
 
-Las cifras dependen de las decisiones del equipo E03-EQ-01 a E03-EQ-04 (ver `../BACKLOG.md`). No se inventan cifras.
+| Ítem del backlog | Pieza | Archivo | Estado |
+| --- | --- | --- | --- |
+| E03-L1-03 | Insumo de impacto, capacitación y traspaso | `Insumos-calidad-impacto-Skarlett.docx`, sección 1 | Borrador; taller y guía `[POR CONFIRMAR]` |
+| E03-L2-03 | Cifras de calidad y sincronización tablero-Excel | Mismo documento, sección 2.1 | 19-oct listo; cierre `[PENDIENTE EQ-01/02]` |
+| E03-L2-05 | Infografía de cierre (lámina 2) | `../equipo/laminas/index.html` (lámina 2) y `export/Lamina-2-Cifras-de-cierre.png` | Diseñada con marcadores |
+| E03-L3-01 | Retrospectiva del equipo (facilita) | Mismo documento, sección 3.1 | Guía y plantilla listas; falta la sesión |
+| E03-L3-05 | Recuadro de lecciones | Lámina 3 y sección 3.2 | Borrador para revisar |
+| E03-DEF-04 | Respuestas a las cuatro preguntas | Sección 4 | Borrador para revisar |
+| E03-PRE-01 | Composición visual de las tres láminas (con Giannina) | `../equipo/laminas/` | Compuestas; falta revisión de Nicolás y Ari |
+
+PDF para adjuntar: `Insumos-calidad-impacto-Skarlett.pdf`.
+
+Las cifras dependen de las decisiones del equipo E03-EQ-01 a E03-EQ-04 (ver `../BACKLOG.md`). No se inventan cifras: solo se usan las informadas al 19-oct-2026 en la Evaluación 2.
