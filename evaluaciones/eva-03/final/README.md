@@ -8,12 +8,13 @@ GPY1102 Gestión de Proyectos de Software · Duoc UC · sección 001-V · docent
 
 | Pieza | Archivo | Detalle |
 |---|---|---|
-| Documento completo | `Eva03-Kiran-Final.pdf` | 28 páginas. Portada, índice, resumen, capítulos 1 a 8 (contexto, integración, documentación técnica y manual, resultados con valor ganado, retrospectiva, cierre formal con acta, comunicación, decisiones de cierre) y anexos A (respuestas de los 4) y B (supuestos del escenario de cierre, validaciones y referencias APA). |
+| Documento completo | `Eva03-Kiran-Final.pdf` | 31 páginas. Portada, índice, resumen, capítulos 1 a 8 (contexto, integración con estrategia, plan de acción y actas, documentación técnica con pruebas, código y continuidad, manual de usuario, resultados con valor ganado y curva S, retrospectiva, cierre formal con acta, comunicación, decisiones de cierre) y anexos A (respuestas de los 4) y B (supuestos del escenario de cierre, validaciones y referencias APA). |
 | Presentación | `presentacion/index.html` | Autocontenida, con fuentes locales. Se navega con ← →, se ve una lámina sola con `?solo&slide=N` y se imprime con Ctrl+P. Tiene las 3 láminas centrales más una portada y un cierre marcados como apoyo. |
 | Presentación exportada | `presentacion/export/Presentacion-cierre-Kiran.pdf` + 5 PNG de 1920×1080 | |
 | Guion de la reunión | `Guion-reunion-cierre-4-integrantes.pdf` / `.docx` | 15 bloques, unos 10:45 en total, con relevos, texto hablado, tiempos por persona, reparto de preguntas y checklist de ensayo. |
 | Preguntas probables | `Preguntas-probables-profesor.pdf` / `.md` | 31 preguntas en 10 áreas, cada una con respuesta modelo y quién responde. Incluye SPI/CPI y «¿las cifras son reales?». |
 | Autorrevisión | `REVISION.md` | Revisión en tres roles y nota estimada por criterio. |
+| Checklist contra la Eva 3 | `CHECKLIST-RUBRICA.md` / `.pdf` | Matriz por IL 3.1–3.4, pasos de las actividades 3.x.2 y criterios del BACKLOG, con dónde se cumple, nivel y qué falta. **No hay rúbrica oficial de la Eva 3 en la máquina**: se usó la mejor fuente disponible y está dicho al inicio. |
 
 ## Escenario de cierre (resumen)
 
@@ -33,7 +34,7 @@ cd evaluaciones/eva-03/final/fuente
 ./build_all.sh
 ```
 
-Regenera `final/`, las láminas y el informe de `equipo/` y la parte de `skarlett/`. Necesita Python 3 con `python-docx`, Google Chrome (PDF y PNG en modo headless) y LibreOffice (docx → PDF). Los datos del escenario están una sola vez en `fuente/_comun.py` (`HITOS`, `EVM`, `SPRINTS`, `CALIDAD`, `CAMBIOS`, `SUPUESTOS`); el informe del equipo los importa de ahí.
+Regenera `final/` (incluido el PDF del checklist), las láminas y el informe de `equipo/` y la parte de `skarlett/`. Necesita Python 3 con `python-docx`, Google Chrome (PDF y PNG en modo headless) y LibreOffice (docx → PDF). Los datos del escenario están una sola vez en `fuente/_comun.py` (`HITOS`, `EVM`, `SPRINTS`, `CALIDAD`, `CAMBIOS`, `SUPUESTOS`); el informe del equipo los importa de ahí.
 
 ## Marcadores que quedan (a propósito)
 

@@ -47,3 +47,7 @@ Revisión en tres roles: estudiante de informática, diseñadora y profesor de g
 4. Que alguien diga «se siguió el plan exacto en cada corte», como dice la tabla 3 del guion de Giannina. Si preguntan, esa tabla muestra el plan y los reales son 76,7 % y 96,2 %.
 
 **Coherencia con Giannina.** No se modificó su material. Su cierre (9-dic, 100 %, US$ 18.810, contingencia sin uso, cuatro hitos en fecha con puntaje ≥ 4, C-05 diferido, techo US$ 20.700) coincide con el escenario.
+
+## Contraste con la pauta de la Eva 3 (27-nov-2026)
+
+No hay rúbrica oficial de la Eva 3 en el repo ni en la máquina; la matriz completa está en `CHECKLIST-RUBRICA.md`, armada con el compilado de la EA3 (Parcial 3, 35 %, IL 3.1–3.4), las instrucciones 3.1.2–3.4.2, el BACKLOG y la estructura de la rúbrica de la Eva 2. Brechas que se cerraron en el documento: estrategia y plan de acción de integración (§2.4), documentos de respaldo con acta de revisión del 9-nov (§2.5), pruebas ejecutadas (§3.2), código, despliegue y continuidad (§3.3), «Qué hacer si…» en el manual (§3.4), retrospectivas de sprint como segunda técnica (§5.1), curva S (§4.1) y diseño del papel kraft (cap. 7). Lo que queda depende del equipo: validar la retrospectiva y los borradores, ensayar y armar el kraft.

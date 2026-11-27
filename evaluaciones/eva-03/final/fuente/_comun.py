@@ -244,7 +244,9 @@ SUPUESTOS = [
     ['S-09 · Capacitación y traspaso', 'Taller en tres sesiones (19 nov, 2 y 3 dic), guía breve entregada el 9 dic, accesos de administración traspasados a la dirección ese día.', 'Fechas del taller propuestas en la Eva 2 por la carga del técnico local.'],
     ['S-10 · Tecnología', 'Aplicación web en Google Cloud (ambientes de pruebas y piloto), con registro sin señal y sincronización por lotes.', 'Recursos técnicos (Eva 2, §3.4) e insumo de presupuesto de C-05 (Google Cloud).'],
     ['S-11 · Formato de la reunión (EQ-04)', 'Mixto: tres láminas HTML proyectadas y la lámina 2 en papel kraft con tarjetas por hito.', 'Actividad 3.4.2 de la Unidad 3, que pide apoyo visual análogo.'],
-    ['S-12 · Retrospectiva', 'Sesión de 45 minutos el 7 dic con estrella de mar. Los resultados son una propuesta para validar en la reunión.', 'Actividad 3.2.2 de la Unidad 3.'],
+    ['S-12 · Retrospectiva', 'Sesión de 45 minutos el 7 dic con estrella de mar, alimentada por las retrospectivas de sprint S1 a S4. Los resultados son una propuesta para validar en la reunión.', 'Actividad 3.2.2 de la Unidad 3.'],
+    ['S-13 · Pruebas ejecutadas y actas de hito', 'Seis pruebas (estados, integración, registro sin señal, accesos, informe y aceptación), todas aprobadas en su sprint; acta del 9 nov con los acuerdos sobre C-05, C-06 y C-04.', 'Definition of Done, metas de calidad y reglas de aceptación del Tablero-KPI (Eva 2); fechas de los sprints de la capa Scrum (Eva 1).'],
+    ['S-14 · Código y continuidad', 'Repositorio de la aplicación con frontend, backend, infra y docs; rama principal = piloto. Desde el 9 dic la dirección administra y el soporte local opera.', 'EDT 6.3 y 6.4 y frontera proyecto / operación del acta (Eva 1); ambientes de Ari (S-10).'],
 ]
 VALIDAR = [
     ['BORRADOR', 'Recuadros y respuestas en primera persona de Nicolás, Ari y Skarlett', 'Cada integrante', 'Lámina 3, guion y Anexo A'],

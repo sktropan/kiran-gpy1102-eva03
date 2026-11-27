@@ -7,6 +7,38 @@ from _comun import *
 IMG = '../presentacion/export/'
 def FIG(name, cap): return f'<figure class="img"><img src="{IMG}{name}" alt=""><figcaption>{md(cap)}</figcaption></figure>'
 
+
+def _curva_s():
+    """Curva S de PV, EV y AC por corte (SVG en línea), con los datos de EVM."""
+    xs = {'14 sep': 0, '19 oct': 25, '9 nov': 40, '4 dic': 58, '9 dic': 63}  # días hábiles aprox. desde el inicio
+    cortes = ['14 sep'] + [r[0] for r in EVM]
+    num = lambda t: float(t.replace('.', '').replace(',', '.'))
+    ser = {'PV': [0] + [num(r[3]) for r in EVM], 'EV': [0] + [num(r[4]) for r in EVM], 'AC': [0] + [num(r[5]) for r in EVM]}
+    W, H, L, R, T, B = 640, 250, 58, 120, 14, 34
+    X = lambda c: L + xs[c] / 63 * (W - L - R)
+    Y = lambda v: T + (1 - v / 21000) * (H - T - B)
+    g = []
+    for v in (0, 5000, 10000, 15000, 20000):
+        g.append(f'<line x1="{L}" x2="{W-R}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" stroke="#e7ddcc"/><text x="{L-6}" y="{Y(v)+3:.1f}" text-anchor="end" class="ax">{v:,}'.replace(',', '.') + '</text>')
+    g.append(f'<line x1="{L}" x2="{W-R}" y1="{Y(20700):.1f}" y2="{Y(20700):.1f}" stroke="#93432f" stroke-dasharray="4 3"/><text x="{W-R+6}" y="{Y(20700)+3:.1f}" class="lb" fill="#93432f">Techo 20.700</text>')
+    for c in cortes:
+        g.append(f'<line x1="{X(c):.1f}" x2="{X(c):.1f}" y1="{T}" y2="{H-B}" stroke="#efe7d8"/><text x="{X(c):.1f}" y="{H-B+14}" text-anchor="middle" class="ax">{c}</text>')
+    sty = {'PV': ('#10263d', '5 3', 2.2), 'EV': ('#e59a24', '', 2.6), 'AC': ('#2c6650', '2 2', 1.8)}
+    for k, (col, dash, w) in sty.items():
+        pts = ' '.join(f'{X(c):.1f},{Y(v):.1f}' for c, v in zip(cortes, ser[k]))
+        g.append(f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="{w}" stroke-dasharray="{dash}"/>')
+        g += [f'<circle cx="{X(c):.1f}" cy="{Y(v):.1f}" r="2.6" fill="{col}"/>' for c, v in zip(cortes[1:], ser[k][1:])]
+    ley = [('PV · valor planificado', 'PV'), ('EV · valor ganado', 'EV'), ('AC · costo real', 'AC')]
+    for i, (t, k) in enumerate(ley):
+        col, dash, w = sty[k]; y = T + 70 + i * 18
+        g.append(f'<line x1="{W-R+6}" x2="{W-R+26}" y1="{y}" y2="{y}" stroke="{col}" stroke-width="{w}" stroke-dasharray="{dash}"/><text x="{W-R+30}" y="{y+3}" class="lb">{t}</text>')
+    for c, spi, cpi in [(r[0], r[8], r[9]) for r in EVM[1:3]]:
+        g.append(f'<text x="{X(c):.1f}" y="{Y(num(dict((r[0], r[3]) for r in EVM)[c]))+18:.1f}" text-anchor="start" class="nt" dx="6">SPI {spi} · CPI {cpi}</text>')
+    css = '<style>.ax{font:500 8px "IBM Plex Mono";fill:#5a6b79}.lb{font:500 8.5px "IBM Plex Sans";fill:#10263d}.nt{font:600 8px "IBM Plex Mono";fill:#8a5208}</style>'
+    return (f'<figure class="img chart"><svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="Curva S de valor ganado">{css}' + ''.join(g) +
+            '</svg><figcaption>Figura 3. Curva S de PV, EV y AC (US$) por corte. Las tres líneas casi se superponen: los desvíos fueron chicos y se cerraron el 9 dic.</figcaption></figure>')
+CURVA_S = _curva_s()
+
 CH = []  # (id, num, title, [subtitles], body)
 def chap(cid, num, title, lead, body, subs=()):
     CH.append((cid, num, title, list(subs), lead, body))
@@ -79,7 +111,32 @@ chap('integracion', '2', 'Gestión de la integración (lámina 1)',
    ['Cambio construido fuera de registro', 'El plan deja de representar el compromiso', 'Control integrado de cambios antes de construir'],
    ['Datos de hogares', 'Riesgo legal y de confianza', 'Datos mínimos, roles 6.1, tratamiento 6.2, alineación con ISO/IEC 27701'],
  ], 'Tabla 5. Conflictos de integración identificados y su mitigación.', (34, 30, 36)) +
- '<h2>2.4 Fichas de insumo de la lámina 1</h2>' +
+ '<h2>2.4 Estrategia de integración y plan de acción</h2>' +
+ P('**Estrategia.** Kiran se integró de forma incremental, siguiendo la ruta crítica: cada componente entró al ambiente de pruebas solo cuando su antecesor estaba validado (inventario → tablero → tickets → impacto) y pasó al ambiente piloto solo si cumplía la Definition of Done. Tres reglas sostienen la coherencia: un único modelo de datos para todos los módulos, un punto de control en cada hito con las tres fuentes cuadradas (Trello, Project Libre y Excel) y ningún cambio construido sin pasar por el registro. La tabla siguiente baja cada conflicto de la tabla anterior a una acción con responsable, fecha y resultado.') +
+ TABLE(['Conflicto', 'Acción', 'Responsable', 'Cuándo', 'Resultado al cierre'], [
+   ['Conectividad irregular', 'Registro sin señal con carga por lotes y validación semanal del inventario con el soporte local', 'Nicolás', 'S1, antes del 19 oct', 'Inventario validado en fecha; integridad de kits 100 % en cada corte'],
+   ['Carga de Giannina (133,3 % en la fase del tablero)', 'Regla C-04: los indicadores 5.1 pasan a Skarlett', 'Giannina', 'S2', 'Hito del 9 nov aceptado en fecha con 4 / 5'],
+   ['Sobrecarga del técnico local', 'Taller repartido en tres sesiones y uso del 20 % de capacidad libre del S4', 'Skarlett y Giannina', '19 nov, 2 y 3 dic', 'Prueba en terreno en 9 días; hito del 4 dic en fecha'],
+   ['Herramientas desincronizadas', 'Sincronización de las tres fuentes como paso fijo del cierre de sprint', 'Skarlett', 'Cierre de S1 a S4', 'Ninguna cifra publicada sin cuadrar'],
+   ['Cambios fuera de registro', 'Ficha de cambio y decisión en la revisión de hito, con efecto en alcance, tiempo, costo y calidad', 'Giannina', 'Cada revisión de hito', 'Seis solicitudes evaluadas; ninguna construida por fuera; C-05 diferido'],
+   ['Datos de hogares', 'Roles (6.1) y tratamiento (6.2) listos antes de la puesta en marcha (6.4)', 'Ari', 'Antes de 6.4', 'Accesos traspasados el 9 dic y cuentas del equipo dadas de baja'],
+ ], 'Tabla 6. Plan de acción de la integración (escenario de cierre, Anexo B).', (19, 31, 13, 14, 23)) +
+ '<h2>2.5 Documentos de respaldo para las partes interesadas</h2>' +
+ TABLE(['Documento', 'Qué contiene', 'Para quién', 'Dónde está'], [
+   ['Informe de estado por corte', 'Avance, gasto, SPI, CPI y semáforos al 19 oct, 9 nov, 4 dic y 9 dic', 'Dirección', 'Tablero-KPI y sección 4.1'],
+   ['Actas de revisión de hito', 'Puntaje de la contraparte, decisiones y pendientes de cada hito', 'Dirección y contraparte', 'Acta del 9 nov abajo; las demás en el archivo del proyecto'],
+   ['Registro de cambios', 'C-01 a C-06 con su decisión y estado final', 'Dirección y equipo', 'Sección 4.5'],
+   ['Documentación técnica y guía de uso', 'Módulos, pruebas, despliegue, mantención y pasos por usuario', 'Soporte local y quien mantenga', 'Capítulo 3'],
+   ['Informe de impacto', 'Kits activos, fallas y tiempos de atención', 'Inversores y donantes', 'Entregado el 4 dic'],
+   ['Acta de cierre', 'Resultado frente a la línea base, cambios, traspaso y firmas', 'Dirección y contraparte', 'Sección 6.1'],
+ ], 'Tabla 7. Documentos de respaldo de la integración.', (24, 36, 18, 22)) +
+ TABLE(['Campo', 'Acta de revisión del hito «Tablero operativo» · 9 nov 2026'], [
+   ['Asistentes', 'Dirección de la empresa social, soporte local (contraparte) y los cuatro integrantes'],
+   ['Estado', 'Avance 76,7 % contra 78,2 % (SPI 0,99); gasto US$ 14.380 (CPI 1,01); hito aceptado con 4 / 5'],
+   ['Acuerdos', 'C-05 se difiere a una segunda fase y se retira la solicitud de techo de US$ 21.040. C-06 queda entregado sin tocar los estados del kit. Se mantiene la regla C-04 para los indicadores.'],
+   ['Pendientes', 'Recuperar los 2 días-actividad del camino C (holgura de 25 días) antes del 4 dic. Responsable: Skarlett.'],
+ ], 'Tabla 8. Acta de revisión de hito (ejemplo, escenario de cierre).', (18, 82)) +
+ '<h2>2.6 Fichas de insumo de la lámina 1</h2>' +
  '<h3>Inventario, tickets y datos de hogares (Nicolás Barra) <span class="draft">BORRADOR · Nicolás revisa</span></h3>' +
  P('Cada kit tiene hogar, responsable y estado: activo, en falla o de baja. El ticket nace de un kit en falla, se asigna al soporte local y se cierra con registro; con C-01b lleva prioridad y nota de texto, sin fotografía. Los estados validados y los tickets cerrados alimentan el informe de impacto. Queda fuera una aplicación para cada familia, el segundo punto de acopio (C-02) y el lago de datos completo.') +
  '<h3>Infraestructura, accesos y despliegue (Ari Araya) <span class="draft">BORRADOR · Ari revisa</span></h3>' +
@@ -92,7 +149,7 @@ chap('integracion', '2', 'Gestión de la integración (lámina 1)',
    ['Soporte local', 'Tablero con cola priorizada (C-06) y tickets', 'Atender primero lo que está caído'],
    ['Técnico local', 'Kit, estado y ticket asignado', 'Registrar estado y cierre en terreno'],
  ], 'Tabla 6. Destinatarios de la información de impacto.', (30, 36, 34)),
- ['2.1 Procesos de integración del PMBOK', '2.2 Mapa de integración', '2.3 Dependencias, requisitos y conflictos', '2.4 Fichas de insumo de la lámina 1'])
+ ['2.1 Procesos de integración del PMBOK', '2.2 Mapa de integración', '2.3 Dependencias, requisitos y conflictos', '2.4 Estrategia y plan de acción', '2.5 Documentos de respaldo', '2.6 Fichas de insumo de la lámina 1'])
 
 # ---------------------------------------------------------------- 3 documentación técnica
 chap('tecnica', '3', 'Documentación técnica y manual de usuario',
@@ -111,16 +168,37 @@ chap('tecnica', '3', 'Documentación técnica y manual de usuario',
      '**Densidad de defectos:** defectos del periodo sobre líneas cambiadas por 1.000; meta de 5 o menos y cero bloqueantes abiertos al corte. Por corte: 3, 4, 2 y 1, sin bloqueantes abiertos.',
      '**Prueba en terreno (4.4):** estimada con PERT (5 / 7 / 13 días, media 7,67, se planifican 8), porque depende de la señal y del técnico. Tomó 9 días; el día extra se cubrió con el 20 % de capacidad libre del S4.',
      '**Aceptación de hito:** puntaje de contraparte de al menos 4 / 5; si no se alcanza, se reabre el corte.']) +
- '<h2>3.3 Manual breve de uso (base para la guía 7.1)</h2>' +
+ TABLE(['Prueba', 'Qué se verificó', 'Cuándo', 'Resultado'], [
+   ['Estados del kit', 'Transiciones activo → en falla → activo y paso a baja; hogar y responsable siempre presentes', 'S1 y S2', 'Aprobada; integridad de kits 100 %'],
+   ['Integración inventario-tablero-tickets', 'Un kit en falla abre un ticket, aparece en la cola priorizada (C-06) y vuelve a activo al cerrar', 'S3', 'Aprobada; reapertura 12 % (meta < 20 %)'],
+   ['Registro sin señal', 'Registro en terreno sin red y carga por lotes al volver la señal, sin duplicados', 'S3 y S4', 'Aprobada en la prueba en terreno (4.4)'],
+   ['Accesos y datos de hogares', 'Cada perfil ve solo lo que su rol permite', 'Antes de 6.4', 'Aprobada; roles verificados antes de la puesta en marcha'],
+   ['Informe de impacto', 'Las cifras exportadas calzan con el tablero del mismo día', '4 dic', 'Aprobada; informe enviado'],
+   ['Aceptación de la contraparte', 'Puntaje por hito con el mínimo de 4 / 5', 'Cada hito', '4, 4, 4 y 5 / 5'],
+ ], 'Tabla 11. Pruebas ejecutadas (escenario de cierre, supuesto S-13).', (22, 42, 13, 23)) +
+ '<h2>3.3 Código fuente, despliegue y mantención</h2>' +
+ TABLE(['Elemento', 'Qué se deja documentado'], [
+   ['Repositorio de código', 'Un repositorio de la aplicación, separado del de entregables, con cuatro carpetas: *frontend* (tablero), *backend* (inventario, tickets e impacto), *infra* (configuración de los dos ambientes) y *docs* (arquitectura y guía 7.1). Rama principal = ambiente piloto; rama de desarrollo = ambiente de pruebas.'],
+   ['Despliegue', 'Cada incremento pasa de pruebas a piloto solo si cumple la Definition of Done y Skarlett dejó la evidencia de prueba.'],
+   ['Datos', 'Base de datos gestionada en la misma nube, con el modelo único comunidad-hogar-kit-ticket. Los datos de hogares siguen los roles 6.1 y el tratamiento 6.2.'],
+   ['Mantención y continuidad', 'Desde el 9 dic la dirección tiene los accesos de administración y el soporte local opera el tablero. Lo que queda para una segunda fase está en el registro: C-05 (canal de asistencia) y C-02 (segundo punto de acopio).'],
+ ], 'Tabla 12. Documentación técnica para la continuidad (supuesto S-14).', (22, 78)) +
+ '<h2>3.4 Manual de usuario (base para la guía 7.1)</h2>' +
  TABLE(['Usuario', 'Tarea', 'Pasos'], [
    ['Técnico local', 'Registrar el estado de un kit', 'Buscar el kit por hogar → elegir estado (activo, en falla, de baja) → guardar. Sin señal: registrar igual; se sincroniza al volver la red.'],
    ['Técnico local', 'Cerrar un ticket', 'Abrir el ticket asignado → anotar la atención → marcar cerrado → el kit vuelve a activo.'],
    ['Soporte local', 'Priorizar la atención', 'Abrir el tablero → ver la cola ordenada por kit en falla y urgencia → asignar el ticket al técnico.'],
    ['Dirección', 'Leer el estado del piloto', 'Vista general: kits por estado y tickets abiertos; vista por kit para el detalle.'],
    ['Dirección', 'Enviar el informe de impacto', 'Exportar el informe mensual → revisar que calce con el tablero → enviar a inversores y donantes.'],
- ], 'Tabla 8. Tareas principales por tipo de usuario.', (17, 24, 59)) +
+ ], 'Tabla 13. Tareas principales por tipo de usuario.', (17, 24, 59)) +
+ '<h3>Qué hacer si…</h3>' +
+ UL(['**No hay señal.** Registra igual. El dato queda guardado en el teléfono y se envía solo cuando vuelve la red.',
+     '**Marcaste el estado equivocado.** Vuelve a abrir el kit, corrige el estado y deja una nota. La baja de un kit la confirma el soporte local.',
+     '**Un kit vuelve a fallar.** Reabre el ticket anterior en vez de crear uno nuevo, para que el historial del kit quede completo.',
+     '**No puedes entrar.** Pide a la dirección que restablezca tu acceso; nadie comparte su usuario.',
+     '**El informe no calza con el tablero.** No lo envíes. Avisa al soporte local para revisar los tickets del periodo.']) +
  CALLOUT('Esta tabla es la base de la guía breve (7.1) que se entregó al soporte local el 9 de diciembre, con capturas de cada paso.', 'note'),
- ['3.1 Arquitectura lógica', '3.2 Pruebas y calidad', '3.3 Manual breve de uso'])
+ ['3.1 Arquitectura lógica', '3.2 Pruebas y calidad', '3.3 Código, despliegue y mantención', '3.4 Manual de usuario'])
 
 # ---------------------------------------------------------------- 4 resultados
 chap('resultados', '4', 'Resultados y métricas de cierre (lámina 2)',
@@ -128,7 +206,7 @@ chap('resultados', '4', 'Resultados y métricas de cierre (lámina 2)',
  FIG('2-Lamina-Cifras-de-cierre.png', 'Figura 2. Lámina 2. Cifras de cierre (Skarlett Tropan). Desde el 9 de noviembre, escenario de cierre supuesto (Anexo B).') +
  '<h2>4.1 Avance y costo por corte: valor ganado</h2>' +
  P('El Tablero-KPI de la Evaluación 2 define el valor planificado de cada corte como la base por el avance planificado en porcentaje entero. Con la misma regla sobre el avance real se obtiene el valor ganado, y el costo real sale del Excel financiero. Así, el SPI (EV / PV) mide si el trabajo va al ritmo del plan y el CPI (EV / AC), si el gasto se corresponde con el trabajo hecho (PMI, 2017).') +
- TABLE(EVM_HEAD, EVM, 'Tabla 9. Valor ganado por corte (US$). El 19 oct es el corte real de la Evaluación 2; el resto, el escenario de cierre.', (10, 10, 10, 10, 10, 10, 9, 9, 11, 11), 'num') +
+ CURVA_S + TABLE(EVM_HEAD, EVM, 'Tabla 9. Valor ganado por corte (US$). El 19 oct es el corte real de la Evaluación 2; el resto, el escenario de cierre.', (10, 10, 10, 10, 10, 10, 9, 9, 11, 11), 'num') +
  UL(['**9 de noviembre.** Atraso de 2 días-actividad en el camino C (indicadores 5.1 y 5.2, holgura de 25 días). La causa fue la carga de Giannina, que llegó a 133,3 % en la fase del tablero, sumada a la priorización visual C-06, que entró en el mismo sprint. Se aplicó la regla C-04: parte de los indicadores pasó a Skarlett. El hito del tablero se aceptó en fecha con 4 / 5.',
      '**4 de diciembre.** La prueba en terreno (4.4) tomó 9 días contra 8 planificados, dentro del rango PERT, y el día extra se cubrió con el 20 % de capacidad libre del S4, así que el hito no se movió. Quedaron 2 días-actividad no críticos: el formato final de la exportación (5.3) y la guía (7.1), que se completaron en la semana de cierre sin sumar trabajo nuevo.',
      '**CPI de 1,01 no es ahorro.** En los dos cortes intermedios se gastó un poco menos de lo ganado porque parte del trabajo estaba corrida, no porque saliera más barato. Al completarlo, el costo volvió a la base: el EAC del 9 de noviembre (US$ 18.675) subestimaba el cierre, que fue de US$ 18.810.']) +
@@ -163,7 +241,7 @@ chap('resultados', '4', 'Resultados y métricas de cierre (lámina 2)',
 # ---------------------------------------------------------------- 5 retrospectiva
 chap('retro', '5', 'Retrospectiva y lecciones aprendidas (lámina 3)',
  'La retrospectiva revisa los resultados, aplica una técnica estructurada, identifica lecciones y áreas de mejora y termina en un plan de acción (Unidad 3, 3.2.2). La facilita Skarlett Tropan y participan los cuatro.',
- '<h2>5.1 Método: estrella de mar</h2>' +
+ '<h2>5.1 Método: estrella de mar</h2>' + P('Se combinan dos técnicas de la actividad 3.2.2. Las **retrospectivas de sprint** de la capa Scrum (al cierre de S1 a S4) dejaron notas breves sobre carga, bloqueos y sincronización; la **retrospectiva de proyecto** con estrella de mar parte de esas notas y de las cifras del cierre para mirar el proceso completo.') +
  TABLE(['Bloque', 'Tiempo', 'Qué se hace'], [
    ['1. Encuadre', '5 min', 'Se habla del proceso, no de las personas. Se muestran las láminas 1 y 2.'],
    ['2. Resultados', '10 min', 'Objetivos, calidad, plazos, presupuesto y satisfacción de la contraparte con las cifras del tablero.'],
@@ -229,6 +307,12 @@ chap('comunicacion', '7', 'Comunicación de resultados',
  ], 'Tabla 18. Audiencias de la reunión de cierre.', (28, 50, 22)) +
  P('**Estructura de la reunión** (guion completo en `Guion-reunion-cierre-4-integrantes.pdf`): apertura y lámina 1 con Giannina, Nicolás, Ari y Skarlett en su tramo; lámina 2 con Skarlett, Ari y Nicolás; lámina 3 entre los cuatro; preguntas. Cada integrante prepara las cuatro preguntas del backlog y puede responder sobre el recorrido completo.',
    '**Apoyo analógico.** La actividad 3.4.2 pide además un apoyo visual analógico. Formato elegido: mixto. Las tres láminas se proyectan desde el HTML y la lámina 2 va además en papel kraft, con los cuatro hitos como línea de tiempo y una tarjeta por corte con avance, gasto, SPI y CPI. Skarlett pega cada tarjeta mientras explica el corte.') +
+ TABLE(['Zona del papel kraft', 'Contenido', 'Material'], [
+   ['Franja superior', 'Línea de tiempo del 14 sep al 9 dic con los cuatro hitos', 'Cinta ámbar y plumón navy'],
+   ['Centro', 'Una tarjeta por corte: avance plan y real, gasto, SPI y CPI', 'Cuatro tarjetas que se pegan durante la explicación'],
+   ['Lateral derecho', 'Estado de C-01 a C-06 con su decisión', 'Notas adhesivas por color: implementado, diferido, rechazado'],
+   ['Pie', 'Dos o tres áreas de éxito y la lección principal', 'Escrito a mano, letra grande'],
+ ], 'Tabla 23. Diseño del apoyo analógico (lámina 2 en papel kraft).', (22, 48, 30)) +
  '<h2>7.1 Las cuatro preguntas de la reunión</h2>' +
  UL([f'**{i}.** {q}' for i, q in enumerate(Q4, 1)]) +
  P('Las respuestas de los cuatro están en el Anexo A y las preguntas probables del docente, con respuesta modelo, en `Preguntas-probables-profesor.pdf`.'),
@@ -255,7 +339,7 @@ chap('anexoA', 'A', 'Anexo A. Respuestas a las cuatro preguntas',
 chap('anexoB', 'B', 'Anexo B. Supuestos del escenario de cierre',
  'Kiran es un proyecto ficticio. Lo que el equipo informó en la Evaluación 2 llega hasta el corte del 19 de octubre de 2026; desde ahí, el cierre se arma con supuestos coherentes con esa línea base. Esta tabla explica cada supuesto y su fuente.',
  TABLE(['Supuesto', 'Valor adoptado', 'Fuente y razonamiento (Evaluación 2)'], SUPUESTOS, 'Tabla 20. Supuestos del escenario de cierre.', (19, 37, 44), 'brk') +
- P('**Coherencia con el material de Giannina.** Su guion y sus láminas dan el cierre el 9 de diciembre con 100 %, US$ 18.810, contingencia sin uso, cuatro hitos en fecha con puntaje de al menos 4 y C-05 diferido. El escenario respeta todo eso. La tabla 3 de su guion muestra, para el 9 de noviembre y el 4 de diciembre, los valores planificados de la línea base (78,2 % y 97,7 %); los valores reales del escenario están en la tabla 9 de este documento.') +
+ P('**Coherencia con el material de Giannina.** Su guion y sus láminas dan el cierre el 9 de diciembre con 100 %, US$ 18.810, contingencia sin uso, cuatro hitos en fecha con puntaje de al menos 4 y C-05 diferido. El escenario respeta todo eso. La tabla 3 de su guion muestra, para el 9 de noviembre y el 4 de diciembre, los valores planificados de la línea base (78,2 % y 97,7 %); los valores reales del escenario están en la tabla de valor ganado de la sección 4.1.') +
  '<h2>Lo que el equipo valida antes de presentar</h2>' +
  TABLE(['Marcador', 'Qué se valida', 'Quién', 'Dónde aparece'], VALIDAR, 'Tabla 21. Validaciones del equipo.', (20, 36, 18, 26)) +
  '<h2>Referencias</h2>' +
@@ -292,7 +376,12 @@ def render(pages):
     for cid, num, title, subs, lead, b in CH:
         n = f'<span class="num">{"Capítulo " + num if num and num.isdigit() else ("Anexo " + num if num else "Síntesis")}</span>'
         body += f'<section class="chap" id="{cid}"><h1 data-mark="§{cid}§">{n}{title}</h1><div class="lead">{md(lead)}</div>{b}</section>'
-    css = DOC_CSS + '.refs p{text-align:left;padding-left:8mm;text-indent:-8mm;font-size:8.6pt;margin-bottom:1.4mm;line-height:1.4}.tocpage{break-after:page}'
+    cnt = {'Tabla': 0, 'Figura': 0}
+    def _num(m):
+        cnt[m.group(2)] += 1
+        return f'{m.group(1)}{m.group(2)} {cnt[m.group(2)]}.'
+    body = re.sub(r'(<figcaption>)(Tabla|Figura) \d+\.', _num, body)
+    css = DOC_CSS + 'figure.chart svg{display:block;margin:0 auto}' + '.refs p{text-align:left;padding-left:8mm;text-indent:-8mm;font-size:8.6pt;margin-bottom:1.4mm;line-height:1.4}.tocpage{break-after:page}'
     return f'<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Kiran · Eva 3 · Informe de cierre</title><style>{css}</style></head><body>{body}</body></html>'
 
 out_html = FUENTE / 'eva03-kiran-final.html'; out_pdf = FINAL / 'Eva03-Kiran-Final.pdf'
