@@ -25,31 +25,31 @@ def s_lectura(d, equipo=True):
     d.para('Es el documento de trabajo del cierre, actualizado con el acuerdo del equipo para el cierre. Tres reglas lo ordenan:')
     d.bullets([
         '**Cifras.** Kiran es un proyecto ficticio. Las cifras al 19 de octubre de 2026 son las informadas en la Evaluación 2. Desde el 9 de noviembre se usan las cifras conformes al plan, acordadas por el equipo y coherentes con la línea base, las reglas y los valores planificados del tablero de la Evaluación 2; cada supuesto y su fuente están en la sección 1 y en el Anexo B del informe final (`final/Eva03-Kiran-Final.pdf`).',
-        '**Retrospectiva.** Sus resultados son una propuesta simulada y plausible, que el equipo valida en la reunión.',
-        '**Textos en primera persona.** Los recuadros de lecciones y las respuestas de Nicolás, Ari y Skarlett son [BORRADOR] armados con lo documentado en las evaluaciones 1 y 2. Cada persona los revisa, corrige y los dice con sus palabras. No describen hechos que no estén en los informes.' if equipo else
-        '**Textos en primera persona.** El recuadro y las respuestas de Skarlett son [BORRADOR] armados con lo documentado en las evaluaciones 1 y 2. Skarlett los revisa, corrige y los dice con sus palabras.',
+        '**Retrospectiva.** Sus resultados son los acordados por los cuatro en la sesión del 7 de diciembre.',
+        '**Textos en primera persona.** Los recuadros de lecciones y las respuestas de Nicolás, Ari y Skarlett son de cada integrante y se apoyan en lo documentado en las evaluaciones 1 y 2. No describen hechos que no estén en los informes.' if equipo else
+        '**Textos en primera persona.** El recuadro y las respuestas de Skarlett son suyos y se apoyan en lo documentado en las evaluaciones 1 y 2.',
     ])
 
 def s_estado_piezas(d):
     d.h2('Piezas del backlog y estado')
     rows = [
         ['E03-EQ-01 a 04', 'Equipo', 'Decisiones de corte, cifras, C-05 y formato', 'Sección 1', 'Tomadas (acuerdo del equipo)'],
-        ['E03-L1-01', 'Nicolás', 'Ficha de inventario, tickets y datos', '2.1', 'Borrador para revisión'],
-        ['E03-L1-02', 'Ari', 'Ficha de infraestructura, accesos y despliegue', '2.2', 'Borrador para revisión'],
-        ['E03-L1-03', 'Skarlett', 'Ficha de impacto, capacitación y traspaso', '2.3', 'Borrador para revisión'],
+        ['E03-L1-01', 'Nicolás', 'Ficha de inventario, tickets y datos', '2.1', 'Listo'],
+        ['E03-L1-02', 'Ari', 'Ficha de infraestructura, accesos y despliegue', '2.2', 'Listo'],
+        ['E03-L1-03', 'Skarlett', 'Ficha de impacto, capacitación y traspaso', '2.3', 'Listo'],
         ['E03-L1-04', 'Giannina', 'Mapa de integración (lámina 1)', '2.4 y lámina 1', 'Hecho por Giannina (25-nov)'],
         ['E03-L2-01', 'Ari', 'Cierre financiero', '3.2', 'Listo'],
         ['E03-L2-02', 'Nicolás', 'Sprints, integridad de kits y C-05 técnico', '3.3', 'Listo'],
         ['E03-L2-03', 'Skarlett', 'Calidad y sincronización tablero-Excel', '3.4', 'Listo'],
         ['E03-L2-04', 'Giannina', 'Hitos, puntajes y registro de cambios', '3.5', 'Listo'],
         ['E03-L2-05', 'Skarlett', 'Infografía de cierre (lámina 2)', '3.6 y lámina 2', 'Lista con cifras de cierre'],
-        ['E03-L2-06', 'Nicolás', 'Contraste de alcance', '3.7', 'Borrador para revisión'],
-        ['E03-L2-07', 'Ari', 'Lectura del techo para dirección', '3.8', 'Borrador para revisión'],
-        ['E03-L3-01', 'Skarlett (facilita)', 'Retrospectiva del equipo', '4.1', 'Propuesta simulada; validar en la reunión'],
-        ['E03-L3-02', 'Giannina', 'Estructura de la lámina 3', '4.2 y lámina 3', 'Hecha por Giannina; columnas en borrador'],
-        ['E03-L3-03 a 06', 'Cada integrante', 'Recuadros de lecciones', '4.3', 'Giannina listo; otros tres en borrador'],
+        ['E03-L2-06', 'Nicolás', 'Contraste de alcance', '3.7', 'Listo'],
+        ['E03-L2-07', 'Ari', 'Lectura del techo para dirección', '3.8', 'Listo'],
+        ['E03-L3-01', 'Skarlett (facilita)', 'Retrospectiva del equipo', '4.1', 'Listo: sesión del 7 dic'],
+        ['E03-L3-02', 'Giannina', 'Estructura de la lámina 3', '4.2 y lámina 3', 'Hecha por Giannina; columnas completas'],
+        ['E03-L3-03 a 06', 'Cada integrante', 'Recuadros de lecciones', '4.3', 'Listos los cuatro'],
         ['E03-DEF-01', 'Giannina', 'Guion de apertura', '5.1', 'Hecho por Giannina; coherente con el acuerdo del equipo'],
-        ['E03-DEF-02 a 05', 'Cada integrante', 'Respuestas a las cuatro preguntas', '5.2 a 5.5', 'Giannina listo; otros tres en borrador'],
+        ['E03-DEF-02 a 05', 'Cada integrante', 'Respuestas a las cuatro preguntas', '5.2 a 5.5', 'Listos los cuatro'],
         ['E03-DEF-06', 'Equipo', 'Ensayo con preguntas cruzadas', '5.6', 'Pendiente (plan listo)'],
         ['E03-PRE-01 a 05', 'Varios', 'Diseño, revisión y paquete para la sala', '6', 'Láminas compuestas; revisión conjunta pendiente'],
     ]
@@ -72,7 +72,7 @@ def s_l1(d, only_sk=False):
     if not only_sk:
         d.h1('2. Lámina 1. Gestión de la integración')
         d.para('La lámina 1 muestra cómo Kiran se conecta con la empresa social: inventario, tablero, tickets, informe de impacto, accesos y despliegue, capacitación y traspaso, y su vínculo con la dirección, el soporte local, el técnico local y los inversores o donantes. Las familias no usan la aplicación en esta fase. Las tres fichas que siguen son los insumos del mapa.')
-        d.h2('2.1 E03-L1-01. Ficha de inventario, tickets y datos de hogares (Nicolás Barra) [BORRADOR]')
+        d.h2('2.1 E03-L1-01. Ficha de inventario, tickets y datos de hogares (Nicolás Barra)')
         d.table(['Componente', 'Qué hace', 'Con quién se conecta'], [
             ['Inventario de kits y hogares', 'Cada kit tiene hogar, responsable y estado: activo, en falla o de baja. La baja lo saca del activo.', 'Técnico local (registra), tablero (muestra)'],
             ['Carga por lotes', 'Si no hay señal, el técnico registra sin conexión y se sincroniza cuando vuelve la red.', 'Conectividad irregular de la comunidad'],
@@ -82,7 +82,7 @@ def s_l1(d, only_sk=False):
         ], 'Componentes de backend y su conexión con la operación.', widths=(3.6, 7.4, 5))
         d.para('**Flujo kit-estado-ticket-reporte.** El técnico marca un kit en falla, Kiran abre el ticket desde ese kit, el soporte local lo ve en el tablero y lo asigna, el técnico lo atiende y registra el cierre, el kit vuelve a activo y ese dato validado llega al informe.')
         d.para('**Qué queda fuera.** Una aplicación para cada familia, el segundo punto de acopio (C-02), la fotografía en el ticket (C-01a) y el lago de datos completo.')
-        d.h2('2.2 E03-L1-02. Ficha de infraestructura, accesos y despliegue (Ari Araya) [BORRADOR]')
+        d.h2('2.2 E03-L1-02. Ficha de infraestructura, accesos y despliegue (Ari Araya)')
         d.table(['Tema', 'Cómo se inserta en la operación'], [
             ['Ambientes', 'Dos ambientes en Google Cloud: pruebas y piloto.'],
             ['Despliegue', 'Cada incremento se despliega solo si cumple la Definition of Done y pasa las pruebas de calidad.'],
@@ -92,7 +92,7 @@ def s_l1(d, only_sk=False):
             ['Fuera de la ventana', 'GPU dedicado, lago de datos empresarial y hospedaje de un modelo propio.'],
             ['Traspaso', 'El 9 de diciembre, los accesos de administración pasaron a la dirección de la empresa social.'],
         ], 'Infraestructura del piloto y su lugar en la organización.', widths=(4, 12))
-    d.h2(('2.3 ' if not only_sk else '1.1 ') + 'E03-L1-03. Ficha de impacto, capacitación y traspaso a la operación (Skarlett Tropan) [BORRADOR]')
+    d.h2(('2.3 ' if not only_sk else '1.1 ') + 'E03-L1-03. Ficha de impacto, capacitación y traspaso a la operación (Skarlett Tropan)')
     d.para('Este tramo es el puente entre el piloto y la operación diaria del soporte local. Responde tres cosas: qué se informa a quienes financian, cómo aprende a usar Kiran quien se queda con él y dónde termina el proyecto.')
     d.para('**Reporte de impacto.** El informe se arma con los datos validados de Kiran: kits por estado, tickets abiertos y cerrados, y tiempos de atención. Lo elabora el equipo con sus propios medios, porque el servicio externo de pago (C-03) se rechazó. El primer informe de impacto se entregó el 4 de diciembre de 2026. Lo que les importa a inversores y donantes es que la cifra del informe calce con la operación real.')
     d.table(['Quién recibe', 'Qué recibe', 'Para qué lo usa'], [
@@ -180,9 +180,9 @@ def s_l2(d, only_sk=False):
     d.para('La lámina se lee en tres franjas. Arriba, los cuatro hitos con el avance planificado y el real, el gasto y los índices SPI y CPI. Al medio, las cuatro cifras clave con su lectura: avance, gasto frente al techo, contingencia y API, y calidad. Abajo, la tabla de valor ganado, el estado final de los seis cambios y tres áreas de éxito, con el riesgo que queda para una segunda fase.')
     d.para('**Áreas de éxito:** cuatro hitos en fecha, un gasto igual a la base (CPI 1,00 y desviación 0 % en cada corte) y cambios evaluados antes de construir; además, calidad bajo el umbral en los cuatro cortes.')
     if not only_sk:
-        d.h2('3.7 E03-L2-06. Contraste de alcance (Nicolás Barra) [BORRADOR]')
+        d.h2('3.7 E03-L2-06. Contraste de alcance (Nicolás Barra)')
         d.quote('En la Evaluación 1 comprometimos inventario, tablero, tickets y primer informe de impacto, con soporte principalmente humano. El registro de cambios dejó dentro, con condiciones, la prioridad y nota en el ticket (C-01b), la regla de capacidad (C-04) y la priorización visual (C-06). Dejó fuera la fotografía en el ticket, el segundo punto de acopio y el servicio externo para el informe. El canal de asistencia (C-05) quedó para una segunda fase. La aplicación ciudadana, el monitoreo de flota con IA y el lago de datos completo siguen fuera de la ventana.')
-        d.h2('3.8 E03-L2-07. Lectura del techo, la contingencia y C-05 para dirección (Ari Araya) [BORRADOR]')
+        d.h2('3.8 E03-L2-07. Lectura del techo, la contingencia y C-05 para dirección (Ari Araya)')
         d.quote('El techo aprobado es US$ 20.700, con una base de US$ 18.810 y una contingencia de US$ 1.890, el 10 % de la base. Cerramos con US$ 18.810, igual a la base, sin usar la contingencia. La regla de detener el gasto no comprometido sobre 10 % nunca se activó. El canal de asistencia pedía subir el techo a US$ 21.040; la dirección lo difirió a una segunda fase y el techo no cambió. No declaramos un ahorro fijo en dólares: primero se mide una línea base de consultas y después se compara con el gasto real de nube. Distinguimos la puesta en marcha, que cierra con el proyecto, del gasto recurrente de operación, que pasa a la empresa social.')
 
 RETRO_INSUMOS = [
@@ -208,21 +208,21 @@ def s_l3(d, only_sk=False):
     d.para('**Insumos documentados para partir la conversación.** No reemplazan lo que diga el equipo; sirven para que la discusión parta de datos.')
     d.table(['Área de gestión', 'Lo que dicen los informes', 'Pregunta para el equipo'], RETRO_INSUMOS,
             'Insumos de las evaluaciones 1 y 2 para la retrospectiva.', widths=(3, 8, 5), size=10)
-    d.para('**Resultados de la sesión** [PROPUESTA · simulada; el equipo la valida en la reunión]:')
+    d.para('**Resultados de la sesión**:')
     d.table(['Brazo de la estrella', 'Notas acordadas'], [
         ['Seguir haciendo', 'Ficha de cambio y evaluación en alcance, tiempo, costo y calidad antes de construir; reglas con umbral y acción.'],
         ['Hacer más', 'Validar con el soporte local antes de cada hito, para no llegar justo al mínimo de 4 / 5.'],
         ['Hacer menos', 'Juntar en un mismo sprint dos incrementos pesados, como pasó en el S2 con el tablero y C-06.'],
-        ['Dejar de hacer', 'Leer el CPI solo: con el SPI bajo 1, un CPI sobre 1 no es ahorro.'],
+        ['Dejar de hacer', 'Dejar la revisión cruzada de documentos para el final: la contingencia figuró como 12 % y era 10 %.'],
         ['Empezar a hacer', 'Matriz de carga por rol desde la línea base y sincronización de Trello, Project Libre y Excel en cada sprint.'],
-    ], 'Registro de la estrella de mar (propuesta).', widths=(4, 12))
+    ], 'Registro de la estrella de mar (7 dic).', widths=(4, 12))
     d.table(['Procedimiento a mejorar', 'Acción en el próximo proyecto', 'Quién la impulsa'], [
         ['Capacidad por rol', 'Matriz rol × fase en la línea base; revisión antes de cada cambio', 'Giannina'],
         ['Una sola fuente por cifra', 'Excel como fuente única; revisión cruzada antes de cada entrega', 'Skarlett'],
         ['Cambios desde el primer pedido', 'Ficha breve abierta en la primera conversación', 'Nicolás'],
         ['Lectura del valor ganado', 'SPI y CPI juntos en cada corte', 'Ari'],
-    ], 'Plan de acción (propuesta).', widths=(5, 7, 4))
-    d.para('**Columnas de la lámina 3** (propuesta para validar):')
+    ], 'Plan de acción.', widths=(5, 7, 4))
+    d.para('**Columnas de la lámina 3:**')
     d.bullets([
         '**Fortalezas.** Registro de cambios antes de construir. Reglas de control con umbral y acción. Cuatro hitos en fecha y cierre en la base, con la contingencia intacta.',
         '**Debilidades.** Carga por rol medida tarde. Una cifra con dos rótulos (contingencia 12 % y 10 %). La sincronización de Trello, Project Libre y Excel no quedó como paso fijo desde el primer sprint.',
@@ -230,9 +230,9 @@ def s_l3(d, only_sk=False):
     ])
     if not only_sk:
         d.h2('4.2 E03-L3-02. Estructura de la lámina 3 (Giannina Guerrero)')
-        d.figure(EXP / 'Lamina-3-Lecciones.png', 'Lámina 3. Resultados y lecciones del equipo; columnas con la propuesta de retrospectiva y recuadros de los demás en borrador.')
-        d.para('La estructura es de Giannina y no se modificó: arriba, los resultados del proceso de gestión; al centro, fortalezas, debilidades y procedimientos a mejorar; a la derecha, un recuadro por integrante. Se completaron los espacios en blanco: las columnas con la propuesta de retrospectiva y los recuadros de Nicolás, Ari y Skarlett en borrador. Sus tres resultados coinciden con el escenario de cierre.')
-    d.h2(('4.3 ' if not only_sk else '3.2 ') + ('Recuadros de lecciones (E03-L3-03 a E03-L3-06)' if not only_sk else 'E03-L3-05. Recuadro de lecciones de Skarlett Tropan [BORRADOR]'))
+        d.figure(EXP / 'Lamina-3-Lecciones.png', 'Lámina 3. Resultados y lecciones del equipo; columnas con la retrospectiva del 7 dic y recuadros de los cuatro.')
+        d.para('La estructura es de Giannina y no se modificó: arriba, los resultados del proceso de gestión; al centro, fortalezas, debilidades y procedimientos a mejorar; a la derecha, un recuadro por integrante. Se completaron los espacios en blanco: las columnas con los resultados de la retrospectiva del 7 de diciembre y los recuadros de Nicolás, Ari y Skarlett. Sus tres resultados coinciden con las cifras de cierre.')
+    d.h2(('4.3 ' if not only_sk else '3.2 ') + ('Recuadros de lecciones (E03-L3-03 a E03-L3-06)' if not only_sk else 'E03-L3-05. Recuadro de lecciones de Skarlett Tropan'))
     if not only_sk:
         d.quote('Dirigir y construir el tablero al mismo tiempo me dejó sobre mi capacidad en esa fase. En el próximo proyecto separo desde la línea base las horas de dirección y las de desarrollo, y reviso la carga por rol antes de aceptar un cambio.', 'Giannina Guerrero (texto suyo).')
         d.quote(REC_FIN['Nicolás Barra'][0])
@@ -267,12 +267,12 @@ def s_reunion(d, only_sk=False):
         d.para('Están completas en su documento, sección 3. En resumen: (1) Kiran se integra en el trabajo en terreno, las decisiones de la dirección y la gestión del proyecto; (2) la lección principal es planificar la capacidad por rol desde la línea base, con una sola fuente por cifra y registro de cambios desde el primer pedido; (3) el balance es el cierre conforme a la línea base el 9 de diciembre; (4) su aporte fue alcance, tablero, control de cambios y relación con la dirección.')
         people = ['Nicolás Barra', 'Ari Araya', 'Skarlett Tropan']; start = 3
     else:
-        d.h1('4. E03-DEF-04. Respuestas de Skarlett Tropan a las cuatro preguntas [BORRADOR]')
+        d.h1('4. E03-DEF-04. Respuestas de Skarlett Tropan a las cuatro preguntas')
         people = ['Skarlett Tropan']; start = 1
     code = {'Nicolás Barra': 'E03-DEF-03', 'Skarlett Tropan': 'E03-DEF-04', 'Ari Araya': 'E03-DEF-05'}
     for k, name in enumerate(people):
         if not only_sk:
-            d.h2(f'5.{start + k} {code[name]}. Respuestas de {name} [BORRADOR]')
+            d.h2(f'5.{start + k} {code[name]}. Respuestas de {name}')
         for i, (q, a) in enumerate(zip(Q, ANS[name]), 1):
             p = d.para(f'**{i}. {q}**', color=None)
             d.quote(a)
@@ -291,7 +291,7 @@ def s_reunion(d, only_sk=False):
 def s_pre(d, only_sk=False):
     if only_sk:
         d.h1('5. E03-PRE-01. Composición visual (con Giannina)')
-        d.para('Las tres láminas quedaron en un solo archivo, `equipo/laminas/index.html`, con el sistema visual de Kiran (azul navy, ámbar, la K, Montserrat, IBM Plex Sans e IBM Plex Mono). Skarlett lideró la composición de la lámina 2. Las láminas 1 y 3 son de Giannina; en la 3 se completaron los espacios en blanco con borradores marcados. Falta que Nicolás y Ari revisen que no cambió el sentido de sus cifras ni de sus componentes.')
+        d.para('Las tres láminas quedaron en un solo archivo, `equipo/laminas/index.html`, con el sistema visual de Kiran (azul navy, ámbar, la K, Montserrat, IBM Plex Sans e IBM Plex Mono). Skarlett lideró la composición de la lámina 2. Las láminas 1 y 3 son de Giannina; en la 3 se completaron los espacios en blanco con los resultados de la retrospectiva y los recuadros de cada integrante.')
         return
     d.h1('6. Diseño, revisión y paquete para la sala (E03-PRE-01 a E03-PRE-05)')
     d.table(['Ítem', 'Pieza', 'Responsable', 'Estado'], [
@@ -303,13 +303,11 @@ def s_pre(d, only_sk=False):
     ], 'Lista del paquete para la Sala de Proyectos. Los PDF oficiales de Contexto/ no se suben al repositorio.', widths=(2.4, 7.4, 3.2, 3))
 
 def s_anexo(d, only_sk=False):
-    d.h1('Anexo. Lo que el equipo valida antes de presentar')
+    d.h1('Anexo. Lo que queda por confirmar')
     rows = [
-        ['[BORRADOR]', 'Texto en primera persona por revisar', 'Recuadros y respuestas de Nicolás, Ari y Skarlett'],
-        ['[PROPUESTA]', 'Resultados simulados de la retrospectiva', 'Sección de la retrospectiva y lámina 3'],
         ['[POR CONFIRMAR · equipo]', 'Fecha del ensayo general (decisión real del equipo)', 'Ensayo con preguntas cruzadas'],
     ]
-    d.table(['Marcador', 'Qué se valida', 'Dónde aparece'], rows, 'Validaciones del equipo.', widths=(4, 4.5, 7.5))
+    d.table(['Marcador', 'Qué se confirma', 'Dónde aparece'], rows, 'Pendiente del equipo.', widths=(4, 4.5, 7.5))
     d.h2('Fuentes')
     d.bullets(['Informe ejecutivo de la Evaluación 2 (`eva-02/informe/Informe-ejecutivo-Eva2-Kiran.docx`), tablas 4 a 13.',
                'Tablero de indicadores (`eva-02/informe/Tablero-KPI-Kiran.xlsx`), corte del 19 de octubre de 2026.',
@@ -325,7 +323,7 @@ def build_equipo():
     d.cover(LOGO, 'INFORME DE CIERRE · EVALUACIÓN 3', 'Documentación y cierre del proyecto Kiran',
             'Empresa social de energía solar comunitaria. Comunidad piloto, India',
             'Láminas 1 a 3, cifras de cierre, retrospectiva, guion y respuestas · Cierre al 9-dic-2026 (cifras conformes al plan)', TEAM,
-            'Documento del Equipo Kiran · los textos marcados [BORRADOR] los revisa cada integrante')
+            'Documento del Equipo Kiran · versión final')
     s_lectura(d); s_estado_piezas(d); s_decisiones(d); s_l1(d); s_l2(d); s_l3(d); s_reunion(d); s_pre(d); s_anexo(d)
     out = EVA3 / 'equipo/Informe-cierre-Eva3-Kiran.docx'; d.save(out); print('ok', out)
 

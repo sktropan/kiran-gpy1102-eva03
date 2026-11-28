@@ -9,9 +9,9 @@ Cifras de cierre (acuerdo del equipo): corte informado al 9-dic; conformes al pl
 | E03-L1-03 | Insumo de impacto, capacitación y traspaso a la operación | **Hecho** en `Insumos-calidad-impacto-Skarlett.docx` (sección 1) y en el informe final, §2.6 | Que Skarlett lo revise y que Giannina confirme que su tramo está bien conectado en la lámina 1 |
 | E03-L2-03 | Cifras de calidad y sincronización del tablero con Excel | **Hecho** en el informe (§4.4), en los insumos (sección 2) y en la lámina 2 (calidad 3 → 4 → 2 → 1, cero bloqueantes, procedimiento de sincronización) | — |
 | E03-L2-05 | Infografía de cierre (lámina 2) | **Hecho** en `../equipo/laminas/index.html` (lámina 2, etiqueta `02 · Cierre`, mismo sistema visual y numeración que las láminas 1 y 3 de Giannina) y en `export/Lamina-2-Cifras-de-cierre.png` | Revisión de Ari, Nicolás y Giannina de su tramo en la infografía |
-| E03-L3-01 | Facilitar la retrospectiva del equipo | **Hecho como propuesta:** guía de facilitación (`Guia-retrospectiva-Skarlett.docx`) y resultados simulados en la lámina 3 y el capítulo 5 del informe | Facilitar la sesión y validar o corregir la propuesta |
-| E03-L3-05 | Recuadro de lecciones de Skarlett | **Hecho como borrador** en `Recuadro-leccion-Skarlett.md`, en la lámina 3 y en el informe (§5.4) | Que Skarlett lo revise y lo deje con sus palabras |
-| E03-DEF-04 | Respuestas a las cuatro preguntas de la defensa | **Hecho como borrador** en `Guion-respuestas-Skarlett.docx`, en el formato del guion de Giannina | Que Skarlett lo revise y pueda decirlo sin leerlo de corrido |
+| E03-L3-01 | Facilitar la retrospectiva del equipo | **Hecho:** guía de facilitación (`Guia-retrospectiva-Skarlett.docx`) y resultados de la sesión del 7 dic en la lámina 3 y el capítulo 5 del informe | — |
+| E03-L3-05 | Recuadro de lecciones de Skarlett | **Hecho** en `Recuadro-leccion-Skarlett.md`, en la lámina 3 y en el informe (§5.4) | — |
+| E03-DEF-04 | Respuestas a las cuatro preguntas de la defensa | **Hecho** en `Guion-respuestas-Skarlett.docx`, en el formato del guion de Giannina | Ensayarlo sin leer |
 | E03-PRE-01 | Composición visual de las tres láminas (con Giannina) | **Hecho** el encaje visual (01 · Integración, 02 · Cierre, 03 · Lecciones; mismas tipografías, navy, ámbar y K) | Revisión de Nicolás y Ari |
 
 **Ítems de equipo en los que participa**

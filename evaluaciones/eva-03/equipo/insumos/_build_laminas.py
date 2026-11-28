@@ -1,6 +1,6 @@
 """Arma equipo/laminas/index.html a partir de las láminas de Giannina.
 - Lámina 1 y 3: contenido de Giannina sin cambios de texto. Se agregan marcadores de revisión
-  y se completan los espacios en blanco de la lámina 3 con borradores marcados.
+  y se completan los espacios en blanco de la lámina 3 con los resultados de la retrospectiva del 7 dic.
 - Lámina 2: infografía de cierre (E03-L2-05). Cifras al 19-oct-2026 reales (Eva 2); desde el 9-nov,
   cifras conformes al plan (acuerdo del equipo), iguales a las de final/fuente/_comun.py.
 """
@@ -70,7 +70,7 @@ CSS = r'''
 .balance b{color:#fbf8f2;font-family:var(--font-display)}
 .balance .pend{background:transparent;color:var(--amber);border-color:var(--amber)}
 .card.tight{padding:16px 20px}
-/* Lámina 3: borradores agregados sobre la plantilla de Giannina */
+/* Lámina 3: resultados de la retrospectiva sobre la plantilla de Giannina */
 .draft-tag{display:inline-block;margin:2px 0 6px;font:600 12.5px/1.2 var(--font-data);letter-spacing:.06em;text-transform:uppercase;color:var(--amber-ink)}
 .dl{list-style:none;display:flex;flex-direction:column;gap:12px}
 .dl li{font:400 16px/1.38 var(--font-body);color:var(--navy);padding-left:14px;border-left:2px solid var(--line)}
@@ -155,25 +155,31 @@ L2 = f'''
 '''
 
 # ---------- Lámina 3: completar espacios en blanco ----------
-DT = '<span class="draft-tag">Propuesta de la retro del 7 dic · se valida en la reunión</span>'
+DT = '<span class="draft-tag">Retrospectiva del 7 dic</span>'
 COLS = {
  'Lo que el equipo hizo bien y conviene repetir.': [
    'Evaluamos cada solicitud (C-01 a C-06) en alcance, tiempo, costo y calidad antes de construir.',
    'Reglas de control con umbral y acción escritos: 3 días de atraso, 10 % de desviación, puntaje 4 / 5, 5 defectos por 1.000 líneas.',
-   'Cuatro hitos en fecha y cierre en la base, con la contingencia intacta.'],
+   'Cuatro hitos en fecha y cierre en la base, con la contingencia intacta.',
+   'Calidad bajo el umbral en los cuatro cortes, con cero bloqueantes abiertos.',
+   'Cada corte se cerró con evidencia del Tablero-KPI, no con opinión.'],
  'Lo que nos costó o nos frenó durante la gestión.': [
    'Medimos la carga por rol tarde: Giannina 133,3 %, Nicolás 115,4 % y técnico local 144,7 % en su fase.',
    'Una misma cifra con dos rótulos: la contingencia figuró como 12 % y es 10 % de la base.',
-   'La sincronización de Trello, Project Libre y Excel no quedó como paso fijo desde el primer sprint; se formalizó en el camino.'],
+   'La sincronización de Trello, Project Libre y Excel no quedó como paso fijo desde el primer sprint; se formalizó en el camino.',
+   'El primer hito se aceptó justo en el mínimo, con 4 / 5.',
+   'Dos incrementos pesados en el mismo sprint: tablero y C-06 en el S2.'],
  'Qué cambiaríamos en un próximo proyecto y cómo.': [
    'Armar la matriz de carga por rol junto con la línea base y revisarla antes de aceptar cada cambio.',
    'Sincronizar Trello, Project Libre y Excel como paso fijo del cierre de sprint, con responsable y fecha.',
-   'Abrir la ficha de cambio desde la primera conversación, para que nada llegue al backlog por fuera.'],
+   'Abrir la ficha de cambio desde la primera conversación, para que nada llegue al backlog por fuera.',
+   'Validar con el soporte local antes de cada hito, para no llegar justo al mínimo.',
+   'Fijar el tope de API y la lectura de consumo antes de habilitar un servicio de nube.'],
 }
 PEOPLE = {
  'Nicolás Barra': 'Sostuve el inventario con 115,4 % de carga sin mover la ruta crítica, pero lo vimos cuando ya estaba encima. En el próximo proyecto estimo cada cambio técnico, como C-05, antes de que entre al backlog y reviso la carga del sprint antes de comprometer historias.',
  'Skarlett Tropan': 'Medir la calidad con un umbral fijo, 5 defectos por 1.000 líneas y cero bloqueantes, nos dejó cerrar cada corte con evidencia y no con opinión. En el próximo proyecto dejo la sincronización de Trello con el Excel como paso fijo de cada sprint y saco el informe de impacto de esa misma fuente.',
- 'Ari Araya': 'Registrar el gasto cada quincena y tener escrita la regla de detención sobre 10 % nos dejó cerrar en la base, sin tocar la contingencia. Aprendí que un CPI sobre 1 con el trabajo atrasado no es ahorro. En el próximo proyecto fijo el tope de API y la lectura de consumo antes de habilitar cualquier servicio de nube.',
+ 'Ari Araya': 'Registrar el gasto cada quincena y tener escrita la regla de detención sobre 10 % nos dejó cerrar en la base, sin tocar la contingencia. Aprendí que el techo se protege antes de construir: diferir C-05 evitó pedir US$ 21.040 y la API cerró en US$ 0. En el próximo proyecto fijo el tope de API y la lectura de consumo antes de habilitar cualquier servicio de nube.',
 }
 
 def build():
@@ -197,8 +203,8 @@ def build():
         pat = re.compile(r'<div class="card person"><div class="who"><strong>' + name +
                          r'</strong><span>([^<]*)</span></div><p class="guide">[^<]*</p><div class="write"></div></div>')
         m = pat.search(h); assert m, name
-        h = h[:m.start()] + (f'<div class="card person draft"><div class="who"><strong>{name}</strong><span>{m.group(1)}</span></div>'
-             f'<span class="draft-tag" style="margin:0">Borrador · {name.split()[0]} revisa y ajusta</span><p class="mine draft">{txt}</p></div>') + h[m.end():]
+        h = h[:m.start()] + (f'<div class="card person"><div class="who"><strong>{name}</strong><span>{m.group(1)}</span></div>'
+             f'<p class="mine">{txt}</p></div>') + h[m.end():]
     out = EVA3 / 'equipo/laminas/index.html'
     out.write_text(h, encoding='utf-8')
     print('ok', out)

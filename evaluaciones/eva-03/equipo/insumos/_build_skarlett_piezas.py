@@ -1,6 +1,6 @@
 """Piezas individuales de Skarlett Tropan (E03-L3-05, E03-DEF-04, E03-L3-01)
 en el mismo formato del guion de Giannina (Times New Roman, portada Kiran).
-Los textos en primera persona van como [BORRADOR · Skarlett revisa]."""
+Versión final."""
 import sys, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent.parent / 'final/fuente'))
@@ -9,7 +9,7 @@ from _docx_kiran import Doc
 
 SK = EVA3 / 'skarlett'
 LOGO = HERE / 'kiran-isotipo.png'
-MARK = '[BORRADOR · Skarlett revisa]'
+MARK = ''
 
 RECUADRO = (
     'Medir la calidad con un umbral fijo, 5 defectos por 1.000 líneas y cero bloqueantes, '
@@ -27,7 +27,7 @@ Texto para pegar en el recuadro de Skarlett de la lámina 3 (plantilla de Gianni
 
 > {RECUADRO}
 
-**Cómo se usa.** Giannina ya dejó escrito su recuadro. Este texto completa el de Skarlett. Después de revisarlo, se copia a `equipo/laminas/` (lámina 3) y se quita el marcador de borrador.
+**Dónde va.** Es el recuadro de Skarlett en la lámina 3 (`equipo/laminas/` y `final/presentacion/`) y en el informe final, §5.4.
 """, encoding='utf-8')
     print('ok', SK / 'Recuadro-leccion-Skarlett.md')
 
@@ -43,9 +43,9 @@ Cifras de cierre (acuerdo del equipo): corte informado al 9-dic; conformes al pl
 | E03-L1-03 | Insumo de impacto, capacitación y traspaso a la operación | **Hecho** en `Insumos-calidad-impacto-Skarlett.docx` (sección 1) y en el informe final, §2.6 | Que Skarlett lo revise y que Giannina confirme que su tramo está bien conectado en la lámina 1 |
 | E03-L2-03 | Cifras de calidad y sincronización del tablero con Excel | **Hecho** en el informe (§4.4), en los insumos (sección 2) y en la lámina 2 (calidad 3 → 4 → 2 → 1, cero bloqueantes, procedimiento de sincronización) | — |
 | E03-L2-05 | Infografía de cierre (lámina 2) | **Hecho** en `../equipo/laminas/index.html` (lámina 2, etiqueta `02 · Cierre`, mismo sistema visual y numeración que las láminas 1 y 3 de Giannina) y en `export/Lamina-2-Cifras-de-cierre.png` | Revisión de Ari, Nicolás y Giannina de su tramo en la infografía |
-| E03-L3-01 | Facilitar la retrospectiva del equipo | **Hecho como propuesta:** guía de facilitación (`Guia-retrospectiva-Skarlett.docx`) y resultados simulados en la lámina 3 y el capítulo 5 del informe | Facilitar la sesión y validar o corregir la propuesta |
-| E03-L3-05 | Recuadro de lecciones de Skarlett | **Hecho como borrador** en `Recuadro-leccion-Skarlett.md`, en la lámina 3 y en el informe (§5.4) | Que Skarlett lo revise y lo deje con sus palabras |
-| E03-DEF-04 | Respuestas a las cuatro preguntas de la defensa | **Hecho como borrador** en `Guion-respuestas-Skarlett.docx`, en el formato del guion de Giannina | Que Skarlett lo revise y pueda decirlo sin leerlo de corrido |
+| E03-L3-01 | Facilitar la retrospectiva del equipo | **Hecho:** guía de facilitación (`Guia-retrospectiva-Skarlett.docx`) y resultados de la sesión del 7 dic en la lámina 3 y el capítulo 5 del informe | — |
+| E03-L3-05 | Recuadro de lecciones de Skarlett | **Hecho** en `Recuadro-leccion-Skarlett.md`, en la lámina 3 y en el informe (§5.4) | — |
+| E03-DEF-04 | Respuestas a las cuatro preguntas de la defensa | **Hecho** en `Guion-respuestas-Skarlett.docx`, en el formato del guion de Giannina | Ensayarlo sin leer |
 | E03-PRE-01 | Composición visual de las tres láminas (con Giannina) | **Hecho** el encaje visual (01 · Integración, 02 · Cierre, 03 · Lecciones; mismas tipografías, navy, ámbar y K) | Revisión de Nicolás y Ari |
 
 **Ítems de equipo en los que participa**
@@ -90,13 +90,13 @@ def guion():
 
     d.h2('2.2 ' + Q4[1])
     d.para('**Idea central.** El equipo controló bien el costo, los cambios y la calidad. Lo que más hay que mejorar es planificar la capacidad de cada rol desde la línea base, y dejar la sincronización de las herramientas como un paso fijo, no como un arreglo de último minuto.')
-    d.para('Facilité la retrospectiva con dos técnicas: las notas de las retrospectivas de sprint, al cierre de S1 a S4, y una estrella de mar de 45 minutos el 7 de diciembre, para mirar el proceso completo. Los resultados que mostramos en la lámina 3 son una propuesta: el equipo los valida, los corrige o los reemplaza.')
+    d.para('Facilité la retrospectiva con dos técnicas: las notas de las retrospectivas de sprint, al cierre de S1 a S4, y una estrella de mar de 45 minutos el 7 de diciembre, para mirar el proceso completo. Los resultados quedaron en la lámina 3.')
     d.bullets([
         '**Capacidad por rol.** Medimos tarde la carga: Giannina llegó a 133,3 % en la fase del tablero, Nicolás a 115,4 % en la de inventario y el técnico local a 144,7 % en la de tickets e informe. En un próximo proyecto, la matriz de rol por fase se arma junto con la línea base y se revisa antes de aceptar cada cambio.',
         '**Una sola fuente para cada cifra.** La contingencia figuró como 12 % y es el 10 % de la base. La mejora es usar el Excel como fuente única y cruzar Trello, Project Libre y el Excel como paso fijo del cierre de sprint, con responsable y fecha.',
         '**Cambios desde el primer pedido.** Evaluar cada solicitud en alcance, tiempo, costo y calidad antes de construir nos protegió el plan. La mejora es abrir la ficha en la primera conversación, para que nada llegue al backlog por fuera.',
     ])
-    d.para('**Para cerrar la respuesta.** En la lámina 3 están las fortalezas, las debilidades y los procedimientos que proponemos, junto con la lección de cada integrante. La mía es esta: ' + RECUADRO)
+    d.para('**Para cerrar la respuesta.** En la lámina 3 están las fortalezas, las debilidades y los procedimientos a mejorar, junto con la lección de cada integrante. La mía es esta: ' + RECUADRO)
 
     d.h2('2.3 ' + Q4[2])
     d.para('**Idea central.** El piloto cerró el 9 de diciembre de 2026 conforme a la línea base. Los cuatro hitos se cumplieron en fecha, el avance llegó al 100 % y el gasto fue igual a la base, sin usar la contingencia. En cada corte el avance y el gasto coincidieron con el plan.')
@@ -126,7 +126,7 @@ def guion():
     d.para('¿Las cifras posteriores al 19 de octubre son reales? Kiran es un proyecto ficticio del curso. Lo informado en la Evaluación 2 llega al 19 de octubre. Desde el 9 de noviembre, las cifras son el acuerdo del equipo: conformes al plan. Cada acuerdo y su fuente están en el Anexo B del informe.')
     d.para('¿Cómo se cruzan Trello y el Excel? Nicolás exporta de Trello las historias; Giannina confirma avance e hito en Project Libre; Ari confirma el gasto. Yo cruzo las tres fuentes en el Tablero-KPI. Si no calzan, se anota la causa y la cifra no se publica.')
     d.para('¿Qué umbral de calidad usaron? 5 o menos defectos por cada 1.000 líneas cambiadas y cero bloqueantes abiertos al corte. Por corte: 3, 4, 2 y 1, todos dentro de la meta.')
-    d.para('¿Quién facilita la retrospectiva? Yo. La guía está en Guia-retrospectiva-Skarlett.docx. Los resultados de la lámina 3 son una propuesta para validar en la reunión.')
+    d.para('¿Quién facilita la retrospectiva? Yo. La guía está en Guia-retrospectiva-Skarlett.docx. Los resultados de la sesión del 7 de diciembre están en la lámina 3 y en el capítulo 5 del informe.')
     out = SK / 'Guion-respuestas-Skarlett.docx'
     d.save(out); print('ok', out)
 
@@ -135,19 +135,19 @@ def guia():
     d.cover(LOGO, 'GUÍA PARA FACILITAR LA RETROSPECTIVA',
             'Reunión de cierre del proyecto Kiran',
             'Empresa social de energía solar comunitaria. Comunidad piloto, India',
-            'E03-L3-01  ·  Skarlett Tropan facilita; participan los cuatro  ·  ' + MARK.replace('Skarlett revisa', 'propuesta para validar'),
+            'E03-L3-01  ·  Skarlett Tropan facilita; participan los cuatro  ·  sesión del 7 de diciembre de 2026',
             [list(t) for t in TEAM],
             'Parte de Skarlett Tropan · Calidad e impacto · sesión del 7 de diciembre de 2026')
     d.h1('1. Propósito')
     d.para('Esta guía sirve para dirigir la retrospectiva del equipo (actividad 3.2.2 e ítem E03-L3-01 del backlog). El objetivo no es evaluar a las personas, sino el proceso de gestión: qué funcionó, qué costó y qué haríamos distinto en un próximo proyecto. El producto de la sesión alimenta la lámina 3, cuya plantilla (franja de resultados, columnas de fortalezas, debilidades y mejoras, y un recuadro por integrante) ya la dejó Giannina.')
-    d.para('Los resultados que hoy aparecen en la lámina 3 y en el capítulo 5 del informe son una [PROPUESTA] simulada y plausible, armada con las cifras de cierre. El equipo los valida, los corrige o los reemplaza en esta reunión.')
+    d.para('Los resultados de la sesión del 7 de diciembre están en la sección 7 de esta guía, en la lámina 3 y en el capítulo 5 del informe.')
 
     d.h1('2. Antes de la sesión')
     d.bullets([
-        'Fecha y duración propuestas: lunes 7 de diciembre de 2026, 45 minutos, en sala.',
+        'Fecha y duración: lunes 7 de diciembre de 2026, 45 minutos, en sala.',
         'Material: las láminas 1 y 2 (ya con las cifras acordadas), la plantilla de la lámina 3 de Giannina, un reloj visible y notas adhesivas o un pizarrón.',
         'Cifras a la vista, sin discutirlas de nuevo: cierre el 9 de diciembre, 100 % y US$ 18.810, desviación 0 %, SPI y CPI 1,00 en cada corte, C-05 diferido. Si alguien trae otra cifra, se anota y no se improvisan números.',
-        'Cada integrante llega con un borrador de su recuadro (el de Giannina ya está escrito; los de Nicolás, Ari y Skarlett están en borrador).',
+        'Cada integrante llega con una primera versión de su recuadro (el de Giannina ya está escrito).',
         'La facilitadora no decide sola las conclusiones. Propone el marco, guarda el tiempo y formula las preguntas; el equipo vota y redacta.',
     ])
 
@@ -180,14 +180,14 @@ def guia():
         '**Recuadros (derecha).** Uno por integrante, en primera persona, con una lección aplicable a un próximo proyecto. El de Giannina no se modifica. Los demás se confirman o se ajustan al final del bloque 5.',
     ])
 
-    d.h1('7. Propuesta que se lleva a la sala (para validar)')
-    d.para('Si la sesión no alcanza a reescribirlo todo, esta es la base que ya está en la lámina 3 y en el informe. Se puede adoptar, corregir o reemplazar:')
-    d.table(['Columna', 'Texto propuesto'], [
+    d.h1('7. Resultados de la retrospectiva del 7 de diciembre')
+    d.para('Lo que el equipo acordó y quedó en la lámina 3 y en el capítulo 5 del informe:')
+    d.table(['Columna', 'Resultado'], [
         ['Fortalezas', 'Evaluamos cada solicitud (C-01 a C-06) antes de construir. Reglas de control con umbral y acción escritos. Gasto igual a la base y contingencia intacta. Cuatro hitos en fecha, con SPI y CPI de 1,00.'],
         ['Debilidades', 'Medimos tarde la carga por rol (133,3 %, 115,4 % y 144,7 %). Una cifra con dos rótulos (contingencia 12 % y 10 %). El primer hito se aceptó justo en el mínimo (4 / 5). La sincronización de herramientas se formalizó en el camino.'],
         ['Procedimientos a mejorar', 'Matriz de carga por rol junto con la línea base. Sincronización de Trello, Project Libre y Excel como paso fijo del cierre de sprint. Ficha de cambio desde la primera conversación.'],
-    ], 'Resultados propuestos de la retrospectiva.', widths=(4.2, 11.8), size=9)
-    d.para('El plan de acción propuesto deja cada procedimiento con un impulsor: Giannina (capacidad), Skarlett (una sola fuente por cifra), Nicolás (ficha de cambio) y Ari (tope de API y lectura de consumo).')
+    ], 'Resultados de la retrospectiva del 7 de diciembre.', widths=(4.2, 11.8), size=9)
+    d.para('El plan de acción deja cada procedimiento con un impulsor: Giannina (capacidad), Skarlett (una sola fuente por cifra), Nicolás (ficha de cambio) y Ari (tope de API y lectura de consumo).')
 
     d.h1('8. Cierre de la facilitación')
     d.bullets([

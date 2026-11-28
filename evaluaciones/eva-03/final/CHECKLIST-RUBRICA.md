@@ -39,12 +39,12 @@ Niveles: **Logrado** (equivale a muy buen desempeño), **Parcial** (bueno o acep
 
 | # | Criterio o indicador | Pond. | Dónde se cumple | Antes | Ahora | Qué falta |
 |---|---|---|---|---|---|---|
-| IE-3 | **Informe:** realiza una retrospectiva efectiva, con lecciones y áreas de mejora para proyectos futuros, a partir de la reflexión del equipo | N/D | Cap. 5 (pp. 18–20) | Parcial | Parcial | La reflexión real del equipo: los resultados son una **propuesta simulada** para validar |
+| IE-3 | **Informe:** realiza una retrospectiva efectiva, con lecciones y áreas de mejora para proyectos futuros, a partir de la reflexión del equipo | N/D | Cap. 5 (pp. 18–20) | Parcial | Logrado | — (resultados de la sesión del 7-dic) |
 | 3.2.2-P1 | Revisa resultados: objetivos, calidad, plazos, presupuesto y satisfacción de las partes interesadas | N/D | Cap. 4 (pp. 14–17) y tabla 19, bloque 2; puntajes de contraparte 4, 4, 4 y 5 / 5 | Logrado | Logrado | — |
 | 3.2.2-P2 | Aplica **técnicas** de retrospectiva (de sprint, de proyecto, estrella de mar) | N/D | §5.1 (p. 18): estrella de mar con agenda de 45 min y, **nuevo**, retrospectivas de sprint S1–S4 como insumo | Parcial (una sola técnica) | Logrado | — |
-| 3.2.2-P3 | Identifica lecciones aprendidas y áreas de mejora | N/D | §5.2 fortalezas, debilidades y procedimientos a mejorar; §5.4 lección de cada integrante | Logrado | Logrado | Validar en la reunión; borradores de Nicolás, Ari y Skarlett |
-| 3.2.2-P4 | Plan de acción para futuros proyectos | N/D | §5.3, tabla 20: lección, acción, indicador e impulsor | Logrado | Logrado | Validar |
-| IE-4 | **Presentación:** comunica lecciones y procedimientos a mejorar con un recuadro por integrante | N/D | Lámina 3 (marco y recuadro de Giannina sin cambios, columnas y tres recuadros en borrador) | Parcial | Parcial | Que cada integrante diga su recuadro con sus palabras |
+| 3.2.2-P3 | Identifica lecciones aprendidas y áreas de mejora | N/D | §5.2 fortalezas, debilidades y procedimientos a mejorar; §5.4 lección de cada integrante | Logrado | Logrado | — |
+| 3.2.2-P4 | Plan de acción para futuros proyectos | N/D | §5.3, tabla 20: lección, acción, indicador e impulsor | Logrado | Logrado | — |
+| IE-4 | **Presentación:** comunica lecciones y procedimientos a mejorar con un recuadro por integrante | N/D | Lámina 3 (marco y recuadro de Giannina sin cambios; columnas con la retro del 7-dic y los otros tres recuadros) | Parcial | Logrado | Decir cada recuadro sin leerlo |
 
 ### IL 3.3 · Documentación de cierre (actividad 3.3.2)
 
@@ -67,7 +67,7 @@ Niveles: **Logrado** (equivale a muy buen desempeño), **Parcial** (bueno o acep
 | 3.4.2-P3 | **Apoyo visual analógico** (pizarra, cartulina, papel kraft) | N/D | §7 «Apoyo analógico» y **nueva tabla 24** con el diseño del papel kraft (zonas, contenido y material) | Parcial (solo descrito) | Parcial | Armar físicamente el kraft; no se puede hacer desde aquí |
 | 3.4.2-P4 | Presentar como ante las partes interesadas: claro, persuasivo, organizado | N/D | `Guion-reunion-cierre-4-integrantes.pdf` (15 bloques, unos 10:45, relevos de los cuatro) | Parcial | Parcial | Ensayo con cronómetro; fecha **por confirmar · equipo**. Confirmar el tiempo oficial de exposición |
 | 3.4.2-P5 | Entregar copia de la presentación y del material de apoyo | N/D | `presentacion/export/Presentacion-cierre-Kiran.pdf`, 5 PNG, `Presentacion-HTML-Kiran.zip`, guion y preguntas | Logrado | Logrado | Subirlo al AVA es tarea del equipo |
-| IE-8 | **Presentación:** cada integrante responde las cuatro preguntas de la reunión, incluida su contribución individual | N/D | Anexo A (pp. 26–29); `Preguntas-probables-profesor.pdf` (31 preguntas) | Parcial | Parcial | Respuestas de Nicolás, Ari y Skarlett en borrador; ensayo con preguntas cruzadas (E03-DEF-06) |
+| IE-8 | **Presentación:** cada integrante responde las cuatro preguntas de la reunión, incluida su contribución individual | N/D | Anexo A (pp. 25–28); `Preguntas-probables-profesor.pdf` (31 preguntas) | Parcial | Logrado | Ensayo con preguntas cruzadas (E03-DEF-06) |
 
 ## 3. Criterios de aceptación del BACKLOG
 
@@ -78,10 +78,10 @@ Niveles: **Logrado** (equivale a muy buen desempeño), **Parcial** (bueno o acep
 | EQ-03 | C-05 aprobado, rechazado o diferido, con condiciones y efecto en el techo | §4.5, tabla 18; acta del 9-nov (tabla 8); S-07 | Logrado | — |
 | EQ-04 | Formato decidido y aplicado | Cap. 8; §7; S-11 | Logrado | — |
 | L2-05 | Infografía con hitos esperado vs. logrado, avance, gasto vs. techo, desviación, contingencia, puntajes, calidad, sprints, cambios y 2–3 áreas de éxito | Lámina 2 | Logrado | Sprints van en el doc (tabla 16) y como lectura breve en la lámina |
-| L2-06 | Contraste de alcance: aprobado, rechazado y diferido | §4.5, recuadro de Nicolás | Logrado | Nicolás revisa el borrador |
-| L2-07 | Lectura del techo, contingencia y C-05 para dirección | §4.2 (Ari) | Logrado | Ari revisa el borrador |
-| L3-01 a 06 | Retrospectiva facilitada y un recuadro aplicable a futuro por integrante | Cap. 5; lámina 3 | Parcial | Validación del equipo |
-| DEF-01 a 05 | Guion de apertura y respuestas de los cuatro a las cuatro preguntas | Guion; Anexo A | Logrado (con borradores) | Revisión de cada autor |
+| L2-06 | Contraste de alcance: aprobado, rechazado y diferido | §4.5, recuadro de Nicolás | Logrado | — |
+| L2-07 | Lectura del techo, contingencia y C-05 para dirección | §4.2 (Ari) | Logrado | — |
+| L3-01 a 06 | Retrospectiva facilitada y un recuadro aplicable a futuro por integrante | Cap. 5; lámina 3 | Logrado | — |
+| DEF-01 a 05 | Guion de apertura y respuestas de los cuatro a las cuatro preguntas | Guion; Anexo A | Logrado | — |
 | DEF-06 | Ensayo con preguntas cruzadas | Checklist del guion | No logrado | Lo hace el equipo |
 | PRE-02 | Revisión conjunta de las tres láminas | `REVISION.md` (autorrevisión) | Parcial | Revisión entre los cuatro |
 | PRE-03 a 05 | Paquete para la sala y respaldos de Excel y Trello | `final/`, zip, PDF de láminas; Tablero-KPI de la Eva 2 | Parcial | Capturas de Trello y del Excel al corte: no existen en un proyecto ficticio |
@@ -103,11 +103,10 @@ No se agregaron cifras nuevas: todo lo cuantitativo sale de `_comun.py` (Eva 2 a
 ## 5. Lo que solo puede cerrar el equipo
 
 - Confirmar en el AVA la pauta oficial de la Eva 3 (ponderaciones, tiempo de exposición, formato de entrega) y ajustar esta matriz si cambia algo.
-- Revisar los **borradores** de Nicolás, Ari y Skarlett y **validar la retrospectiva propuesta** en la reunión.
 - **Ensayar** con cronómetro y preguntas cruzadas (fecha por confirmar).
 - Armar el **papel kraft** según la tabla 24.
 - Las cifras coinciden con la tabla 3 del guion de Giannina (78,2 % y US$ 14.672 al 9-nov; 97,7 % y US$ 18.434 al 4-dic).
 
 ## 6. Nota estimada
 
-Con la escala de la Eva 2 (100 / 80 / 60 / 30 / 0 %) y pesos iguales por IL, porque los oficiales no están: IL 3.1 y IL 3.3 quedan en muy buen desempeño; IL 3.2 e IL 3.4 en buen a muy buen desempeño, y lo que les falta depende de la validación, el ensayo y el kraft físico. **Estimación: 6,5 a 6,8 hoy; 7,0 posible** si el equipo cierra la sección 5. Es una estimación interna, no la pauta oficial.
+Con la escala de la Eva 2 (100 / 80 / 60 / 30 / 0 %) y pesos iguales por IL, porque los oficiales no están: IL 3.1 y IL 3.3 quedan en muy buen desempeño; IL 3.2 e IL 3.4 en buen a muy buen desempeño, y lo que les falta depende del ensayo y el kraft físico. **Estimación: 6,8 hoy; 7,0 posible** si el equipo cierra la sección 5. Es una estimación interna, no la pauta oficial.

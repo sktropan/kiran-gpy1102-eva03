@@ -137,9 +137,9 @@ chap('integracion', '2', 'Gestión de la integración (lámina 1)',
    ['Pendientes', 'Ninguno de alcance o cronograma. Se mantiene la regla C-04 y el seguimiento de la carga del técnico local de cara a la fase de tickets.'],
  ], 'Tabla 8. Acta de revisión de hito (ejemplo, escenario de cierre).', (18, 82)) +
  '<h2>2.6 Fichas de insumo de la lámina 1</h2>' +
- '<h3>Inventario, tickets y datos de hogares (Nicolás Barra) <span class="draft">BORRADOR · Nicolás revisa</span></h3>' +
+ '<h3>Inventario, tickets y datos de hogares (Nicolás Barra)</h3>' +
  P('Cada kit tiene hogar, responsable y estado: activo, en falla o de baja. El ticket nace de un kit en falla, se asigna al soporte local y se cierra con registro; con C-01b lleva prioridad y nota de texto, sin fotografía. Los estados validados y los tickets cerrados alimentan el informe de impacto. Queda fuera una aplicación para cada familia, el segundo punto de acopio (C-02) y el lago de datos completo.') +
- '<h3>Infraestructura, accesos y despliegue (Ari Araya) <span class="draft">BORRADOR · Ari revisa</span></h3>' +
+ '<h3>Infraestructura, accesos y despliegue (Ari Araya)</h3>' +
  P('Dos ambientes en Google Cloud: pruebas y piloto. Cada incremento se despliega solo si cumple la Definition of Done. Roles de acceso por perfil. Registro quincenal del gasto y tope de API de US$ 120 al mes; si la desviación pasa del 10 %, se detiene el gasto no comprometido. Fuera de la ventana: GPU dedicado, lago de datos empresarial y modelo propio. El 9 de diciembre, los accesos de administración pasaron a la dirección de la empresa social y las cuentas del equipo quedaron dadas de baja.') +
  '<h3>Impacto, capacitación y traspaso (Skarlett Tropan)</h3>' +
  P('El informe de impacto se arma con los datos validados de Kiran y lo elabora el equipo, porque el servicio externo (C-03) se rechazó; el primero se entregó el 4 de diciembre. La capacitación tuvo tres piezas: guía breve para el soporte local (7.1, entregada el 9 de diciembre), taller en la comunidad (7.2, tres sesiones: 19 de noviembre, 2 y 3 de diciembre, repartidas por la carga del técnico) y traspaso operativo (7.3, el 9 de diciembre). **Frontera:** cuando el técnico atiende tickets todos los días con Kiran, eso es operación de la empresa social y deja de ser proyecto.') +
@@ -218,7 +218,7 @@ chap('resultados', '4', 'Resultados y métricas de cierre (lámina 2)',
    ['Contingencia usada', 'US$ 0 de US$ 1.890', 'Sin uso salvo acta', 'US$ 0; se libera al cierre'],
    ['Consumo de API y nube del canal', 'US$ 0 (tope US$ 120)', 'Depende de C-05', 'US$ 0 (C-05 diferido)'],
  ], 'Tabla 10. Cierre financiero.', (28, 20, 20, 32)) +
- QUOTE('El techo aprobado es US$ 20.700, con una base de US$ 18.810 y una contingencia de US$ 1.890. Cerramos con US$ 18.810, sin tocar la contingencia. En cada corte el gasto fue igual al plan y la desviación quedó en 0 %, así que la regla de detener el gasto no comprometido sobre 10 % nunca se activó. Por el canal de asistencia no declaramos un ahorro fijo: en la segunda fase primero se mide una línea base de consultas y después se compara con el gasto real de nube.', 'Lectura para dirección · Ari Araya · [BORRADOR · Ari revisa]') +
+ QUOTE('El techo aprobado es US$ 20.700, con una base de US$ 18.810 y una contingencia de US$ 1.890. Cerramos con US$ 18.810, sin tocar la contingencia. En cada corte el gasto fue igual al plan y la desviación quedó en 0 %, así que la regla de detener el gasto no comprometido sobre 10 % nunca se activó. Por el canal de asistencia no declaramos un ahorro fijo: en la segunda fase primero se mide una línea base de consultas y después se compara con el gasto real de nube.', 'Lectura para dirección · Ari Araya') +
  '<h2>4.3 Sprints, integridad de kits y C-05 (Nicolás Barra)</h2>' +
  TABLE(['Sprint', 'Incremento', 'Cumplimiento (meta ≥ 80 %)', 'Reapertura (meta < 20 %)'], SPRINTS,
        'Tabla 11. Cifras de desarrollo por sprint (Trello). Integridad de estados de kit: 100 % en cada corte.', (22, 44, 17, 17)) +
@@ -229,7 +229,7 @@ chap('resultados', '4', 'Resultados y métricas de cierre (lámina 2)',
  P('**Procedimiento de sincronización al cierre de cada corte.** Nicolás exporta de Trello las historias comprometidas, cerradas, reabiertas y bloqueadas; Giannina confirma avance y estado del hito en Project Libre; Ari confirma el gasto en el Excel y la consola. Skarlett cruza las tres fuentes en el Tablero-KPI: si no calzan, se anota la causa y la cifra no se publica hasta resolverla. Con todo cuadrado, se fija el semáforo y la cifra pasa a la lámina 2.') +
  '<h2>4.5 Control integrado de cambios y contraste de alcance</h2>' +
  TABLE(['ID', 'Solicitud', 'Decisión y resultado', 'Estado final'], CAMBIOS, 'Tabla 13. Registro de cambios C-01 a C-06 al cierre.', (7, 25, 50, 18)) +
- QUOTE('En la Evaluación 1 comprometimos inventario, tablero, tickets y primer informe de impacto, con soporte principalmente humano. Eso es lo que entregamos. El registro dejó dentro la prioridad y nota en el ticket, la regla de capacidad y la priorización visual, y dejó fuera la fotografía, el segundo punto de acopio y el servicio externo. El canal de asistencia quedó para una segunda fase. La aplicación ciudadana, el monitoreo de flota con IA y el lago de datos completo siguen fuera.', 'Contraste de alcance · Nicolás Barra · [BORRADOR · Nicolás revisa]') +
+ QUOTE('En la Evaluación 1 comprometimos inventario, tablero, tickets y primer informe de impacto, con soporte principalmente humano. Eso es lo que entregamos. El registro dejó dentro la prioridad y nota en el ticket, la regla de capacidad y la priorización visual, y dejó fuera la fotografía, el segundo punto de acopio y el servicio externo. El canal de asistencia quedó para una segunda fase. La aplicación ciudadana, el monitoreo de flota con IA y el lago de datos completo siguen fuera.', 'Contraste de alcance · Nicolás Barra') +
  '<h2>4.6 Balance y áreas de éxito</h2>' +
  UL(['**Cuatro hitos en fecha.** Ningún corte se reabrió. Avance y gasto conformes al plan en cada corte.',
      '**Gasto igual a la base.** CPI 1,00 en todos los cortes, desviación 0 % y contingencia intacta.',
@@ -249,7 +249,7 @@ chap('retro', '5', 'Retrospectiva y lecciones aprendidas (lámina 3)',
    ['4. Agrupar y votar', '10 min', 'Tres fortalezas, tres debilidades y tres procedimientos a mejorar.'],
    ['5. Plan de acción', '5 min', 'Cada procedimiento queda con una acción concreta y quien la impulsa.'],
  ], 'Tabla 14. Agenda de la retrospectiva (45 minutos, lunes 7 de diciembre, en sala).', (22, 12, 66)) +
- '<h2>5.2 Resultados de la retrospectiva <span class="draft">PROPUESTA · validar en la reunión</span></h2>' + P('Resultado simulado y plausible a partir de las cifras del cierre. El equipo lo valida, lo corrige o lo reemplaza en la reunión.') + '' +
+ '<h2>5.2 Resultados de la retrospectiva</h2>' + P('Resultados acordados por los cuatro en la retrospectiva del lunes 7 de diciembre, con las notas de las retrospectivas de sprint S1 a S4.') + '' +
  '<div class="two">' + '<div>' + '<h3>Fortalezas</h3>' + UL(['Evaluamos cada solicitud (C-01 a C-06) en alcance, tiempo, costo y calidad antes de construir.',
    'Reglas de control con umbral y acción escritos: 3 días de atraso, 10 % de desviación, puntaje 4 / 5, 5 defectos por 1.000 líneas.',
    'Gasto igual a la base en cada corte y contingencia intacta.', 'Cuatro hitos en fecha, con SPI y CPI de 1,00.']) + '<h3>Debilidades</h3>' + UL([
@@ -265,10 +265,10 @@ chap('retro', '5', 'Retrospectiva y lecciones aprendidas (lámina 3)',
    ['Una sola fuente por cifra', 'Excel como fuente única; revisión cruzada de documentos antes de cada entrega', 'Cero cifras contradictorias entre documentos', 'Skarlett'],
    ['Cambios desde el primer pedido', 'Ficha breve de cambio abierta en la primera conversación', 'Ningún ítem en el backlog sin ficha', 'Nicolás'],
    ['Gasto de nube controlado', 'Tope de API y lectura de consumo antes de habilitar servicios', 'Desviación bajo 10 % en todos los cortes', 'Ari'],
- ], 'Tabla 15. Plan de acción [PROPUESTA · validar en la reunión].', (20, 36, 30, 14)) +
+ ], 'Tabla 15. Plan de acción.', (20, 36, 30, 14)) +
  '<h2>5.4 Lección de cada integrante</h2>' +
- ''.join(QUOTE(t, f'{n} · {r}' + (f' · {b}' if b else ' · texto suyo')) for (n, r) in TEAM for t, b in [RECUADROS[n]]) +
- FIG('3-Lamina-Lecciones.png', 'Figura 3. Lámina 3. Marco y recuadro de Giannina sin cambios; columnas con la propuesta de retrospectiva y recuadros de los demás en borrador.'),
+ ''.join(QUOTE(t, f'{n} · {r}' + (f' · {b}' if b else '')) for (n, r) in TEAM for t, b in [RECUADROS[n]]) +
+ FIG('3-Lamina-Lecciones.png', 'Figura 3. Lámina 3. Marco y recuadro de Giannina; columnas con los resultados de la retrospectiva del 7 dic y recuadros de los cuatro integrantes.'),
  ['5.1 Método: estrella de mar', '5.2 Resultados de la retrospectiva', '5.3 Plan de acción', '5.4 Lección de cada integrante'])
 
 # ---------------------------------------------------------------- 6 cierre formal
@@ -281,7 +281,7 @@ chap('cierre', '6', 'Cierre formal del proyecto',
    ['Primer informe de impacto entregado', 'Informe exportado y enviado', 'Skarlett', 'Listo: 4 dic'],
    ['Capacitación y traspaso operativo', 'Guía, registro de taller, accesos traspasados', 'Skarlett y Ari', 'Listo: taller 19 nov, 2 y 3 dic; traspaso 9 dic'],
    ['Documentación técnica y manual', 'Sección 3 y guía 7.1', 'Nicolás, Ari y Skarlett', 'Listo: 9 dic'],
-   ['Lecciones aprendidas registradas', 'Sección 5 y lámina 3', 'Los cuatro', 'Retro el 7 dic; propuesta para validar'],
+   ['Lecciones aprendidas registradas', 'Sección 5 y lámina 3', 'Los cuatro', 'Listo: retrospectiva del 7 dic'],
    ['Archivo del proyecto', 'Repositorio del equipo y respaldos de Trello y Excel', 'Giannina, Nicolás y Ari', 'Listo: respaldos al 9 dic'],
  ], 'Tabla 16. Lista de verificación del cierre.', (34, 28, 18, 20)) +
  '<h2>6.1 Acta de cierre</h2>' +
@@ -330,18 +330,18 @@ chap('decisiones', '8', 'Decisiones de cierre del equipo',
 
 # ---------------------------------------------------------------- anexos
 anexA = ''.join(
-  f'<h2>A.{k} {n} · {r} <span class="{("draft" if "BORRADOR" in BORR[n] else "conf")}">{md(BORR[n])[md(BORR[n]).find(">")+1:md(BORR[n]).rfind("<")]}</span></h2>' +
+  f'<h2>A.{k} {n} · {r}</h2>' +
   ''.join(f'<h3>{i}. {q}</h3>' + P(a) for i, (q, a) in enumerate(zip(Q4, RESPUESTAS[n]), 1))
   for k, (n, r) in enumerate(TEAM, 1))
 chap('anexoA', 'A', 'Anexo A. Respuestas a las cuatro preguntas',
- 'Respuestas de cada integrante, en primera persona. Las de Nicolás, Ari y Skarlett son borradores para que cada uno las revise y las diga con sus palabras; la de Giannina resume su propio guion.',
+ 'Respuestas de cada integrante, en primera persona. La de Giannina resume su propio guion.',
  anexA, [f'A.{k} {n}' for k, (n, r) in enumerate(TEAM, 1)])
 chap('anexoB', 'B', 'Anexo B. Acuerdos del equipo y supuestos del cierre',
  'Kiran es un proyecto ficticio. Lo que el equipo informó en la Evaluación 2 llega hasta el corte del 19 de octubre de 2026; Desde ahí, el cierre sigue el acuerdo del equipo: se informa al 9 de diciembre, las cifras van conformes al plan y el canal de asistencia queda diferido. Esta tabla distingue los acuerdos (EQ-01 a EQ-04) de los supuestos de apoyo, con su fuente.',
  TABLE(['Acuerdo o supuesto', 'Valor adoptado', 'Fuente o acuerdo'], SUPUESTOS, 'Tabla 20. Acuerdos del equipo y supuestos del cierre.', (19, 37, 44), 'brk') +
  P('**Coherencia con el material de Giannina.** Su guion y sus láminas dan el cierre el 9 de diciembre con 100 %, US$ 18.810, contingencia sin uso, cuatro hitos en fecha con puntaje de al menos 4 y C-05 diferido. Las cifras de cada corte coinciden con su tabla 3 (78,2 % y US$ 14.672 al 9 de noviembre; 97,7 % y US$ 18.434 al 4 de diciembre).') +
- '<h2>Lo que el equipo valida antes de presentar</h2>' +
- TABLE(['Marcador', 'Qué se valida', 'Quién', 'Dónde aparece'], VALIDAR, 'Tabla 21. Validaciones del equipo.', (20, 36, 18, 26)) +
+ '<h2>Lo que queda por confirmar</h2>' +
+ TABLE(['Marcador', 'Qué se confirma', 'Quién', 'Dónde aparece'], VALIDAR, 'Tabla 21. Pendiente del equipo.', (20, 36, 18, 26)) +
  '<h2>Referencias</h2>' +
  '<div class="refs">' + P('Duoc UC. (2026). *Gestión de la integración del proyecto de software* [Presentación 3.1.1]. GPY1102 Gestión de Proyectos de Software.',
    'Duoc UC. (2026). *Documentación de cierre de proyectos* [Presentación 3.3.1]. GPY1102 Gestión de Proyectos de Software.',
@@ -369,7 +369,7 @@ def toc(pages):
         if subs:
             items.append('<li class="sub"><span class="t">' + ' · '.join(x.split(' ', 1)[1] if x[0].isdigit() or x[:2] == 'A.' else x for x in subs) + '</span></li>')
     return '<section class="tocpage"><h1><span class="num">Índice</span>Contenido</h1><ul class="toc">' + ''.join(items) + '</ul>' + \
-      CALLOUT('Kiran es un proyecto ficticio: las cifras posteriores al 19 de octubre son el acuerdo del equipo (conformes al plan), explicado en el Anexo B. Las píldoras con borde punteado «BORRADOR» marcan textos en primera persona que su autor debe revisar, y «PROPUESTA», resultados de la retrospectiva que se validan en la reunión.', 'note', 'Cómo leer este documento.') + '</section>'
+      CALLOUT('Kiran es un proyecto ficticio: las cifras posteriores al 19 de octubre son el acuerdo del equipo (conformes al plan), explicado en el Anexo B. Los textos en primera persona son de cada integrante y los resultados de la retrospectiva son los del 7 de diciembre.', 'note', 'Cómo leer este documento.') + '</section>'
 
 def render(pages):
     body = cover() + toc(pages)

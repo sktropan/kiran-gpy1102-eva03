@@ -45,6 +45,7 @@ CSS = r'''
 .end-q b{display:block;font:600 15px/1 var(--font-data);letter-spacing:.16em;color:var(--amber);margin-bottom:10px}
 .end-h{position:absolute;left:120px;top:210px;font:800 76px/1.05 var(--font-display);color:#fff;letter-spacing:-.03em}
 .end-s{position:absolute;left:122px;top:320px;font:400 26px/1.4 var(--font-body);color:#b9c6d0}
+.cv .cv-lema{margin-top:40px;font:700 42px/1.2 var(--font-display);letter-spacing:-.01em;color:var(--amber);max-width:none;padding-left:22px;border-left:6px solid var(--amber)}
 .end-foot{position:absolute;left:120px;right:120px;bottom:60px;display:flex;justify-content:space-between;font:500 15px/1 var(--font-data);letter-spacing:.12em;text-transform:uppercase;color:#8fa0ad}
 '''
 h = h.replace('</style>', CSS + '\n</style>', 1)
@@ -56,7 +57,8 @@ PORTADA = '''
   <img class="cv-logo" src="assets/kiran-logo-reverso.svg" alt="Kiran">
   <div class="cv"><span class="kick">Reunión de cierre · Evaluación 3</span>
     <h1>Así cierra el piloto de Kiran.</h1>
-    <p>Integración en la empresa social, cifras de cierre y lecciones del equipo. Piloto de kits solares comunitarios, 14 de septiembre al 9 de diciembre de 2026.</p></div>
+    <p>Integración en la empresa social, cifras de cierre y lecciones del equipo. Piloto de kits solares comunitarios, 14 de septiembre al 9 de diciembre de 2026.</p>
+    <p class="cv-lema">Visibilidad que mantiene la energía activa</p></div>
   <div class="cv-team"><div><b>Giannina Guerrero</b><span>Directora del proyecto y frontend</span></div><div><b>Nicolás Barra</b><span>Backend e inventario</span></div><div><b>Ari Araya</b><span>Infraestructura y nube</span></div><div><b>Skarlett Tropan</b><span>Calidad e impacto</span></div></div>
   <p class="cv-meta">GPY1102 Gestión de Proyectos de Software · Duoc UC Puente Alto · 001-V · Docente Juan Bautista Sáez Fernández</p>
 </section>

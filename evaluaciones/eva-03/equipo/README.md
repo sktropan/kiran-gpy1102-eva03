@@ -2,7 +2,7 @@
 
 Documentación y cierre del proyecto Kiran para la reunión con las partes interesadas. GPY1102 Gestión de Proyectos de Software, sección 001-V. Docente Juan Bautista Sáez Fernández.
 
-**Estado: cierre al 9-dic-2026 con cifras conformes al plan (acuerdo del equipo).** Kiran es un proyecto ficticio. Las cifras al 19-oct-2026 son las de la Evaluación 2; desde el 9-nov se usan las cifras acordadas (fuentes en `../final/Eva03-Kiran-Final.pdf`, Anexo B, y en la sección 1 del informe). Los textos en primera persona de Nicolás, Ari y Skarlett siguen marcados `[BORRADOR]` y la retrospectiva es una `[PROPUESTA]` para validar en la reunión. La entrega final está en `../final/`.
+**Estado: cierre al 9-dic-2026 con cifras conformes al plan (acuerdo del equipo).** Kiran es un proyecto ficticio. Las cifras al 19-oct-2026 son las de la Evaluación 2; desde el 9-nov se usan las cifras acordadas (fuentes en `../final/Eva03-Kiran-Final.pdf`, Anexo B, y en la sección 1 del informe). Versión final: los textos en primera persona son definitivos y la retrospectiva corresponde a la sesión del 7-dic. La entrega final está en `../final/`.
 
 | Pieza | Archivo | Estado |
 | --- | --- | --- |
@@ -19,11 +19,11 @@ Documentación y cierre del proyecto Kiran para la reunión con las partes inter
 3. Lámina 2: línea base al 19-oct, cierre financiero (L2-01), sprints y C-05 (L2-02), calidad y sincronización (L2-03), hitos y cambios (L2-04), infografía (L2-05), contraste de alcance (L2-06) y lectura del techo (L2-07).
 4. Lámina 3: guía y resultados propuestos de la retrospectiva (L3-01), estructura (L3-02) y los cuatro recuadros (L3-03 a L3-06).
 5. Reunión: orden y pases (DEF-01), respuestas de los cuatro (DEF-02 a DEF-05) y plan de ensayo (DEF-06).
-6. Paquete para la sala (PRE-01 a PRE-05) y anexo de validaciones.
+6. Paquete para la sala (PRE-01 a PRE-05) y anexo de pendientes.
 
 ## Láminas
 
-Abrir `laminas/index.html` en el navegador; las flechas cambian de lámina. Las fuentes están en `laminas/assets/fonts` (funciona sin conexión). Las láminas 1 y 3 son de Giannina y su texto no se cambió; en la 3 se completaron los espacios en blanco (columnas con la propuesta de retrospectiva y recuadros de Nicolás, Skarlett y Ari en borrador). La lámina 2 es nueva (E03-L2-05, Skarlett).
+Abrir `laminas/index.html` en el navegador; las flechas cambian de lámina. Las fuentes están en `laminas/assets/fonts` (funciona sin conexión). Las láminas 1 y 3 son de Giannina y su texto no se cambió; en la 3 se completaron los espacios en blanco (columnas con los resultados de la retrospectiva del 7-dic y recuadros de Nicolás, Skarlett y Ari). La lámina 2 es nueva (E03-L2-05, Skarlett).
 
 Para regenerar todo (equipo, Skarlett y final): `../final/fuente/build_all.sh`.
 

@@ -38,7 +38,7 @@ MARK = re.compile(r'(\[(?:PENDIENTE|POR CONFIRMAR|BORRADOR|PROPUESTA)[^\]]*\])')
 BOLD = re.compile(r'(\*\*[^*]+\*\*)')
 
 def add_rich(p, text, size=12, color=None, bold=False, italic=False):
-    """Texto con **negrita** y marcadores [PENDIENTE ...]/[POR CONFIRMAR ...]/[BORRADOR ...] en ámbar."""
+    """Texto con **negrita** y marcadores [PENDIENTE ...]/[POR CONFIRMAR ...]/ en ámbar."""
     text = text.replace('`', '')
     for chunk in MARK.split(text):
         if not chunk: continue

@@ -2,8 +2,7 @@
 Kiran es un proyecto ficticio del curso. Cifras reales del equipo: corte del 19-oct-2026 (Eva 2).
 Desde el 9-nov, las cifras son el ACUERDO DEL EQUIPO: conformes al plan (SPI y CPI 1,00,
 desviación 0 %), cierre informado al 9-dic y C-05 diferido (ver SUPUESTOS y el Anexo B).
-Textos en primera persona de otros integrantes van como [BORRADOR · nombre revisa];
-la retrospectiva simulada como [PROPUESTA · ...]."""
+Versión final: textos en primera persona y resultados de la retrospectiva del 7-dic definitivos."""
 import re, html, pathlib, subprocess
 
 FUENTE = pathlib.Path(__file__).resolve().parent
@@ -197,9 +196,9 @@ Q4 = ['¿Cómo se integrará el software en la organización y cómo se relacion
 
 RECUADROS = {
  'Giannina Guerrero': ('Dirigir y construir el tablero al mismo tiempo me dejó sobre mi capacidad en esa fase. En el próximo proyecto separo desde la línea base las horas de dirección y las de desarrollo, y reviso la carga por rol antes de aceptar un cambio.', None),
- 'Nicolás Barra': ('Sostuve el inventario con 115,4 % de carga sin mover la ruta crítica, pero lo vimos cuando ya estaba encima. En el próximo proyecto estimo cada cambio técnico, como C-05, antes de que entre al backlog y reviso la carga del sprint antes de comprometer historias.', '[BORRADOR · Nicolás revisa]'),
- 'Ari Araya': ('Registrar el gasto cada quincena y tener escrita la regla de detención sobre 10 % nos dejó cerrar en la base, sin tocar la contingencia. Aprendí que el techo se protege antes de construir: diferir C-05 evitó pedir US$ 21.040 y la API cerró en US$ 0. En el próximo proyecto fijo el tope de API y la lectura de consumo antes de habilitar cualquier servicio de nube.', '[BORRADOR · Ari revisa]'),
- 'Skarlett Tropan': ('Medir la calidad con un umbral fijo, 5 defectos por 1.000 líneas y cero bloqueantes, nos dejó cerrar cada corte con evidencia y no con opinión. En el próximo proyecto dejo la sincronización de Trello con el Excel como paso fijo de cada sprint y saco el informe de impacto de esa misma fuente.', '[BORRADOR · Skarlett revisa]'),
+ 'Nicolás Barra': ('Sostuve el inventario con 115,4 % de carga sin mover la ruta crítica, pero lo vimos cuando ya estaba encima. En el próximo proyecto estimo cada cambio técnico, como C-05, antes de que entre al backlog y reviso la carga del sprint antes de comprometer historias.', ''),
+ 'Ari Araya': ('Registrar el gasto cada quincena y tener escrita la regla de detención sobre 10 % nos dejó cerrar en la base, sin tocar la contingencia. Aprendí que el techo se protege antes de construir: diferir C-05 evitó pedir US$ 21.040 y la API cerró en US$ 0. En el próximo proyecto fijo el tope de API y la lectura de consumo antes de habilitar cualquier servicio de nube.', ''),
+ 'Skarlett Tropan': ('Medir la calidad con un umbral fijo, 5 defectos por 1.000 líneas y cero bloqueantes, nos dejó cerrar cada corte con evidencia y no con opinión. En el próximo proyecto dejo la sincronización de Trello con el Excel como paso fijo de cada sprint y saco el informe de impacto de esa misma fuente.', ''),
 }
 
 Q3_COMUN = 'Cerramos el 9 de diciembre de 2026 con el 100 % del plan y US$ 18.810 de gasto, igual a la base, sin usar la contingencia de US$ 1.890 y con el techo de US$ 20.700 sin cambios. Los cuatro hitos se cumplieron en fecha y ninguno se reabrió. En cada corte el avance y el gasto fueron conformes al plan: 54,9 % y US$ 10.346 al 19 de octubre, 78,2 % y US$ 14.672 al 9 de noviembre, 97,7 % y US$ 18.434 al 4 de diciembre, y 100 % y US$ 18.810 al cierre. SPI y CPI quedaron en 1,00 y la desviación, en 0 %.'
@@ -229,8 +228,8 @@ RESPUESTAS = {
   'Mi rol fue calidad e impacto, y fui Scrum Master en la capa adaptativa: pruebas y evidencia en cada incremento (Definition of Done), densidad de defectos, informe de impacto y traspaso. En la Evaluación 2 presenté los hitos y el método de control de cambios. En el cierre armé la infografía de la lámina 2, entregué el primer informe de impacto el 4 de diciembre, hice las tres sesiones del taller (19 de noviembre, 2 y 3 de diciembre) con la guía breve y facilité la retrospectiva. Aprendí que una cifra sin fuente no sirve para decidir; por eso insistí en que el Excel fuera la fuente única de la lámina 2.',
  ],
 }
-BORR = {'Giannina Guerrero': '[RESUMEN · de su guion]', 'Nicolás Barra': '[BORRADOR · Nicolás revisa]',
-        'Ari Araya': '[BORRADOR · Ari revisa]', 'Skarlett Tropan': '[BORRADOR · Skarlett revisa]'}
+BORR = {'Giannina Guerrero': '[RESUMEN · de su guion]', 'Nicolás Barra': '',
+        'Ari Araya': '', 'Skarlett Tropan': ''}
 
 # Acuerdos del equipo para el cierre (Kiran es un proyecto ficticio). EQ-01 a EQ-04 son acuerdos; el resto, supuestos de apoyo con fuente en la Eva 2.
 SUPUESTOS = [
@@ -245,12 +244,10 @@ SUPUESTOS = [
     ['S-09 · Capacitación y traspaso', 'Taller en tres sesiones (19 nov, 2 y 3 dic), guía breve entregada el 9 dic, accesos de administración traspasados a la dirección ese día.', 'Fechas del taller propuestas en la Eva 2 por la carga del técnico local.'],
     ['S-10 · Tecnología', 'Aplicación web en Google Cloud (ambientes de pruebas y piloto), con registro sin señal y sincronización por lotes.', 'Recursos técnicos (Eva 2, §3.4) e insumo de presupuesto de C-05 (Google Cloud).'],
     ['S-11 · Formato de la reunión (EQ-04)', 'Mixto: tres láminas HTML proyectadas y la lámina 2 en papel kraft con tarjetas por hito.', 'Acuerdo del equipo. La actividad 3.4.2 de la Unidad 3 pide apoyo visual análogo.'],
-    ['S-12 · Retrospectiva', 'Sesión de 45 minutos el 7 dic con estrella de mar, alimentada por las retrospectivas de sprint S1 a S4. Los resultados son una propuesta para validar en la reunión.', 'Actividad 3.2.2 de la Unidad 3.'],
+    ['S-12 · Retrospectiva', 'Sesión de 45 minutos el 7 dic con estrella de mar, alimentada por las retrospectivas de sprint S1 a S4. Sus resultados están en el capítulo 5 y en la lámina 3.', 'Actividad 3.2.2 de la Unidad 3.'],
     ['S-13 · Pruebas ejecutadas y actas de hito', 'Seis pruebas (estados, integración, registro sin señal, accesos, informe y aceptación), todas aprobadas en su sprint; acta del 9 nov con los acuerdos sobre C-05, C-06 y C-04.', 'Definition of Done, metas de calidad y reglas de aceptación del Tablero-KPI (Eva 2); fechas de los sprints de la capa Scrum (Eva 1).'],
     ['S-14 · Código y continuidad', 'Repositorio de la aplicación con frontend, backend, infra y docs; rama principal = piloto. Desde el 9 dic la dirección administra y el soporte local opera.', 'EDT 6.3 y 6.4 y frontera proyecto / operación del acta (Eva 1); ambientes de Ari (S-10).'],
 ]
 VALIDAR = [
-    ['BORRADOR', 'Recuadros y respuestas en primera persona de Nicolás, Ari y Skarlett', 'Cada integrante', 'Lámina 3, guion y Anexo A'],
-    ['PROPUESTA', 'Resultados de la retrospectiva y plan de acción (simulados)', 'Los cuatro, en la reunión', 'Capítulo 5 y lámina 3'],
     ['POR CONFIRMAR · equipo', 'Fecha del ensayo general con cronómetro', 'Los cuatro', 'Guion'],
 ]

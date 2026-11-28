@@ -8,7 +8,7 @@ GPY1102 Gestión de Proyectos de Software · Duoc UC · sección 001-V · docent
 
 | Pieza | Archivo | Detalle |
 |---|---|---|
-| Documento completo | `Eva03-Kiran-Final.pdf` | 32 páginas. Portada, índice, resumen, capítulos 1 a 8 (contexto, integración con estrategia, plan de acción y actas, documentación técnica con pruebas, código y continuidad, manual de usuario, resultados con valor ganado y curva S, retrospectiva, cierre formal con acta, comunicación, decisiones de cierre) y anexos A (respuestas de los 4) y B (supuestos del escenario de cierre, validaciones y referencias APA). |
+| Documento completo | `Eva03-Kiran-Final.pdf` | 30 páginas. Portada, índice, resumen, capítulos 1 a 8 (contexto, integración con estrategia, plan de acción y actas, documentación técnica con pruebas, código y continuidad, manual de usuario, resultados con valor ganado y curva S, retrospectiva, cierre formal con acta, comunicación, decisiones de cierre) y anexos A (respuestas de los 4) y B (supuestos del escenario de cierre, validaciones y referencias APA). |
 | Presentación | `presentacion/index.html` | Autocontenida, con fuentes locales. Se navega con ← →, se ve una lámina sola con `?solo&slide=N` y se imprime con Ctrl+P. Tiene las 3 láminas centrales más una portada y un cierre marcados como apoyo. |
 | Presentación exportada | `presentacion/export/Presentacion-cierre-Kiran.pdf` + 5 PNG de 1920×1080 | |
 | Guion de la reunión | `Guion-reunion-cierre-4-integrantes.pdf` / `.docx` | 15 bloques, unos 10:45 en total, con relevos, texto hablado, tiempos por persona, reparto de preguntas y checklist de ensayo. |
@@ -38,13 +38,9 @@ Regenera `final/` (incluido el PDF del checklist), las láminas y el informe de 
 
 ## Marcadores que quedan (a propósito)
 
-- **Borrador · nombre revisa**: texto en primera persona de Nicolás, Ari o Skarlett, para que cada uno lo diga con sus palabras.
-- **Propuesta · validar en la reunión**: resultados simulados de la retrospectiva y plan de acción.
 - **Por confirmar · equipo**: solo la fecha del ensayo general, que es una decisión real del equipo.
 
 ## Antes de presentar
 
-1. Que cada integrante revise sus borradores (Anexo A, lámina 3 y guion).
-2. Validar o ajustar la retrospectiva propuesta.
-3. Fijar la fecha del ensayo y armar el papel kraft de la lámina 2.
-4. Las cifras coinciden con la tabla 3 del guion de Giannina (78,2 % y US$ 14.672 al 9-nov; 97,7 % y US$ 18.434 al 4-dic).
+1. Fijar la fecha del ensayo y armar el papel kraft de la lámina 2.
+2. Las cifras coinciden con la tabla 3 del guion de Giannina (78,2 % y US$ 14.672 al 9-nov; 97,7 % y US$ 18.434 al 4-dic).

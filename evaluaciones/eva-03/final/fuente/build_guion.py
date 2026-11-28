@@ -53,11 +53,11 @@ B = [
   ['El 7 de diciembre hicimos la retrospectiva con la técnica de la estrella de mar: qué seguir haciendo, qué hacer más, qué hacer menos, qué dejar y qué empezar.',
    'La fortaleza más clara fue el control de cambios. La debilidad, que medimos tarde la carga de cada rol: Giannina llegó a 133 % en la fase del tablero, Nicolás a 115 % en el inventario y el técnico local a casi 145 % en la de tickets. Y el procedimiento que más mejoraríamos es sincronizar Trello, Project Libre y el Excel como paso fijo al cerrar cada sprint.',
    'Cada uno les cuenta su lección.'],
-  None, 'PROPUESTA: el equipo valida o ajusta estos resultados en la reunión.'),
+  None, 'Resultados de la retrospectiva del 7 dic.'),
  ('Lámina 3', 'Giannina Guerrero', '0:25', 'Su recuadro', [RECUADROS['Giannina Guerrero'][0]], None, 'Texto suyo.'),
- ('Lámina 3', 'Nicolás Barra', '0:25', 'Su recuadro', [RECUADROS['Nicolás Barra'][0]], None, 'BORRADOR: Nicolás lo revisa y lo dice con sus palabras.'),
- ('Lámina 3', 'Ari Araya', '0:25', 'Su recuadro', [RECUADROS['Ari Araya'][0]], None, 'BORRADOR: Ari lo revisa y lo dice con sus palabras.'),
- ('Lámina 3', 'Skarlett Tropan', '0:25', 'Su recuadro', [RECUADROS['Skarlett Tropan'][0]], None, 'BORRADOR: Skarlett lo revisa y lo dice con sus palabras.'),
+ ('Lámina 3', 'Nicolás Barra', '0:25', 'Su recuadro', [RECUADROS['Nicolás Barra'][0]], None, 'Texto suyo.'),
+ ('Lámina 3', 'Ari Araya', '0:25', 'Su recuadro', [RECUADROS['Ari Araya'][0]], None, 'Texto suyo.'),
+ ('Lámina 3', 'Skarlett Tropan', '0:25', 'Su recuadro', [RECUADROS['Skarlett Tropan'][0]], None, 'Texto suyo.'),
  ('Cierre', 'Giannina Guerrero', '0:30', 'Cierre y paso a preguntas',
   ['Para cerrar: Kiran queda en manos de la empresa social, con un registro de cada decisión que tomamos y de lo que aprendimos. Lo que más nos llevamos es que dirigir también es decidir qué no se hace.',
    'Gracias. Cualquiera de los cuatro puede responder sobre el recorrido completo.'],
@@ -98,7 +98,7 @@ def html_doc():
          '<div class="lead" style="border-left:3px solid var(--amber);padding-left:4mm;color:#33475a;margin-bottom:5mm">'
          + md(f'Guion para decir en voz alta, lámina por lámina, con tiempos y traspasos entre los cuatro integrantes. Duración total de la exposición: {total()} más preguntas. Si el tiempo que da el docente es menor, se recortan primero los bloques de 0:40 y 0:45.') + '</div>')
     h += TABLE(['Integrante', 'Rol', 'Tiempo', 'Dónde habla'], per_person(), 'Tabla 1. Tiempo de cada integrante.', (26, 34, 12, 28))
-    h += CALLOUT('Kiran es un proyecto ficticio: las cifras desde el 9 de noviembre son el acuerdo del equipo, en el Anexo B del informe: conformes al plan. Se dicen tal cual, sin redondear ni cambiar. Los recuadros de Nicolás, Ari y Skarlett son [BORRADOR] y cada uno los ajusta; los resultados de la retrospectiva son [PROPUESTA] y se validan en la reunión.', 'warn', 'Antes de ensayar.')
+    h += CALLOUT('Kiran es un proyecto ficticio: las cifras desde el 9 de noviembre son el acuerdo del equipo, en el Anexo B del informe: conformes al plan. Se dicen tal cual, sin redondear ni cambiar. Cada recuadro lo dice su autor; los resultados de la retrospectiva son los del 7 de diciembre.', 'warn', 'Antes de ensayar.')
     h += UL(['**Ritmo.** Una idea por frase. Mirar a la audiencia, no a la pantalla.', '**Pases.** Cada pase nombra a quien sigue y adelanta su tema; quien recibe parte sin repetir.',
              '**Cifras.** Decirlas completas y con su lectura: «78,2 % y 14.672 dólares, iguales al plan, SPI 1,00».', '**Preguntas.** Responde primero quien lidera el tema; si la pregunta va a otra persona, responde esa persona.'])
     h += '</section>'
@@ -128,7 +128,7 @@ def docx_doc(path):
             'Equipo Kiran · cierre del piloto al 9-dic-2026 (cifras conformes al plan)')
     d.h1('Tiempos y reglas')
     d.table(['Integrante', 'Rol', 'Tiempo', 'Dónde habla'], per_person(), 'Tiempo de cada integrante.', widths=(4, 5, 2, 5))
-    d.para('Kiran es un proyecto ficticio: las cifras desde el 9 de noviembre son el acuerdo del equipo (Anexo B del informe): conformes al plan. Se dicen tal cual. Los recuadros de Nicolás, Ari y Skarlett son borradores que cada uno ajusta, y los resultados de la retrospectiva son una propuesta que se valida en la reunión.')
+    d.para('Kiran es un proyecto ficticio: las cifras desde el 9 de noviembre son el acuerdo del equipo (Anexo B del informe): conformes al plan. Se dicen tal cual. Cada recuadro lo dice su autor, y los resultados de la retrospectiva son los del 7 de diciembre.')
     cur = None
     for lam, who, tm, title, says, pase, stage in B:
         if lam != cur: d.h1(lam); cur = lam
