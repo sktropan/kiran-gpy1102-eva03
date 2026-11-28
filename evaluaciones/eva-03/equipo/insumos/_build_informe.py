@@ -1,6 +1,6 @@
 """Arma el informe de cierre del equipo (equipo/) y la parte de Skarlett (skarlett/).
 Kiran es un proyecto ficticio: cifras reales del equipo al 19-oct-2026 (Eva 2); desde el 9-nov,
-escenario de cierre supuesto, el mismo de final/fuente/_comun.py (SUPUESTOS, EVM, SPRINTS, CALIDAD).
+cifras conformes al plan (acuerdo del equipo), las mismas de final/fuente/_comun.py (SUPUESTOS, EVM, SPRINTS, CALIDAD).
 """
 import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -22,9 +22,9 @@ def s_lectura(d, equipo=True):
         d.para('Este informe reúne, en un solo documento, todo lo que pide el backlog de la Evaluación 3 para la reunión de cierre de Kiran: las tres láminas, los insumos de cada integrante, el tablero de cifras, la retrospectiva, las lecciones, el guion y las respuestas a las cuatro preguntas. Está ordenado por lámina y, dentro de cada lámina, por ítem del backlog.')
     else:
         d.para('Este documento reúne las piezas de Skarlett Tropan (calidad e impacto) para la reunión de cierre de Kiran: la ficha de impacto, capacitación y traspaso, las cifras de calidad y la sincronización del tablero, la infografía de la lámina 2, la guía de la retrospectiva, su recuadro de lecciones y sus respuestas a las cuatro preguntas. El informe completo del equipo está en `evaluaciones/eva-03/equipo/`.')
-    d.para('Es el documento de trabajo del cierre, actualizado con el escenario de cierre del equipo. Tres reglas lo ordenan:')
+    d.para('Es el documento de trabajo del cierre, actualizado con el acuerdo del equipo para el cierre. Tres reglas lo ordenan:')
     d.bullets([
-        '**Cifras.** Kiran es un proyecto ficticio. Las cifras al 19 de octubre de 2026 son las informadas en la Evaluación 2. Desde el 9 de noviembre se usa un escenario de cierre supuesto, coherente con la línea base, las reglas y los valores planificados del tablero de la Evaluación 2; cada supuesto y su fuente están en la sección 1 y en el Anexo B del informe final (`final/Eva03-Kiran-Final.pdf`).',
+        '**Cifras.** Kiran es un proyecto ficticio. Las cifras al 19 de octubre de 2026 son las informadas en la Evaluación 2. Desde el 9 de noviembre se usan las cifras conformes al plan, acordadas por el equipo y coherentes con la línea base, las reglas y los valores planificados del tablero de la Evaluación 2; cada supuesto y su fuente están en la sección 1 y en el Anexo B del informe final (`final/Eva03-Kiran-Final.pdf`).',
         '**Retrospectiva.** Sus resultados son una propuesta simulada y plausible, que el equipo valida en la reunión.',
         '**Textos en primera persona.** Los recuadros de lecciones y las respuestas de Nicolás, Ari y Skarlett son [BORRADOR] armados con lo documentado en las evaluaciones 1 y 2. Cada persona los revisa, corrige y los dice con sus palabras. No describen hechos que no estén en los informes.' if equipo else
         '**Textos en primera persona.** El recuadro y las respuestas de Skarlett son [BORRADOR] armados con lo documentado en las evaluaciones 1 y 2. Skarlett los revisa, corrige y los dice con sus palabras.',
@@ -33,7 +33,7 @@ def s_lectura(d, equipo=True):
 def s_estado_piezas(d):
     d.h2('Piezas del backlog y estado')
     rows = [
-        ['E03-EQ-01 a 04', 'Equipo', 'Decisiones de corte, cifras, C-05 y formato', 'Sección 1', 'Tomadas (escenario de cierre)'],
+        ['E03-EQ-01 a 04', 'Equipo', 'Decisiones de corte, cifras, C-05 y formato', 'Sección 1', 'Tomadas (acuerdo del equipo)'],
         ['E03-L1-01', 'Nicolás', 'Ficha de inventario, tickets y datos', '2.1', 'Borrador para revisión'],
         ['E03-L1-02', 'Ari', 'Ficha de infraestructura, accesos y despliegue', '2.2', 'Borrador para revisión'],
         ['E03-L1-03', 'Skarlett', 'Ficha de impacto, capacitación y traspaso', '2.3', 'Borrador para revisión'],
@@ -48,7 +48,7 @@ def s_estado_piezas(d):
         ['E03-L3-01', 'Skarlett (facilita)', 'Retrospectiva del equipo', '4.1', 'Propuesta simulada; validar en la reunión'],
         ['E03-L3-02', 'Giannina', 'Estructura de la lámina 3', '4.2 y lámina 3', 'Hecha por Giannina; columnas en borrador'],
         ['E03-L3-03 a 06', 'Cada integrante', 'Recuadros de lecciones', '4.3', 'Giannina listo; otros tres en borrador'],
-        ['E03-DEF-01', 'Giannina', 'Guion de apertura', '5.1', 'Hecho por Giannina; coherente con el escenario'],
+        ['E03-DEF-01', 'Giannina', 'Guion de apertura', '5.1', 'Hecho por Giannina; coherente con el acuerdo del equipo'],
         ['E03-DEF-02 a 05', 'Cada integrante', 'Respuestas a las cuatro preguntas', '5.2 a 5.5', 'Giannina listo; otros tres en borrador'],
         ['E03-DEF-06', 'Equipo', 'Ensayo con preguntas cruzadas', '5.6', 'Pendiente (plan listo)'],
         ['E03-PRE-01 a 05', 'Varios', 'Diseño, revisión y paquete para la sala', '6', 'Láminas compuestas; revisión conjunta pendiente'],
@@ -58,15 +58,15 @@ def s_estado_piezas(d):
 
 def s_decisiones(d):
     d.h1('1. Decisiones del equipo (E03-EQ-01 a E03-EQ-04)')
-    d.para('Kiran es un proyecto ficticio, así que las cuatro decisiones se tomaron con el escenario de cierre más coherente con la Evaluación 2 y con el material de Giannina, para que el equipo no se contradiga.')
+    d.para('Kiran es un proyecto ficticio, así que las cuatro decisiones las tomó el equipo: cierre informado al 9 de diciembre, cifras conformes al plan, C-05 diferido y formato mixto.')
     d.table(['Decisión', 'Opción elegida', 'Por qué'], [
         ['EQ-01 · Fecha de corte', 'Cierre el 9 de diciembre de 2026', 'Es el hito de cierre y traspaso de la línea base y la fecha que usa Giannina.'],
-        ['EQ-02 · Cifras posteriores al 19 oct', 'Escenario de valor ganado con desvíos chicos y explicados', 'Usa la regla y los valores planificados del Tablero-KPI; todo dentro de las reglas de control.'],
+        ['EQ-02 · Cifras posteriores al 19 oct', 'Cifras conformes al plan en cada corte (SPI y CPI 1,00, desviación 0 %)', 'Acuerdo del equipo. Valores planificados del Tablero-KPI: 78,2 % y US$ 14.672 al 9 nov; 97,7 % y US$ 18.434 al 4 dic; 100 % y US$ 18.810 al 9 dic.'],
         ['EQ-03 · C-05 y techo', 'Diferido a una segunda fase; techo US$ 20.700', 'Sin capacidad para 13–22 días-persona al 9 nov (regla de viabilidad de la Eva 2). Coincide con Giannina.'],
         ['EQ-04 · Formato', 'Mixto: láminas HTML proyectadas y lámina 2 en papel kraft', 'La actividad 3.4.2 pide apoyo visual análogo.'],
     ], 'Decisiones del equipo.', widths=(4, 5, 7))
-    d.h2('1.1 Supuestos del escenario de cierre')
-    d.table(['Supuesto', 'Valor adoptado', 'Fuente (Evaluación 2)'], SUPUESTOS, 'Supuestos del escenario de cierre y su fuente.', widths=(3.2, 6.4, 6.4), size=8.5)
+    d.h2('1.1 Acuerdos del equipo y supuestos del cierre')
+    d.table(['Acuerdo o supuesto', 'Valor adoptado', 'Fuente o acuerdo'], SUPUESTOS, 'Acuerdos del equipo y supuestos del cierre.', widths=(3.2, 6.4, 6.4), size=8.5)
 
 def s_l1(d, only_sk=False):
     if not only_sk:
@@ -144,7 +144,7 @@ def s_l2(d, only_sk=False):
             ['Consumo de API y nube del canal', 'US$ 0 (tope US$ 120)', 'Depende de C-05', 'US$ 0 (C-05 diferido)'],
         ], 'Cierre financiero.', widths=(4.5, 3.8, 3.8, 3.9))
         d.table(EVM_HEAD, EVM, 'Valor ganado por corte (US$). PV del Tablero-KPI; EV con la misma regla sobre el avance real.', widths=(1.6, 1.6, 1.6, 1.6, 1.6, 1.6, 1.4, 1.4, 1.3, 1.3), size=8.5)
-        d.para('La regla de detener el gasto no comprometido sobre 10 % nunca se activó. El CPI de 1,01 en los cortes intermedios no fue ahorro: era trabajo corrido, y al completarlo el gasto volvió a la base.')
+        d.para('La regla de detener el gasto no comprometido sobre 10 % nunca se activó. En cada corte el gasto fue igual al plan, el CPI quedó en 1,00 y la desviación, en 0 %.')
         d.h2('3.3 E03-L2-02. Sprints, integridad de kits y estado técnico de C-05 (Nicolás Barra)')
         d.table(['Sprint', 'Incremento', 'Cumplimiento (≥ 80 %)', 'Reapertura (< 20 %)'], SPRINTS, 'Cifras de desarrollo por sprint (Trello). Integridad de estados de kit: 100 % en cada corte.', widths=(3.4, 7, 2.8, 2.8))
         d.para('C-05 no se construyó: se difirió a una segunda fase en la revisión del 9 de noviembre, con su ficha técnica, el corpus de preguntas frecuentes por curar y la estimación de 13 a 22 días-persona. El lago de datos completo no entra porque excede la EDT del piloto y el techo.')
@@ -170,15 +170,15 @@ def s_l2(d, only_sk=False):
         d.h2('3.5 E03-L2-04. Hitos, puntajes de contraparte y registro de cambios (Giannina Guerrero)')
         d.table(['Hito', 'Fecha', 'Avance plan', 'Estado', 'Puntaje'], [
             ['Inventario validado', '19 oct 2026', '54,9 %', 'Cumplido', '4 / 5'],
-            ['Tablero operativo', '9 nov 2026', '78,2 % (real 76,7 %)', 'Cumplido en fecha', '4 / 5'],
-            ['Tickets, pruebas y primer informe', '4 dic 2026', '97,7 % (real 96,2 %)', 'Cumplido en fecha', '4 / 5'],
+            ['Tablero operativo', '9 nov 2026', '78,2 % (conforme al plan)', 'Cumplido en fecha', '4 / 5'],
+            ['Tickets, pruebas y primer informe', '4 dic 2026', '97,7 % (conforme al plan)', 'Cumplido en fecha', '4 / 5'],
             ['Cierre y traspaso', '9 dic 2026', '100 % (real 100 %)', 'Cumplido; acta firmada', '5 / 5'],
         ], 'Hitos del piloto. Atraso de hasta 3 días hábiles aceptable si la causa queda registrada.', widths=(4.6, 2.8, 2.2, 3.4, 3), size=9)
         d.table(['ID', 'Solicitud', 'Decisión y resultado', 'Estado final'], CAMBIOS_FIN, 'Registro de cambios C-01 a C-06 al cierre.', widths=(1.4, 4, 7.4, 3.2), size=9)
     d.h2(('3.6 ' if not only_sk else '2.2 ') + 'E03-L2-05. Infografía de cierre, lámina 2 (Skarlett Tropan)')
-    d.figure(EXP / 'Lamina-2-Cifras-de-cierre.png', 'Lámina 2. Cifras de cierre al 9 de diciembre de 2026 (desde el 9 nov, escenario de cierre supuesto).')
+    d.figure(EXP / 'Lamina-2-Cifras-de-cierre.png', 'Lámina 2. Cifras de cierre al 9 de diciembre de 2026 (cifras conformes al plan, acuerdo del equipo).')
     d.para('La lámina se lee en tres franjas. Arriba, los cuatro hitos con el avance planificado y el real, el gasto y los índices SPI y CPI. Al medio, las cuatro cifras clave con su lectura: avance, gasto frente al techo, contingencia y API, y calidad. Abajo, la tabla de valor ganado, el estado final de los seis cambios y tres áreas de éxito, con el riesgo que queda para una segunda fase.')
-    d.para('**Áreas de éxito:** cuatro hitos en fecha, un gasto que nunca se adelantó al trabajo (CPI de 1,00 o más en cada corte) y cambios evaluados antes de construir; además, calidad bajo el umbral en los cuatro cortes.')
+    d.para('**Áreas de éxito:** cuatro hitos en fecha, un gasto igual a la base (CPI 1,00 y desviación 0 % en cada corte) y cambios evaluados antes de construir; además, calidad bajo el umbral en los cuatro cortes.')
     if not only_sk:
         d.h2('3.7 E03-L2-06. Contraste de alcance (Nicolás Barra) [BORRADOR]')
         d.quote('En la Evaluación 1 comprometimos inventario, tablero, tickets y primer informe de impacto, con soporte principalmente humano. El registro de cambios dejó dentro, con condiciones, la prioridad y nota en el ticket (C-01b), la regla de capacidad (C-04) y la priorización visual (C-06). Dejó fuera la fotografía en el ticket, el segundo punto de acopio y el servicio externo para el informe. El canal de asistencia (C-05) quedó para una segunda fase. La aplicación ciudadana, el monitoreo de flota con IA y el lago de datos completo siguen fuera de la ventana.')
@@ -220,12 +220,12 @@ def s_l3(d, only_sk=False):
         ['Capacidad por rol', 'Matriz rol × fase en la línea base; revisión antes de cada cambio', 'Giannina'],
         ['Una sola fuente por cifra', 'Excel como fuente única; revisión cruzada antes de cada entrega', 'Skarlett'],
         ['Cambios desde el primer pedido', 'Ficha breve abierta en la primera conversación', 'Nicolás'],
-        ['Lectura del valor ganado', 'SPI y CPI juntos en cada corte, con EAC', 'Ari'],
+        ['Lectura del valor ganado', 'SPI y CPI juntos en cada corte', 'Ari'],
     ], 'Plan de acción (propuesta).', widths=(5, 7, 4))
     d.para('**Columnas de la lámina 3** (propuesta para validar):')
     d.bullets([
         '**Fortalezas.** Registro de cambios antes de construir. Reglas de control con umbral y acción. Cuatro hitos en fecha y cierre en la base, con la contingencia intacta.',
-        '**Debilidades.** Carga por rol medida tarde. Una cifra con dos rótulos (contingencia 12 % y 10 %). Leímos el CPI de 1,01 como ahorro cuando era trabajo corrido.',
+        '**Debilidades.** Carga por rol medida tarde. Una cifra con dos rótulos (contingencia 12 % y 10 %). La sincronización de Trello, Project Libre y Excel no quedó como paso fijo desde el primer sprint.',
         '**Procedimientos a mejorar.** Matriz de carga junto a la línea base. Sincronización de Trello, Project Libre y Excel como paso fijo del sprint. Ficha de cambio desde la primera conversación.',
     ])
     if not only_sk:
@@ -262,7 +262,7 @@ def s_reunion(d, only_sk=False):
             ['Lecciones del equipo', 'Los cuatro', '3', '2:00', 'Cada uno lee su recuadro.'],
             ['Preguntas', 'Los cuatro', '1 a 3', 'Resto', '—'],
         ], 'Orden propuesto de la reunión.', widths=(4.4, 2.2, 1.5, 1.5, 6.4), size=9)
-        d.para('**Coherencia con el guion de Giannina.** Su texto da el piloto por cerrado el 9 de diciembre de 2026, con cuatro hitos en fecha, avance de 100 %, gasto igual a la base (US$ 18.810), contingencia sin uso y C-05 diferido. El escenario de cierre respeta todo eso. Su tabla 3 muestra para el 9 de noviembre y el 4 de diciembre los valores planificados; los reales del escenario (76,7 % y 96,2 %) están en la sección 3.2.')
+        d.para('**Coherencia con el guion de Giannina.** Su texto da el piloto por cerrado el 9 de diciembre de 2026, con cuatro hitos en fecha, avance de 100 %, gasto igual a la base (US$ 18.810), contingencia sin uso y C-05 diferido. Las cifras de cada corte coinciden con su tabla 3: 78,2 % y US$ 14.672 al 9 de noviembre, y 97,7 % y US$ 18.434 al 4 de diciembre.')
         d.h2('5.2 E03-DEF-02. Respuestas de Giannina Guerrero')
         d.para('Están completas en su documento, sección 3. En resumen: (1) Kiran se integra en el trabajo en terreno, las decisiones de la dirección y la gestión del proyecto; (2) la lección principal es planificar la capacidad por rol desde la línea base, con una sola fuente por cifra y registro de cambios desde el primer pedido; (3) el balance es el cierre conforme a la línea base el 9 de diciembre; (4) su aporte fue alcance, tablero, control de cambios y relación con la dirección.')
         people = ['Nicolás Barra', 'Ari Araya', 'Skarlett Tropan']; start = 3
@@ -282,7 +282,7 @@ def s_reunion(d, only_sk=False):
         d.table(['Pregunta cruzada', 'Responde', 'Fuera de su tramo porque'], [
             ['¿Qué pasa si no hay señal en terreno?', 'Ari', 'Es del flujo de inventario (Nicolás)'],
             ['¿Por qué la contingencia es 10 % y no 12 %?', 'Nicolás', 'Es del cierre financiero (Ari)'],
-            ['¿Por qué un CPI de 1,01 no es ahorro?', 'Giannina', 'Es del cierre financiero (Ari)'],
+            ['¿Por qué la desviación es 0 % si había sobrecarga de capacidad?', 'Giannina', 'Es del cierre financiero (Ari)'],
             ['¿Dónde termina el proyecto y empieza la operación?', 'Skarlett', 'Es del mapa de integración (Giannina)'],
             ['¿Qué pasó con el canal de asistencia?', 'Skarlett', 'Es de C-05 (Nicolás y Ari)'],
         ], 'Preguntas para el ensayo.', widths=(7, 2.5, 6.5))
@@ -324,7 +324,7 @@ def build_equipo():
     d = Doc('Kiran · Informe de cierre del equipo · Evaluación 3')
     d.cover(LOGO, 'INFORME DE CIERRE · EVALUACIÓN 3', 'Documentación y cierre del proyecto Kiran',
             'Empresa social de energía solar comunitaria. Comunidad piloto, India',
-            'Láminas 1 a 3, cifras de cierre, retrospectiva, guion y respuestas · Cierre al 9-dic-2026 (escenario supuesto)', TEAM,
+            'Láminas 1 a 3, cifras de cierre, retrospectiva, guion y respuestas · Cierre al 9-dic-2026 (cifras conformes al plan)', TEAM,
             'Documento del Equipo Kiran · los textos marcados [BORRADOR] los revisa cada integrante')
     s_lectura(d); s_estado_piezas(d); s_decisiones(d); s_l1(d); s_l2(d); s_l3(d); s_reunion(d); s_pre(d); s_anexo(d)
     out = EVA3 / 'equipo/Informe-cierre-Eva3-Kiran.docx'; d.save(out); print('ok', out)
@@ -333,7 +333,7 @@ def build_skarlett():
     d = Doc('Kiran · Calidad e impacto · Skarlett Tropan · Evaluación 3')
     d.cover(LOGO, 'CALIDAD E IMPACTO · EVALUACIÓN 3', 'Reunión de cierre del proyecto Kiran',
             'Empresa social de energía solar comunitaria. Comunidad piloto, India',
-            'Impacto y traspaso, cifras de calidad, lámina 2, retrospectiva y respuestas · Cierre al 9-dic-2026 (escenario supuesto)', TEAM,
+            'Impacto y traspaso, cifras de calidad, lámina 2, retrospectiva y respuestas · Cierre al 9-dic-2026 (cifras conformes al plan)', TEAM,
             'Parte de Skarlett Tropan · Calidad e impacto')
     s_lectura(d, equipo=False)
     d.h1('1. Lámina 1. Insumo de impacto, capacitación y traspaso'); s_l1(d, True)

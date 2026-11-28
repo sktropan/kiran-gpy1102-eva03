@@ -5,6 +5,7 @@ set -e
 cd "$(dirname "$0")"
 python3 ../../equipo/insumos/_build_laminas.py
 python3 ../../equipo/insumos/_build_informe.py
+python3 ../../equipo/insumos/_build_skarlett_piezas.py
 python3 export_equipo.py
 python3 build_presentacion.py
 python3 build_documento.py

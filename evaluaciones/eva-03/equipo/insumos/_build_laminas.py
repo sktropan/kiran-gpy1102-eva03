@@ -2,7 +2,7 @@
 - Lámina 1 y 3: contenido de Giannina sin cambios de texto. Se agregan marcadores de revisión
   y se completan los espacios en blanco de la lámina 3 con borradores marcados.
 - Lámina 2: infografía de cierre (E03-L2-05). Cifras al 19-oct-2026 reales (Eva 2); desde el 9-nov,
-  escenario de cierre supuesto (proyecto ficticio), igual al de final/fuente/_comun.py.
+  cifras conformes al plan (acuerdo del equipo), iguales a las de final/fuente/_comun.py.
 """
 import re, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
@@ -100,18 +100,18 @@ L2 = f'''
     <div class="topline"><span class="section-tag">02 · Cierre</span><span class="tl-right">Datos y métricas de cierre<img src="assets/kiran-isotipo.svg" alt="" class="tl-k"></span></div>
     <h2>Cerramos en fecha, en la base y sin tocar la contingencia.</h2>
     <div class="l2">
-      <div class="cutbar">Cortes <b>19 oct</b><b>9 nov</b><b>4 dic</b><b class="cur">9 dic · cierre</b><span class="src">Fuente única: Tablero-KPI-Kiran.xlsx · desde el 9 nov, escenario de cierre supuesto (Anexo B)</span></div>
+      <div class="cutbar">Cortes <b>19 oct</b><b>9 nov</b><b>4 dic</b><b class="cur">9 dic · cierre</b><span class="src">Fuente única: Tablero-KPI-Kiran.xlsx · cifras conformes al plan (acuerdo del equipo)</span></div>
       <div>
         <div class="ms">
           <div class="m done"><span class="d">19 oct 2026</span><strong>Inventario validado</strong><span class="pl">Plan 54,9 % · real 54,9 %<br>US$ 10.346 · SPI 1,00 · CPI 1,00</span><span class="st"><span class="ok-chip">Cumplido · 4 / 5</span></span></div>
-          <div class="m done"><span class="d">9 nov 2026</span><strong>Tablero operativo</strong><span class="pl">Plan 78,2 % · real 76,7 %<br>US$ 14.380 · SPI 0,99 · CPI 1,01</span><span class="st"><span class="ok-chip">Cumplido en fecha · 4 / 5</span></span></div>
-          <div class="m done"><span class="d">4 dic 2026</span><strong>Tickets, pruebas e informe</strong><span class="pl">Plan 97,7 % · real 96,2 %<br>US$ 17.930 · SPI 0,98 · CPI 1,01</span><span class="st"><span class="ok-chip">Cumplido en fecha · 4 / 5</span></span></div>
+          <div class="m done"><span class="d">9 nov 2026</span><strong>Tablero operativo</strong><span class="pl">Plan = real 78,2 %<br>US$ 14.672 · SPI 1,00 · CPI 1,00</span><span class="st"><span class="ok-chip">Cumplido en fecha · 4 / 5</span></span></div>
+          <div class="m done"><span class="d">4 dic 2026</span><strong>Tickets, pruebas e informe</strong><span class="pl">Plan = real 97,7 %<br>US$ 18.434 · SPI 1,00 · CPI 1,00</span><span class="st"><span class="ok-chip">Cumplido en fecha · 4 / 5</span></span></div>
           <div class="m done fin"><span class="d">9 dic 2026</span><strong>Cierre y traspaso</strong><span class="pl">Plan 100 % · real 100 %<br>US$ 18.810 · SPI 1,00 · CPI 1,00</span><span class="st"><span class="ok-chip">Acta firmada · 5 / 5</span></span></div>
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:16px;min-height:0">
         <div class="kpis">
-          <div class="kpi core"><span class="h">{I_PCT}Avance al cierre</span><span class="v">100 %</span><span class="r">133 de 133 días-actividad. Los atrasos de 2 días fueron en tareas con holgura.</span><span class="u">Ruta crítica sin moverse</span></div>
+          <div class="kpi core"><span class="h">{I_PCT}Avance al cierre</span><span class="v">100 %</span><span class="r">133 de 133 días-actividad. Cifras conformes al plan en cada corte.</span><span class="u">SPI 1,00 en los cuatro cortes</span></div>
           <div class="kpi"><span class="h">{I_COIN}Gasto frente al techo</span><span class="v">US$ 18.810</span>
             <div class="bar" title="Gasto sobre techo"><i style="width:90.87%"></i><span class="mk t" style="left:99.6%" title="Techo"></span></div>
             <span class="u">Igual a la base · techo US$ 20.700</span><span class="r">Desviación 0 %. Umbral de detención: 10 %.</span></div>
@@ -122,11 +122,11 @@ L2 = f'''
           <div class="card tight"><span class="kick">{I_PCT}Valor ganado por corte (US$)</span>
             <table class="evm"><thead><tr><th>Corte</th><th>PV</th><th>EV</th><th>AC</th><th>SPI</th><th>CPI</th></tr></thead><tbody>
               <tr><td>19 oct</td><td>10.346</td><td>10.346</td><td>10.346</td><td>1,00</td><td>1,00</td></tr>
-              <tr><td>9 nov</td><td>14.672</td><td>14.484</td><td>14.380</td><td class="w">0,99</td><td>1,01</td></tr>
-              <tr><td>4 dic</td><td>18.434</td><td>18.058</td><td>17.930</td><td class="w">0,98</td><td>1,01</td></tr>
+              <tr><td>9 nov</td><td>14.672</td><td>14.672</td><td>14.672</td><td>1,00</td><td>1,00</td></tr>
+              <tr><td>4 dic</td><td>18.434</td><td>18.434</td><td>18.434</td><td>1,00</td><td>1,00</td></tr>
               <tr class="fin"><td>9 dic</td><td>18.810</td><td>18.810</td><td>18.810</td><td>1,00</td><td>1,00</td></tr>
             </tbody></table>
-            <p class="caption" style="margin-top:8px;font-size:14.5px">CPI 1,01 no era ahorro: era trabajo corrido. Al completarlo, el gasto volvió a la base.</p>
+            <p class="caption" style="margin-top:8px;font-size:14.5px">PV, EV y AC coinciden en cada corte: SPI y CPI 1,00, desviación 0 %.</p>
           </div>
           <div class="card tight"><span class="kick">{I_BRANCH}Cambios al cierre</span>
             <div class="chg">
@@ -141,7 +141,7 @@ L2 = f'''
           <div class="card tight"><span class="kick">{I_STAR}Áreas de éxito</span>
             <ul class="succ">
               <li><span class="n-num sm">1</span><div><strong>Cuatro hitos en fecha</strong><span>Ningún corte reabierto.</span></div></li>
-              <li><span class="n-num sm">2</span><div><strong>Gasto detrás del trabajo</strong><span>CPI ≥ 1 en cada corte.</span></div></li>
+              <li><span class="n-num sm">2</span><div><strong>Gasto igual a la base</strong><span>CPI 1,00. Desviación 0 %.</span></div></li>
               <li><span class="n-num sm">3</span><div><strong>Cambios antes de construir</strong><span>Seis fichas, nada por fuera.</span></div></li>
             </ul>
             <div class="balance"><b>Riesgo que queda.</b> El técnico local, planificado en 144,7 %. Una fase 2 parte por ahí.</div>
@@ -164,7 +164,7 @@ COLS = {
  'Lo que nos costó o nos frenó durante la gestión.': [
    'Medimos la carga por rol tarde: Giannina 133,3 %, Nicolás 115,4 % y técnico local 144,7 % en su fase.',
    'Una misma cifra con dos rótulos: la contingencia figuró como 12 % y es 10 % de la base.',
-   'Leímos el CPI de 1,01 como ahorro cuando era trabajo corrido; faltó mirarlo junto con el SPI.'],
+   'La sincronización de Trello, Project Libre y Excel no quedó como paso fijo desde el primer sprint; se formalizó en el camino.'],
  'Qué cambiaríamos en un próximo proyecto y cómo.': [
    'Armar la matriz de carga por rol junto con la línea base y revisarla antes de aceptar cada cambio.',
    'Sincronizar Trello, Project Libre y Excel como paso fijo del cierre de sprint, con responsable y fecha.',

@@ -8,7 +8,7 @@ for n, name in {'1': 'Lamina-1-Integracion', '2': 'Lamina-2-Cifras-de-cierre', '
     chrome_png(lam.resolve().as_uri() + f'?solo&slide={n}', exp / f'{name}.png')
 chrome_pdf(lam, exp / 'Laminas-1-2-3-Kiran.pdf')
 shutil.copy(exp / 'Lamina-2-Cifras-de-cierre.png', EVA3 / 'skarlett/export/Lamina-2-Cifras-de-cierre.png')
-for docx in [EVA3 / 'equipo/Informe-cierre-Eva3-Kiran.docx', EVA3 / 'skarlett/Insumos-calidad-impacto-Skarlett.docx']:
+for docx in [EVA3 / 'equipo/Informe-cierre-Eva3-Kiran.docx', EVA3 / 'skarlett/Insumos-calidad-impacto-Skarlett.docx', EVA3 / 'skarlett/Guion-respuestas-Skarlett.docx', EVA3 / 'skarlett/Guia-retrospectiva-Skarlett.docx']:
     subprocess.run(['soffice', '--headless', '--convert-to', 'pdf', '--outdir', str(docx.parent), str(docx)],
                    check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 print('ok equipo y skarlett')

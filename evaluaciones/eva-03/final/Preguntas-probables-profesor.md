@@ -38,15 +38,15 @@ GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernán
 
 *Responde: Ari.*
 
-**6. Si iban atrasados al 9 de noviembre y al 4 de diciembre, ¿cómo cumplieron los hitos en fecha?**
+**6. ¿El avance y el gasto de cada corte coinciden con el plan?**
 
-> Porque el atraso estaba en tareas con holgura, no en la ruta crítica. Al 9 de noviembre eran 2 días-actividad en los indicadores de impacto (camino C, 25 días de holgura). Al 4 de diciembre, la prueba en terreno tomó 9 días contra 8, y ese día lo cubrió el 20 % de capacidad libre del sprint; lo que quedó pendiente fue el formato final de la exportación y la guía, que no son críticos.
+> Sí. Fue el acuerdo del equipo: cifras conformes al plan en cada corte. 54,9 % y US$ 10.346 al 19 de octubre, 78,2 % y US$ 14.672 al 9 de noviembre, 97,7 % y US$ 18.434 al 4 de diciembre, y 100 % y US$ 18.810 al 9 de diciembre. SPI y CPI quedaron en 1,00 y la desviación, en 0 %. Los cuatro hitos se aceptaron en fecha.
 
 *Responde: Giannina.*
 
 **7. ¿Las cifras posteriores al 19 de octubre son reales?**
 
-> Kiran es un proyecto ficticio del curso. Lo informado en la Evaluación 2 llega al 19 de octubre; desde ahí armamos un escenario de cierre con la regla, las metas y los valores planificados del tablero de la Evaluación 2, y cada supuesto está explicado con su fuente en el Anexo B del informe.
+> Kiran es un proyecto ficticio del curso. Lo informado en la Evaluación 2 llega al 19 de octubre. Desde el 9 de noviembre, las cifras son el acuerdo del equipo: conformes al plan, con los valores del Tablero-KPI de la Evaluación 2. Cada acuerdo y su fuente están en el Anexo B del informe.
 
 *Responde: Skarlett.*
 
@@ -64,9 +64,9 @@ GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernán
 
 *Responde: Ari.*
 
-**10. Su CPI fue 1,01 en dos cortes. ¿Ahorraron?**
+**10. Si había sobrecarga de capacidad, ¿cómo la desviación es 0 %?**
 
-> No. Con el SPI bajo 1, un CPI sobre 1 indica que parte del trabajo estaba corrida, no que saliera más barato. El EAC del 9 de noviembre daba US$ 18.675, pero al completar ese trabajo el gasto volvió a la base: US$ 18.810. Por eso leemos los dos índices juntos.
+> La sobrecarga es de la matriz de recursos, no del gasto ni del cronograma informado. Giannina llegó a 133,3 % en la fase del tablero, Nicolás a 115,4 % en la de inventario y el técnico local a 144,7 % en la de tickets. Lo mitigamos con la regla C-04 y con el taller repartido, y el avance y el gasto siguieron el plan: SPI y CPI 1,00, desviación 0 %. El margen estrecho quedó en las personas, no en las cifras de cierre.
 
 *Responde: Ari.*
 
@@ -166,7 +166,7 @@ GPY1102 Gestión de Proyectos de Software · Docente Juan Bautista Sáez Fernán
 
 **25. ¿Cuál es el balance de cierre?**
 
-> Cerramos el 9 de diciembre con el 100 % del plan y US$ 18.810, igual a la base, sin usar la contingencia, con los cuatro hitos aceptados en fecha y C-05 diferido a una segunda fase. Hubo desvíos chicos y explicados en los cortes intermedios (SPI 0,99 y 0,98). Áreas de éxito: hitos en fecha, gasto que no se adelantó al trabajo y control de cambios.
+> Cerramos el 9 de diciembre con el 100 % del plan y US$ 18.810, igual a la base, sin usar la contingencia, con los cuatro hitos aceptados en fecha y C-05 diferido a una segunda fase. En cada corte el avance y el gasto fueron conformes al plan (SPI y CPI 1,00, desviación 0 %). Áreas de éxito: hitos en fecha, gasto igual a la base y control de cambios.
 
 *Responde: Giannina.*
 

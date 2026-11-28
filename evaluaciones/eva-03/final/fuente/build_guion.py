@@ -33,12 +33,12 @@ B = [
   'Ahora, las cifras.', 'Avanzar a la lámina 2 con la flecha.'),
  ('Lámina 2', 'Skarlett Tropan', '1:30', 'Hitos, avance y calidad',
   ['Cerramos el 9 de diciembre en fecha, en la base y sin tocar la contingencia. Todas las cifras salen del tablero de indicadores, que es nuestra fuente única.',
-   'Arriba están los cuatro hitos, y los cuatro se aceptaron en fecha. No fue perfecto: al 9 de noviembre íbamos en 76,7 % contra 78,2 % del plan, y al 4 de diciembre en 96,2 % contra 97,7 %. En los dos casos eran dos días-actividad en tareas con holgura, así que la ruta crítica no se movió. Al cierre llegamos al 100 %.',
+   'Arriba están los cuatro hitos, y los cuatro se aceptaron en fecha. En cada corte el avance y el gasto coincidieron con el plan: 54,9 % y 10.346 dólares al 19 de octubre, 78,2 % y 14.672 al 9 de noviembre, 97,7 % y 18.434 al 4 de diciembre, y 100 % y 18.810 al cierre. El SPI y el CPI quedaron en 1,00 y la desviación, en 0 %.',
    'En calidad nunca pasamos la meta de 5 defectos por cada mil líneas: 3, 4, 2 y 1 en los cuatro cortes, sin ningún bloqueante abierto.'],
   'Ari les muestra qué significa esto en plata.', 'Señalar la franja de hitos y después las tarjetas de avance y calidad. En papel kraft: pegar la tarjeta de cada corte.'),
  ('Lámina 2', 'Ari Araya', '1:00', 'Gasto, valor ganado y C-05',
   ['Cerramos con 18.810 dólares, exactamente la base, dentro del techo de 20.700, y la contingencia de 1.890 quedó sin usar.',
-   'En la tabla de valor ganado se ve algo que aprendimos: en los cortes intermedios el CPI estuvo en 1,01, pero no era ahorro. Era trabajo que se había corrido. Por eso hay que leerlo junto con el SPI, que estaba en 0,99 y 0,98. Cuando se completó ese trabajo, el gasto volvió a la base.',
+   'En la tabla de valor ganado se ve que en cada corte el valor planificado, el valor ganado y el costo real son el mismo número. Por eso el SPI y el CPI son 1,00: el gasto acompañó al trabajo y nunca se adelantó.',
    'El canal de asistencia, C-05, pedía subir el techo a 21.040 dólares. En la revisión del 9 de noviembre lo diferimos a una segunda fase, porque no había capacidad para sus 13 a 22 días-persona. Por eso el techo no cambió y la API cerró en cero.'],
   'Nicolás les cuenta qué entró y qué quedó fuera.', None),
  ('Lámina 2', 'Nicolás Barra', '0:45', 'Cambios y sprints',
@@ -98,9 +98,9 @@ def html_doc():
          '<div class="lead" style="border-left:3px solid var(--amber);padding-left:4mm;color:#33475a;margin-bottom:5mm">'
          + md(f'Guion para decir en voz alta, lámina por lámina, con tiempos y traspasos entre los cuatro integrantes. Duración total de la exposición: {total()} más preguntas. Si el tiempo que da el docente es menor, se recortan primero los bloques de 0:40 y 0:45.') + '</div>')
     h += TABLE(['Integrante', 'Rol', 'Tiempo', 'Dónde habla'], per_person(), 'Tabla 1. Tiempo de cada integrante.', (26, 34, 12, 28))
-    h += CALLOUT('Kiran es un proyecto ficticio: las cifras desde el 9 de noviembre son el escenario de cierre del Anexo B del informe. Se dicen tal cual, sin redondear ni cambiar. Los recuadros de Nicolás, Ari y Skarlett son [BORRADOR] y cada uno los ajusta; los resultados de la retrospectiva son [PROPUESTA] y se validan en la reunión.', 'warn', 'Antes de ensayar.')
+    h += CALLOUT('Kiran es un proyecto ficticio: las cifras desde el 9 de noviembre son el acuerdo del equipo, en el Anexo B del informe: conformes al plan. Se dicen tal cual, sin redondear ni cambiar. Los recuadros de Nicolás, Ari y Skarlett son [BORRADOR] y cada uno los ajusta; los resultados de la retrospectiva son [PROPUESTA] y se validan en la reunión.', 'warn', 'Antes de ensayar.')
     h += UL(['**Ritmo.** Una idea por frase. Mirar a la audiencia, no a la pantalla.', '**Pases.** Cada pase nombra a quien sigue y adelanta su tema; quien recibe parte sin repetir.',
-             '**Cifras.** Decirlas completas y con su lectura: «76,7 % contra 78,2 % del plan, en tareas con holgura».', '**Preguntas.** Responde primero quien lidera el tema; si la pregunta va a otra persona, responde esa persona.'])
+             '**Cifras.** Decirlas completas y con su lectura: «78,2 % y 14.672 dólares, iguales al plan, SPI 1,00».', '**Preguntas.** Responde primero quien lidera el tema; si la pregunta va a otra persona, responde esa persona.'])
     h += '</section>'
     cur = None
     for lam, who, tm, title, says, pase, stage in B:
@@ -125,10 +125,10 @@ def docx_doc(path):
     d.cover(FUENTE / '../../equipo/insumos/kiran-isotipo.png', 'GUION DE LA REUNIÓN DE CIERRE', 'Reunión de cierre del proyecto Kiran',
             'Empresa social de energía solar comunitaria. Comunidad piloto, India',
             f'Guion para los cuatro integrantes · Duración {total()} más preguntas', [list(t) for t in TEAM],
-            'Equipo Kiran · cierre del piloto al 9-dic-2026 (escenario supuesto)')
+            'Equipo Kiran · cierre del piloto al 9-dic-2026 (cifras conformes al plan)')
     d.h1('Tiempos y reglas')
     d.table(['Integrante', 'Rol', 'Tiempo', 'Dónde habla'], per_person(), 'Tiempo de cada integrante.', widths=(4, 5, 2, 5))
-    d.para('Kiran es un proyecto ficticio: las cifras desde el 9 de noviembre son el escenario de cierre del Anexo B del informe. Se dicen tal cual. Los recuadros de Nicolás, Ari y Skarlett son borradores que cada uno ajusta, y los resultados de la retrospectiva son una propuesta que se valida en la reunión.')
+    d.para('Kiran es un proyecto ficticio: las cifras desde el 9 de noviembre son el acuerdo del equipo (Anexo B del informe): conformes al plan. Se dicen tal cual. Los recuadros de Nicolás, Ari y Skarlett son borradores que cada uno ajusta, y los resultados de la retrospectiva son una propuesta que se valida en la reunión.')
     cur = None
     for lam, who, tm, title, says, pase, stage in B:
         if lam != cur: d.h1(lam); cur = lam

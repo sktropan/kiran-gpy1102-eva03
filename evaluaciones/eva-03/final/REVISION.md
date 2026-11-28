@@ -2,15 +2,15 @@
 
 Revisión en tres roles: estudiante de informática, diseñadora y profesor de gestión. La pauta oficial de la Eva 3 no está en el repo ni en el material del curso descargado, así que el rol docente evalúa con los indicadores IL3.1 a IL3.4 de la Unidad 3 y los ítems de `BACKLOG.md`, con la escala de niveles de la pauta de la Eva 2.
 
-**Cambio de esta versión (27-nov-2026).** Kiran es un proyecto ficticio, así que los marcadores PENDIENTE y POR CONFIRMAR se reemplazaron por un escenario de cierre supuesto, construido con la Evaluación 2 y alineado con el material de Giannina (detalle en el Anexo B del documento).
+**Cambio de esta versión (27-nov-2026).** Kiran es un proyecto ficticio. El equipo acordó informar el cierre al 9-dic con cifras conformes al plan y C-05 diferido, alineado con el material de Giannina (detalle en el Anexo B del documento).
 
 ## a) Estudiante de informática · coherencia técnica
 
 | Revisión | Resultado |
 |---|---|
-| Valor ganado | PV del Tablero-KPI (base × avance plan en % entero). EV con la misma regla sobre el avance real; AC del Excel. SPI y CPI recalculados: 0,99 / 1,01 al 9-nov; 0,98 / 1,01 al 4-dic; 1,00 / 1,00 al cierre. |
-| Ruta crítica | Los atrasos van en tareas con holgura: camino C (5.1–5.2) al 9-nov; 5.3 y 7.1 al 4-dic. La prueba 4.4, que es crítica, tomó 9 días dentro del PERT 5 / 7 / 13 y se cubrió con el 20 % de capacidad libre del S4, como dice la capa Scrum de la Eva 1. Por eso los hitos se cumplen en fecha. |
-| CPI sobre 1 con SPI bajo 1 | Se explica como trabajo corrido, no ahorro. El EAC del 9-nov (US$ 18.675) subestima el cierre (US$ 18.810), y eso se usa como lección. |
+| Valor ganado | PV del Tablero-KPI (base × avance plan en % entero). Por acuerdo del equipo, EV y AC coinciden con el PV en cada corte: SPI y CPI 1,00, desviación 0 %. |
+| Ruta crítica | El camino A (inventario-tablero-tickets-prueba-informe-traspaso) tiene holgura cero. Los caminos B y C conservan 23 y 25 días de holgura. La prueba 4.4 se ejecutó en los 8 días planificados (PERT 5 / 7 / 13). Los cuatro hitos se cumplen en fecha, conformes al plan. |
+| SPI y CPI | En los cuatro cortes valen 1,00, porque PV, EV y AC coinciden (acuerdo del equipo: cifras conformes al plan). La lección de gestión queda en la carga por rol, no en un desvío de gasto. |
 | C-05 | Diferido en la revisión del 9-nov por la regla de viabilidad de la Eva 2 (capacidad, hitos, financiamiento). No aparece como construido; la API queda en US$ 0 y el techo en US$ 20.700. |
 | Estados del kit y cambios | C-01b y C-06 implementados sin tocar los estados. C-04 se aplica en S2, de forma coherente con la sobrecarga de Giannina (133,3 %). |
 | Tecnología | Google Cloud con ambientes de pruebas y piloto, según la Eva 2 (§3.4 e insumo de C-05). Queda declarado como supuesto S-10. |
@@ -42,12 +42,16 @@ Revisión en tres roles: estudiante de informática, diseñadora y profesor de g
 **Lo que todavía puede bajar la nota**
 
 1. Leer los borradores sin hacerlos propios. Cada integrante debe decir su recuadro y sus respuestas con sus palabras.
-2. No saber explicar el CPI de 1,01 o por qué los hitos se cumplieron con SPI bajo 1. Las dos respuestas están en el banco de preguntas.
+2. Confundir la sobrecarga de capacidad (matriz de recursos) con un desvío de cronograma o de gasto. El acuerdo es desviación 0 %; el margen estrecho está en las personas.
 3. Llegar sin el papel kraft que pide 3.4.2.
-4. Que alguien diga «se siguió el plan exacto en cada corte», como dice la tabla 3 del guion de Giannina. Si preguntan, esa tabla muestra el plan y los reales son 76,7 % y 96,2 %.
+4. Contradecir la tabla 3 del guion de Giannina: las cifras de cada corte coinciden con ella (78,2 % y US$ 14.672 al 9-nov; 97,7 % y US$ 18.434 al 4-dic).
 
-**Coherencia con Giannina.** No se modificó su material. Su cierre (9-dic, 100 %, US$ 18.810, contingencia sin uso, cuatro hitos en fecha con puntaje ≥ 4, C-05 diferido, techo US$ 20.700) coincide con el escenario.
+**Coherencia con Giannina.** No se modificó su material. Su cierre (9-dic, 100 %, US$ 18.810, contingencia sin uso, cuatro hitos en fecha con puntaje ≥ 4, C-05 diferido, techo US$ 20.700) coincide con el acuerdo del equipo, incluidas las cifras de cada corte.
 
 ## Contraste con la pauta de la Eva 3 (27-nov-2026)
 
 No hay rúbrica oficial de la Eva 3 en el repo ni en la máquina; la matriz completa está en `CHECKLIST-RUBRICA.md`, armada con el compilado de la EA3 (Parcial 3, 35 %, IL 3.1–3.4), las instrucciones 3.1.2–3.4.2, el BACKLOG y la estructura de la rúbrica de la Eva 2. Brechas que se cerraron en el documento: estrategia y plan de acción de integración (§2.4), documentos de respaldo con acta de revisión del 9-nov (§2.5), pruebas ejecutadas (§3.2), código, despliegue y continuidad (§3.3), «Qué hacer si…» en el manual (§3.4), retrospectivas de sprint como segunda técnica (§5.1), curva S (§4.1) y diseño del papel kraft (cap. 7). Lo que queda depende del equipo: validar la retrospectiva y los borradores, ensayar y armar el kraft.
+
+## Acuerdo del equipo (cifras conformes al plan)
+
+El equipo acordó informar el cierre al 9 de diciembre, con cifras conformes al plan (US$ 18.810 y desviación 0 %; 78,2 % / US$ 14.672 al 9-nov y 97,7 % / US$ 18.434 al 4-dic; SPI y CPI 1,00) y con el canal de asistencia diferido. Se eliminaron las explicaciones de atrasos absorbidos por holgura y la nota que distinguía nuestras cifras de la tabla 3 de Giannina. El Anexo B quedó redactado como acuerdos del equipo.

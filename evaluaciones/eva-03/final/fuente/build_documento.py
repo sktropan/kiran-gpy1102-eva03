@@ -36,7 +36,7 @@ def _curva_s():
         g.append(f'<text x="{X(c):.1f}" y="{Y(num(dict((r[0], r[3]) for r in EVM)[c]))+18:.1f}" text-anchor="start" class="nt" dx="6">SPI {spi} · CPI {cpi}</text>')
     css = '<style>.ax{font:500 8px "IBM Plex Mono";fill:#5a6b79}.lb{font:500 8.5px "IBM Plex Sans";fill:#10263d}.nt{font:600 8px "IBM Plex Mono";fill:#8a5208}</style>'
     return (f'<figure class="img chart"><svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="Curva S de valor ganado">{css}' + ''.join(g) +
-            '</svg><figcaption>Figura 3. Curva S de PV, EV y AC (US$) por corte. Las tres líneas casi se superponen: los desvíos fueron chicos y se cerraron el 9 dic.</figcaption></figure>')
+            '</svg><figcaption>Figura 3. Curva S de PV, EV y AC (US$) por corte. Las tres líneas casi se superponen: las tres series coinciden porque el gasto y el trabajo siguieron el plan en cada corte.</figcaption></figure>')
 CURVA_S = _curva_s()
 
 CH = []  # (id, num, title, [subtitles], body)
@@ -50,12 +50,12 @@ chap('resumen', '', 'Resumen ejecutivo',
  '<div class="kpis">'
  '<div class="kpi"><div class="h">Avance al cierre</div><div class="v">100 %</div><div class="r">133 de 133 días-actividad el 9 de diciembre. Cuatro hitos en fecha.</div></div>'
  '<div class="kpi"><div class="h">Gasto al cierre</div><div class="v">US$ 18.810</div><div class="r">Igual a la base. Techo US$ 20.700 sin cambios. Contingencia intacta.</div></div>'
- '<div class="kpi"><div class="h">SPI · CPI mínimos</div><div class="v">0,98 · 1,01</div><div class="r">Desvíos chicos en los cortes intermedios, dentro de las reglas.</div></div>'
+ '<div class="kpi"><div class="h">SPI · CPI</div><div class="v">1,00</div><div class="r">En los cuatro cortes. Cifras conformes al plan.</div></div>'
  '<div class="kpi"><div class="h">Calidad al cierre</div><div class="v">1 / 1.000</div><div class="r">Defectos por 1.000 líneas. Cero bloqueantes en los cuatro cortes.</div></div></div>' +
- P('**Balance de cierre.** El piloto cerró el 9 de diciembre de 2026 conforme a la línea base: 100 % de avance, gasto igual a la base de US$ 18.810, sin usar la contingencia de US$ 1.890 y con los cuatro hitos aceptados en fecha. En los cortes intermedios hubo desvíos chicos y explicados: 76,7 % contra 78,2 % al 9 de noviembre y 96,2 % contra 97,7 % al 4 de diciembre (SPI 0,99 y 0,98), siempre en tareas con holgura, de modo que la ruta crítica no se movió.',
+ P('**Balance de cierre.** El piloto cerró el 9 de diciembre de 2026 conforme a la línea base: 100 % de avance, gasto igual a la base de US$ 18.810, sin usar la contingencia de US$ 1.890 y con los cuatro hitos aceptados en fecha. En cada corte el avance y el gasto coincidieron con el plan (78,2 % y US$ 14.672 al 9 de noviembre; 97,7 % y US$ 18.434 al 4 de diciembre), con SPI y CPI de 1,00 y desviación 0 %.',
    '**Decisiones de cierre.** El canal de asistencia C-05 se difirió a una segunda fase en la revisión del 9 de noviembre, porque no había capacidad para sus 13 a 22 días-persona; el techo siguió en US$ 20.700 y la API cerró en US$ 0. La prioridad y nota en el ticket (C-01b) y la priorización visual (C-06) se construyeron sin mover ningún hito.',
    '**Lección principal del equipo.** La capacidad por rol se midió tarde: Giannina llegó a 133,3 % en la fase del tablero, Nicolás a 115,4 % en la de inventario y el técnico local a 144,7 % en la de tickets e informe. En el próximo proyecto, la matriz de carga por rol se arma junto con la línea base y se revisa antes de aceptar cada cambio.') +
- CALLOUT('Kiran es un proyecto ficticio del curso. Las cifras al 19 de octubre son las que el equipo informó en la Evaluación 2; las posteriores forman un escenario de cierre supuesto, construido con la línea base, las reglas y los valores planificados de la Evaluación 2. Cada supuesto y su fuente están en el Anexo B.', 'note', 'Sobre las cifras.'))
+ CALLOUT('Kiran es un proyecto ficticio del curso. Las cifras al 19 de octubre son las que el equipo informó en la Evaluación 2; las posteriores son el acuerdo del equipo: conformes al plan, con cierre informado al 9 de diciembre y C-05 diferido. Cada acuerdo y su fuente están en el Anexo B.', 'note', 'Sobre las cifras.'))
 
 # ---------------------------------------------------------------- 1 contexto
 chap('contexto', '1', 'Contexto, alcance y línea base del cierre',
@@ -76,7 +76,7 @@ chap('contexto', '1', 'Contexto, alcance y línea base del cierre',
  '<h2>1.3 Hitos y ruta crítica</h2>' +
  P('La ruta crítica es el camino A, inventario-tablero-tickets (1.1-2.1-2.2-2.3-3.1-3.2-4.2-4.3-4.4-5.4-7.3), de 63 días y holgura cero. Privacidad y despliegue (camino B) tiene 23 días de holgura y los indicadores de impacto (camino C), 25. El enfoque es híbrido: la línea base, los estados del kit y la fecha del donante son predictivos (Project Libre); el tablero y los tickets se iteran en sprints Scrum (Trello).') +
  TABLE(['Hito', 'Fecha', 'Avance plan', 'Avance real', 'Gasto real', 'Estado'], HITOS,
-       'Tabla 2. Hitos del piloto. Plan del Tablero-KPI; valores reales desde el 9 nov según el escenario de cierre (Anexo B).', (30, 13, 12, 12, 13, 20)) +
+       'Tabla 2. Hitos del piloto. Avance y gasto conformes al plan en cada corte (acuerdo del equipo, Anexo B).', (30, 13, 12, 12, 13, 20)) +
  '<h2>1.4 Recursos y presupuesto</h2>' +
  P('Cuatro roles de desarrollo y un técnico local a 0,4 de jornada, que es el recurso más frágil: si no carga datos, la ruta crítica se rompe aunque el código esté listo. La base del plan es US$ 18.810 y la contingencia US$ 1.890, el 10 % de la base (la Evaluación 1 la rotuló como 12 %; se corrigió sin cambiar montos). El techo de US$ 21.040 que se pidió para C-05 no se aprobó: al diferir el canal, la solicitud se retiró y el techo quedó en US$ 20.700.'),
  ['1.1 Caso y objetivo del piloto', '1.2 Alcance: EDT de primer nivel', '1.3 Hitos y ruta crítica', '1.4 Recursos y presupuesto'])
@@ -106,7 +106,7 @@ chap('integracion', '2', 'Gestión de la integración (lámina 1)',
  ], 'Tabla 4. Requisitos de integración.', (22, 78)) +
  TABLE(['Riesgo o conflicto de integración', 'Efecto', 'Mitigación'], [
    ['Conectividad irregular en terreno', 'El inventario miente y se rompe la ruta crítica', 'Carga por lotes; validación con soporte local (2.4)'],
-   ['Sobrecarga del técnico local (144,7 % en tickets e informe)', 'Atraso en la prueba en terreno (4.4)', 'Taller en tres sesiones (19 nov, 2 y 3 dic); 20 % de capacidad libre del S4. La prueba tomó 9 días y no movió el hito'],
+   ['Sobrecarga del técnico local (144,7 % en tickets e informe)', 'Riesgo de atraso en la prueba en terreno (4.4)', 'Taller en tres sesiones (19 nov, 2 y 3 dic) y 20 % de capacidad libre del S4. La prueba se ejecutó en los 8 días planificados'],
    ['Herramientas desincronizadas (Trello, Project Libre, Excel)', 'Cifras distintas para el mismo corte', 'Sincronización como paso fijo del cierre de sprint (sección 4.4)'],
    ['Cambio construido fuera de registro', 'El plan deja de representar el compromiso', 'Control integrado de cambios antes de construir'],
    ['Datos de hogares', 'Riesgo legal y de confianza', 'Datos mínimos, roles 6.1, tratamiento 6.2, alineación con ISO/IEC 27701'],
@@ -116,11 +116,11 @@ chap('integracion', '2', 'Gestión de la integración (lámina 1)',
  TABLE(['Conflicto', 'Acción', 'Responsable', 'Cuándo', 'Resultado al cierre'], [
    ['Conectividad irregular', 'Registro sin señal con carga por lotes y validación semanal del inventario con el soporte local', 'Nicolás', 'S1, antes del 19 oct', 'Inventario validado en fecha; integridad de kits 100 % en cada corte'],
    ['Carga de Giannina (133,3 % en la fase del tablero)', 'Regla C-04: los indicadores 5.1 pasan a Skarlett', 'Giannina', 'S2', 'Hito del 9 nov aceptado en fecha con 4 / 5'],
-   ['Sobrecarga del técnico local', 'Taller repartido en tres sesiones y uso del 20 % de capacidad libre del S4', 'Skarlett y Giannina', '19 nov, 2 y 3 dic', 'Prueba en terreno en 9 días; hito del 4 dic en fecha'],
+   ['Sobrecarga del técnico local', 'Taller repartido en tres sesiones y uso del 20 % de capacidad libre del S4', 'Skarlett y Giannina', '19 nov, 2 y 3 dic', 'Prueba en terreno en 8 días planificados; hito del 4 dic en fecha'],
    ['Herramientas desincronizadas', 'Sincronización de las tres fuentes como paso fijo del cierre de sprint', 'Skarlett', 'Cierre de S1 a S4', 'Ninguna cifra publicada sin cuadrar'],
    ['Cambios fuera de registro', 'Ficha de cambio y decisión en la revisión de hito, con efecto en alcance, tiempo, costo y calidad', 'Giannina', 'Cada revisión de hito', 'Seis solicitudes evaluadas; ninguna construida por fuera; C-05 diferido'],
    ['Datos de hogares', 'Roles (6.1) y tratamiento (6.2) listos antes de la puesta en marcha (6.4)', 'Ari', 'Antes de 6.4', 'Accesos traspasados el 9 dic y cuentas del equipo dadas de baja'],
- ], 'Tabla 6. Plan de acción de la integración (escenario de cierre, Anexo B).', (19, 31, 13, 14, 23)) +
+ ], 'Tabla 6. Plan de acción de la integración (acuerdo del equipo, Anexo B).', (19, 31, 13, 14, 23)) +
  '<h2>2.5 Documentos de respaldo para las partes interesadas</h2>' +
  TABLE(['Documento', 'Qué contiene', 'Para quién', 'Dónde está'], [
    ['Informe de estado por corte', 'Avance, gasto, SPI, CPI y semáforos al 19 oct, 9 nov, 4 dic y 9 dic', 'Dirección', 'Tablero-KPI y sección 4.1'],
@@ -132,9 +132,9 @@ chap('integracion', '2', 'Gestión de la integración (lámina 1)',
  ], 'Tabla 7. Documentos de respaldo de la integración.', (24, 36, 18, 22)) +
  TABLE(['Campo', 'Acta de revisión del hito «Tablero operativo» · 9 nov 2026'], [
    ['Asistentes', 'Dirección de la empresa social, soporte local (contraparte) y los cuatro integrantes'],
-   ['Estado', 'Avance 76,7 % contra 78,2 % (SPI 0,99); gasto US$ 14.380 (CPI 1,01); hito aceptado con 4 / 5'],
+   ['Estado', 'Avance 78,2 % (SPI 1,00); gasto US$ 14.672 (CPI 1,00); hito aceptado con 4 / 5'],
    ['Acuerdos', 'C-05 se difiere a una segunda fase y se retira la solicitud de techo de US$ 21.040. C-06 queda entregado sin tocar los estados del kit. Se mantiene la regla C-04 para los indicadores.'],
-   ['Pendientes', 'Recuperar los 2 días-actividad del camino C (holgura de 25 días) antes del 4 dic. Responsable: Skarlett.'],
+   ['Pendientes', 'Ninguno de alcance o cronograma. Se mantiene la regla C-04 y el seguimiento de la carga del técnico local de cara a la fase de tickets.'],
  ], 'Tabla 8. Acta de revisión de hito (ejemplo, escenario de cierre).', (18, 82)) +
  '<h2>2.6 Fichas de insumo de la lámina 1</h2>' +
  '<h3>Inventario, tickets y datos de hogares (Nicolás Barra) <span class="draft">BORRADOR · Nicolás revisa</span></h3>' +
@@ -166,7 +166,7 @@ chap('tecnica', '3', 'Documentación técnica y manual de usuario',
  '<h2>3.2 Pruebas y calidad</h2>' +
  UL(['**Definition of Done:** se muestra en el ambiente, cumple el criterio del paquete, Skarlett dejó evidencia de prueba y, si toca datos del hogar, respeta los roles.',
      '**Densidad de defectos:** defectos del periodo sobre líneas cambiadas por 1.000; meta de 5 o menos y cero bloqueantes abiertos al corte. Por corte: 3, 4, 2 y 1, sin bloqueantes abiertos.',
-     '**Prueba en terreno (4.4):** estimada con PERT (5 / 7 / 13 días, media 7,67, se planifican 8), porque depende de la señal y del técnico. Tomó 9 días; el día extra se cubrió con el 20 % de capacidad libre del S4.',
+     '**Prueba en terreno (4.4):** estimada con PERT (5 / 7 / 13 días, media 7,67, se planifican 8), porque depende de la señal y del técnico. Se ejecutó en los 8 días planificados.',
      '**Aceptación de hito:** puntaje de contraparte de al menos 4 / 5; si no se alcanza, se reabre el corte.']) +
  TABLE(['Prueba', 'Qué se verificó', 'Cuándo', 'Resultado'], [
    ['Estados del kit', 'Transiciones activo → en falla → activo y paso a baja; hogar y responsable siempre presentes', 'S1 y S2', 'Aprobada; integridad de kits 100 %'],
@@ -203,22 +203,22 @@ chap('tecnica', '3', 'Documentación técnica y manual de usuario',
 # ---------------------------------------------------------------- 4 resultados
 chap('resultados', '4', 'Resultados y métricas de cierre (lámina 2)',
  'La lámina 2 traduce las cifras de los cuatro integrantes a una infografía para dirección, soporte local y donantes. Cada cifra lleva su lectura y sale del Tablero-KPI, que es la fuente única.',
- FIG('2-Lamina-Cifras-de-cierre.png', 'Figura 2. Lámina 2. Cifras de cierre (Skarlett Tropan). Desde el 9 de noviembre, escenario de cierre supuesto (Anexo B).') +
+ FIG('2-Lamina-Cifras-de-cierre.png', 'Figura 2. Lámina 2. Cifras de cierre (Skarlett Tropan). Desde el 9 de noviembre, cifras conformes al plan (acuerdo del equipo, Anexo B).') +
  '<h2>4.1 Avance y costo por corte: valor ganado</h2>' +
  P('El Tablero-KPI de la Evaluación 2 define el valor planificado de cada corte como la base por el avance planificado en porcentaje entero. Con la misma regla sobre el avance real se obtiene el valor ganado, y el costo real sale del Excel financiero. Así, el SPI (EV / PV) mide si el trabajo va al ritmo del plan y el CPI (EV / AC), si el gasto se corresponde con el trabajo hecho (PMI, 2017).') +
- CURVA_S + TABLE(EVM_HEAD, EVM, 'Tabla 9. Valor ganado por corte (US$). El 19 oct es el corte real de la Evaluación 2; el resto, el escenario de cierre.', (10, 10, 10, 10, 10, 10, 9, 9, 11, 11), 'num') +
- UL(['**9 de noviembre.** Atraso de 2 días-actividad en el camino C (indicadores 5.1 y 5.2, holgura de 25 días). La causa fue la carga de Giannina, que llegó a 133,3 % en la fase del tablero, sumada a la priorización visual C-06, que entró en el mismo sprint. Se aplicó la regla C-04: parte de los indicadores pasó a Skarlett. El hito del tablero se aceptó en fecha con 4 / 5.',
-     '**4 de diciembre.** La prueba en terreno (4.4) tomó 9 días contra 8 planificados, dentro del rango PERT, y el día extra se cubrió con el 20 % de capacidad libre del S4, así que el hito no se movió. Quedaron 2 días-actividad no críticos: el formato final de la exportación (5.3) y la guía (7.1), que se completaron en la semana de cierre sin sumar trabajo nuevo.',
-     '**CPI de 1,01 no es ahorro.** En los dos cortes intermedios se gastó un poco menos de lo ganado porque parte del trabajo estaba corrida, no porque saliera más barato. Al completarlo, el costo volvió a la base: el EAC del 9 de noviembre (US$ 18.675) subestimaba el cierre, que fue de US$ 18.810.']) +
+ CURVA_S + TABLE(EVM_HEAD, EVM, 'Tabla 9. Valor ganado por corte (US$). El 19 oct es el corte real de la Evaluación 2; desde el 9 nov, cifras conformes al plan (acuerdo del equipo).', (10, 10, 10, 10, 10, 10, 9, 9, 11, 11), 'num') +
+ UL(['**9 de noviembre.** Avance 78,2 % y gasto US$ 14.672, iguales al plan (SPI y CPI 1,00). El hito del tablero se aceptó en fecha con 4 / 5. En el mismo sprint se aplicó la regla C-04 (parte de los indicadores pasó a Skarlett) y se entregó la priorización visual C-06, sin mover el hito.',
+     '**4 de diciembre.** Avance 97,7 % y gasto US$ 18.434, iguales al plan (SPI y CPI 1,00). La prueba en terreno (4.4) se ejecutó en los 8 días planificados (PERT 5 / 7 / 13). El hito se aceptó en fecha con 4 / 5.',
+     '**Lectura del valor ganado.** En los cuatro cortes PV, EV y AC coinciden, así que SPI y CPI son 1,00 y la desviación es 0 %. El gasto acompañó al trabajo hecho y nunca se adelantó. La contingencia no se usó.']) +
  '<h2>4.2 Cierre financiero (Ari Araya)</h2>' +
  TABLE(['Concepto', 'Al 19 oct', 'Plan al cierre', 'Real al cierre'], [
    ['Gasto ejecutado', 'US$ 10.346', 'US$ 18.810', 'US$ 18.810'],
    ['Techo vigente', 'US$ 20.700', 'US$ 20.700', 'US$ 20.700 (sin el aumento a 21.040)'],
-   ['Desviación frente al plan', '0 %', '≤ 10 %', '0 % (−2,0 % al 9 nov; −2,7 % al 4 dic)'],
+   ['Desviación frente al plan', '0 %', '≤ 10 %', '0 % en los cuatro cortes'],
    ['Contingencia usada', 'US$ 0 de US$ 1.890', 'Sin uso salvo acta', 'US$ 0; se libera al cierre'],
    ['Consumo de API y nube del canal', 'US$ 0 (tope US$ 120)', 'Depende de C-05', 'US$ 0 (C-05 diferido)'],
  ], 'Tabla 10. Cierre financiero.', (28, 20, 20, 32)) +
- QUOTE('El techo aprobado es US$ 20.700, con una base de US$ 18.810 y una contingencia de US$ 1.890. Cerramos con US$ 18.810, sin tocar la contingencia. En los cortes intermedios el gasto estuvo hasta 2,7 % bajo el plan, pero era trabajo corrido, no ahorro. La regla de detener el gasto no comprometido sobre 10 % nunca se activó. Por el canal de asistencia no declaramos un ahorro fijo: en la segunda fase primero se mide una línea base de consultas y después se compara con el gasto real de nube.', 'Lectura para dirección · Ari Araya · [BORRADOR · Ari revisa]') +
+ QUOTE('El techo aprobado es US$ 20.700, con una base de US$ 18.810 y una contingencia de US$ 1.890. Cerramos con US$ 18.810, sin tocar la contingencia. En cada corte el gasto fue igual al plan y la desviación quedó en 0 %, así que la regla de detener el gasto no comprometido sobre 10 % nunca se activó. Por el canal de asistencia no declaramos un ahorro fijo: en la segunda fase primero se mide una línea base de consultas y después se compara con el gasto real de nube.', 'Lectura para dirección · Ari Araya · [BORRADOR · Ari revisa]') +
  '<h2>4.3 Sprints, integridad de kits y C-05 (Nicolás Barra)</h2>' +
  TABLE(['Sprint', 'Incremento', 'Cumplimiento (meta ≥ 80 %)', 'Reapertura (meta < 20 %)'], SPRINTS,
        'Tabla 11. Cifras de desarrollo por sprint (Trello). Integridad de estados de kit: 100 % en cada corte.', (22, 44, 17, 17)) +
@@ -231,8 +231,8 @@ chap('resultados', '4', 'Resultados y métricas de cierre (lámina 2)',
  TABLE(['ID', 'Solicitud', 'Decisión y resultado', 'Estado final'], CAMBIOS, 'Tabla 13. Registro de cambios C-01 a C-06 al cierre.', (7, 25, 50, 18)) +
  QUOTE('En la Evaluación 1 comprometimos inventario, tablero, tickets y primer informe de impacto, con soporte principalmente humano. Eso es lo que entregamos. El registro dejó dentro la prioridad y nota en el ticket, la regla de capacidad y la priorización visual, y dejó fuera la fotografía, el segundo punto de acopio y el servicio externo. El canal de asistencia quedó para una segunda fase. La aplicación ciudadana, el monitoreo de flota con IA y el lago de datos completo siguen fuera.', 'Contraste de alcance · Nicolás Barra · [BORRADOR · Nicolás revisa]') +
  '<h2>4.6 Balance y áreas de éxito</h2>' +
- UL(['**Cuatro hitos en fecha.** Ningún corte se reabrió; los atrasos quedaron en tareas con holgura y se recuperaron dentro de la ventana.',
-     '**Gasto que nunca se adelantó al trabajo.** CPI de 1,00 o más en todos los cortes, cierre en la base y contingencia intacta.',
+ UL(['**Cuatro hitos en fecha.** Ningún corte se reabrió. Avance y gasto conformes al plan en cada corte.',
+     '**Gasto igual a la base.** CPI 1,00 en todos los cortes, desviación 0 % y contingencia intacta.',
      '**Cambios antes de construir.** Seis solicitudes pasaron por el registro; ninguna se construyó por fuera.',
      '**Calidad bajo el umbral.** Entre 1 y 4 defectos por 1.000 líneas y ningún bloqueante abierto en los cuatro cortes.']) +
  CALLOUT('Los márgenes más estrechos fueron la aceptación del primer hito, con 4 / 5, y la carga del técnico local, que el plan dejó en 144,7 % en la fase de tickets e informe. Una segunda fase debe partir por ahí.', 'note', 'Dónde estuvo el riesgo.'),
@@ -252,10 +252,10 @@ chap('retro', '5', 'Retrospectiva y lecciones aprendidas (lámina 3)',
  '<h2>5.2 Resultados de la retrospectiva <span class="draft">PROPUESTA · validar en la reunión</span></h2>' + P('Resultado simulado y plausible a partir de las cifras del cierre. El equipo lo valida, lo corrige o lo reemplaza en la reunión.') + '' +
  '<div class="two">' + '<div>' + '<h3>Fortalezas</h3>' + UL(['Evaluamos cada solicitud (C-01 a C-06) en alcance, tiempo, costo y calidad antes de construir.',
    'Reglas de control con umbral y acción escritos: 3 días de atraso, 10 % de desviación, puntaje 4 / 5, 5 defectos por 1.000 líneas.',
-   'Gasto que nunca se adelantó al trabajo: cierre en la base y contingencia intacta.', 'Cuatro hitos en fecha: los atrasos quedaron en tareas con holgura y se recuperaron.']) + '<h3>Debilidades</h3>' + UL([
+   'Gasto igual a la base en cada corte y contingencia intacta.', 'Cuatro hitos en fecha, con SPI y CPI de 1,00.']) + '<h3>Debilidades</h3>' + UL([
    'Medimos tarde la carga por rol: 133,3 %, 115,4 % y 144,7 % en tres fases.',
    'Una cifra con dos rótulos: la contingencia figuró como 12 % y es 10 %.',
-   'El primer hito se aceptó justo en el mínimo, con 4 / 5.', 'Leímos el CPI de 1,01 como ahorro cuando era trabajo corrido; faltó mirarlo junto con el SPI.']) + '</div><div>' + '<h3>Procedimientos a mejorar</h3>' + UL([
+   'El primer hito se aceptó justo en el mínimo, con 4 / 5.', 'La sincronización de Trello, Project Libre y Excel no quedó como paso fijo desde el primer sprint; se formalizó en el camino.']) + '</div><div>' + '<h3>Procedimientos a mejorar</h3>' + UL([
    'Matriz de carga por rol junto con la línea base, revisada antes de aceptar cada cambio.',
    'Sincronización de Trello, Project Libre y Excel como paso fijo del cierre de sprint.',
    'Ficha de cambio desde la primera conversación, para que nada llegue al backlog por fuera.']) + '</div></div>' +
@@ -320,10 +320,10 @@ chap('comunicacion', '7', 'Comunicación de resultados',
 
 # ---------------------------------------------------------------- 8 decisiones
 chap('decisiones', '8', 'Decisiones de cierre del equipo',
- 'Las cuatro decisiones que bloqueaban la lámina 2 quedaron tomadas. Como Kiran es un proyecto ficticio, se resolvieron con el escenario más coherente con la Evaluación 2 y con el material de Giannina, para que el equipo no se contradiga.',
+ 'Las cuatro decisiones que bloqueaban la lámina 2 las tomó el equipo: cierre informado al 9 de diciembre, cifras conformes al plan, canal de asistencia diferido a una segunda fase y formato mixto de las láminas.',
  TABLE(['Decisión', 'Opción elegida', 'Por qué'], [
    ['EQ-01 · Fecha de corte', 'Cierre el 9 de diciembre de 2026', 'Es el hito de cierre y traspaso de la línea base y la fecha que usa el material de Giannina.'],
-   ['EQ-02 · Cifras posteriores al 19 oct', 'Escenario de valor ganado con desvíos chicos y explicados', 'Usa la regla y los valores planificados del Tablero-KPI. Un cierre con SPI y CPI siempre en 1,00 no sería creíble; uno fuera de las reglas contradiría el control de la Evaluación 2.'],
+   ['EQ-02 · Cifras posteriores al 19 oct', 'Cifras conformes al plan en cada corte (SPI y CPI 1,00, desviación 0 %)', 'Acuerdo del equipo. Los valores son los planificados del Tablero-KPI de la Evaluación 2: 78,2 % y US$ 14.672 al 9 nov; 97,7 % y US$ 18.434 al 4 dic; 100 % y US$ 18.810 al 9 dic.'],
    ['EQ-03 · C-05 y techo', 'Diferido a una segunda fase; techo US$ 20.700', 'La Evaluación 2 condiciona C-05 a capacidad, hitos intactos y financiamiento. Al 9 nov no había 13–22 días-persona libres. Coincide con el material de Giannina.'],
    ['EQ-04 · Formato', 'Mixto: HTML proyectado y lámina 2 en papel kraft', 'La actividad 3.4.2 pide apoyo visual análogo y el deck HTML ya mantiene el sistema visual de la Evaluación 2.'],
  ], 'Tabla 19. Decisiones de cierre y su justificación.', (22, 30, 48)))
@@ -336,10 +336,10 @@ anexA = ''.join(
 chap('anexoA', 'A', 'Anexo A. Respuestas a las cuatro preguntas',
  'Respuestas de cada integrante, en primera persona. Las de Nicolás, Ari y Skarlett son borradores para que cada uno las revise y las diga con sus palabras; la de Giannina resume su propio guion.',
  anexA, [f'A.{k} {n}' for k, (n, r) in enumerate(TEAM, 1)])
-chap('anexoB', 'B', 'Anexo B. Supuestos del escenario de cierre',
- 'Kiran es un proyecto ficticio. Lo que el equipo informó en la Evaluación 2 llega hasta el corte del 19 de octubre de 2026; desde ahí, el cierre se arma con supuestos coherentes con esa línea base. Esta tabla explica cada supuesto y su fuente.',
- TABLE(['Supuesto', 'Valor adoptado', 'Fuente y razonamiento (Evaluación 2)'], SUPUESTOS, 'Tabla 20. Supuestos del escenario de cierre.', (19, 37, 44), 'brk') +
- P('**Coherencia con el material de Giannina.** Su guion y sus láminas dan el cierre el 9 de diciembre con 100 %, US$ 18.810, contingencia sin uso, cuatro hitos en fecha con puntaje de al menos 4 y C-05 diferido. El escenario respeta todo eso. La tabla 3 de su guion muestra, para el 9 de noviembre y el 4 de diciembre, los valores planificados de la línea base (78,2 % y 97,7 %); los valores reales del escenario están en la tabla de valor ganado de la sección 4.1.') +
+chap('anexoB', 'B', 'Anexo B. Acuerdos del equipo y supuestos del cierre',
+ 'Kiran es un proyecto ficticio. Lo que el equipo informó en la Evaluación 2 llega hasta el corte del 19 de octubre de 2026; Desde ahí, el cierre sigue el acuerdo del equipo: se informa al 9 de diciembre, las cifras van conformes al plan y el canal de asistencia queda diferido. Esta tabla distingue los acuerdos (EQ-01 a EQ-04) de los supuestos de apoyo, con su fuente.',
+ TABLE(['Acuerdo o supuesto', 'Valor adoptado', 'Fuente o acuerdo'], SUPUESTOS, 'Tabla 20. Acuerdos del equipo y supuestos del cierre.', (19, 37, 44), 'brk') +
+ P('**Coherencia con el material de Giannina.** Su guion y sus láminas dan el cierre el 9 de diciembre con 100 %, US$ 18.810, contingencia sin uso, cuatro hitos en fecha con puntaje de al menos 4 y C-05 diferido. Las cifras de cada corte coinciden con su tabla 3 (78,2 % y US$ 14.672 al 9 de noviembre; 97,7 % y US$ 18.434 al 4 de diciembre).') +
  '<h2>Lo que el equipo valida antes de presentar</h2>' +
  TABLE(['Marcador', 'Qué se valida', 'Quién', 'Dónde aparece'], VALIDAR, 'Tabla 21. Validaciones del equipo.', (20, 36, 18, 26)) +
  '<h2>Referencias</h2>' +
@@ -360,7 +360,7 @@ def cover():
       '<div class="sub">Integración, documentación técnica, resultados, retrospectiva y lecciones aprendidas del software de operación de un piloto de kits solares comunitarios.</div>'
       '<div class="team">' + ''.join(f'<div><b>{n}</b>{r}</div>' for n, r in TEAM) + '</div>'
       '<div class="meta">GPY1102 Gestión de Proyectos de Software · Sección 001-V · Jornada vespertina<br>Docente: Juan Bautista Sáez Fernández · Periodo del piloto: 14 sep – 9 dic 2026</div>'
-      '<div><span class="state">PROYECTO FICTICIO · CIERRE AL 9-DIC-2026 · ESCENARIO EN ANEXO B</span></div></div></section>')
+      '<div><span class="state">PROYECTO FICTICIO · CIERRE AL 9-DIC-2026 · CIFRAS CONFORMES AL PLAN · ACUERDO DEL EQUIPO</span></div></div></section>')
 
 def toc(pages):
     items = []
@@ -369,7 +369,7 @@ def toc(pages):
         if subs:
             items.append('<li class="sub"><span class="t">' + ' · '.join(x.split(' ', 1)[1] if x[0].isdigit() or x[:2] == 'A.' else x for x in subs) + '</span></li>')
     return '<section class="tocpage"><h1><span class="num">Índice</span>Contenido</h1><ul class="toc">' + ''.join(items) + '</ul>' + \
-      CALLOUT('Kiran es un proyecto ficticio: las cifras posteriores al 19 de octubre forman un escenario de cierre supuesto, explicado en el Anexo B. Las píldoras con borde punteado «BORRADOR» marcan textos en primera persona que su autor debe revisar, y «PROPUESTA», resultados de la retrospectiva que se validan en la reunión.', 'note', 'Cómo leer este documento.') + '</section>'
+      CALLOUT('Kiran es un proyecto ficticio: las cifras posteriores al 19 de octubre son el acuerdo del equipo (conformes al plan), explicado en el Anexo B. Las píldoras con borde punteado «BORRADOR» marcan textos en primera persona que su autor debe revisar, y «PROPUESTA», resultados de la retrospectiva que se validan en la reunión.', 'note', 'Cómo leer este documento.') + '</section>'
 
 def render(pages):
     body = cover() + toc(pages)

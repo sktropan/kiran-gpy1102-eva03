@@ -1,8 +1,9 @@
 """Piezas comunes de la entrega final de la Eva 3 (Kiran): estilos, marcadores y datos.
 Kiran es un proyecto ficticio del curso. Cifras reales del equipo: corte del 19-oct-2026 (Eva 2).
-Lo posterior es un ESCENARIO DE CIERRE SUPUESTO, coherente con la línea base de la Eva 2
-(ver SUPUESTOS y el Anexo B del documento). Textos en primera persona de otros integrantes
-van como [BORRADOR · nombre revisa]; la retrospectiva simulada como [PROPUESTA · ...]."""
+Desde el 9-nov, las cifras son el ACUERDO DEL EQUIPO: conformes al plan (SPI y CPI 1,00,
+desviación 0 %), cierre informado al 9-dic y C-05 diferido (ver SUPUESTOS y el Anexo B).
+Textos en primera persona de otros integrantes van como [BORRADOR · nombre revisa];
+la retrospectiva simulada como [PROPUESTA · ...]."""
 import re, html, pathlib, subprocess
 
 FUENTE = pathlib.Path(__file__).resolve().parent
@@ -157,16 +158,16 @@ BASE_19OCT = [
 ]
 HITOS = [
     ['Inventario validado', '19 oct 2026', '54,9 %', '54,9 %', 'US$ 10.346', 'Cumplido · 4 / 5'],
-    ['Tablero operativo', '9 nov 2026', '78,2 %', '76,7 %', 'US$ 14.380', 'Cumplido en fecha · 4 / 5'],
-    ['Tickets, pruebas y primer informe de impacto', '4 dic 2026', '97,7 %', '96,2 %', 'US$ 17.930', 'Cumplido en fecha · 4 / 5'],
+    ['Tablero operativo', '9 nov 2026', '78,2 %', '78,2 %', 'US$ 14.672', 'Cumplido en fecha · 4 / 5'],
+    ['Tickets, pruebas y primer informe de impacto', '4 dic 2026', '97,7 %', '97,7 %', 'US$ 18.434', 'Cumplido en fecha · 4 / 5'],
     ['Cierre y traspaso', '9 dic 2026', '100 %', '100 %', 'US$ 18.810', 'Cumplido · 5 / 5 · acta firmada'],
 ]
 # Valor ganado por corte. PV del Tablero-KPI (base × avance plan en % entero); EV con la misma regla sobre el avance real.
 EVM_HEAD = ['Corte', 'Avance plan', 'Avance real', 'PV (US$)', 'EV (US$)', 'AC (US$)', 'SV', 'CV', 'SPI', 'CPI']
 EVM = [
     ['19 oct', '54,9 %', '54,9 %', '10.346', '10.346', '10.346', '0', '0', '1,00', '1,00'],
-    ['9 nov', '78,2 %', '76,7 %', '14.672', '14.484', '14.380', '−188', '+104', '0,99', '1,01'],
-    ['4 dic', '97,7 %', '96,2 %', '18.434', '18.058', '17.930', '−376', '+128', '0,98', '1,01'],
+    ['9 nov', '78,2 %', '78,2 %', '14.672', '14.672', '14.672', '0', '0', '1,00', '1,00'],
+    ['4 dic', '97,7 %', '97,7 %', '18.434', '18.434', '18.434', '0', '0', '1,00', '1,00'],
     ['9 dic', '100 %', '100 %', '18.810', '18.810', '18.810', '0', '0', '1,00', '1,00'],
 ]
 SPRINTS = [  # cumplimiento (meta ≥ 80 %) y reapertura (meta < 20 %)
@@ -197,11 +198,11 @@ Q4 = ['¿Cómo se integrará el software en la organización y cómo se relacion
 RECUADROS = {
  'Giannina Guerrero': ('Dirigir y construir el tablero al mismo tiempo me dejó sobre mi capacidad en esa fase. En el próximo proyecto separo desde la línea base las horas de dirección y las de desarrollo, y reviso la carga por rol antes de aceptar un cambio.', None),
  'Nicolás Barra': ('Sostuve el inventario con 115,4 % de carga sin mover la ruta crítica, pero lo vimos cuando ya estaba encima. En el próximo proyecto estimo cada cambio técnico, como C-05, antes de que entre al backlog y reviso la carga del sprint antes de comprometer historias.', '[BORRADOR · Nicolás revisa]'),
- 'Ari Araya': ('Registrar el gasto cada quincena y tener escrita la regla de detención sobre 10 % nos dejó cerrar en la base, sin tocar la contingencia. Aprendí que un CPI sobre 1 con el trabajo atrasado no es ahorro. En el próximo proyecto fijo el tope de API y la lectura de consumo antes de habilitar cualquier servicio de nube.', '[BORRADOR · Ari revisa]'),
+ 'Ari Araya': ('Registrar el gasto cada quincena y tener escrita la regla de detención sobre 10 % nos dejó cerrar en la base, sin tocar la contingencia. Aprendí que el techo se protege antes de construir: diferir C-05 evitó pedir US$ 21.040 y la API cerró en US$ 0. En el próximo proyecto fijo el tope de API y la lectura de consumo antes de habilitar cualquier servicio de nube.', '[BORRADOR · Ari revisa]'),
  'Skarlett Tropan': ('Medir la calidad con un umbral fijo, 5 defectos por 1.000 líneas y cero bloqueantes, nos dejó cerrar cada corte con evidencia y no con opinión. En el próximo proyecto dejo la sincronización de Trello con el Excel como paso fijo de cada sprint y saco el informe de impacto de esa misma fuente.', '[BORRADOR · Skarlett revisa]'),
 }
 
-Q3_COMUN = 'Cerramos el 9 de diciembre de 2026 con el 100 % del plan y US$ 18.810 de gasto, igual a la base, sin usar la contingencia de US$ 1.890 y con el techo de US$ 20.700 sin cambios. Los cuatro hitos se cumplieron en fecha y ninguno se reabrió. En el camino hubo desvíos chicos y explicados: al 9 de noviembre íbamos en 76,7 % contra 78,2 % del plan (SPI 0,99) y al 4 de diciembre en 96,2 % contra 97,7 % (SPI 0,98), siempre en tareas con holgura.'
+Q3_COMUN = 'Cerramos el 9 de diciembre de 2026 con el 100 % del plan y US$ 18.810 de gasto, igual a la base, sin usar la contingencia de US$ 1.890 y con el techo de US$ 20.700 sin cambios. Los cuatro hitos se cumplieron en fecha y ninguno se reabrió. En cada corte el avance y el gasto fueron conformes al plan: 54,9 % y US$ 10.346 al 19 de octubre, 78,2 % y US$ 14.672 al 9 de noviembre, 97,7 % y US$ 18.434 al 4 de diciembre, y 100 % y US$ 18.810 al cierre. SPI y CPI quedaron en 1,00 y la desviación, en 0 %.'
 RESPUESTAS = {
  'Giannina Guerrero': [
   'Kiran se integra en tres planos que ya existían: el trabajo en terreno, las decisiones de la dirección y la gestión del proyecto. El técnico registra el estado del kit, el inventario alimenta el tablero, el tablero ordena los tickets y los tickets alimentan el informe de impacto. Project Libre, Trello y el Excel miran el mismo plan desde fechas, trabajo y gasto. **Ejemplo.** Un kit deja de cargar, el técnico lo marca en falla y Kiran abre el ticket desde ese kit.',
@@ -218,7 +219,7 @@ RESPUESTAS = {
  'Ari Araya': [
   'La infraestructura es la base de la lámina 1. Ambientes, despliegue y roles de acceso sostienen inventario, tablero, tickets e impacto. El consumo de nube se controla cada quincena en el Excel financiero, que conversa con Project Libre y Trello en cada hito. **Ejemplo.** Antes de habilitar un servicio, como el del canal de asistencia, se fija el tope de API (US$ 120) y se revisa la consola. Fuera de la ventana quedan el GPU dedicado, el lago de datos empresarial y un modelo propio.',
   'Lo que funcionó fue registrar el gasto cada quincena y tener la regla de detención sobre 10 % escrita antes de necesitarla. Lo que mejoraría es revisar la carga por rol junto con la línea base y validar los montos entre documentos antes de cada entrega, para no repetir lo del rótulo de la contingencia (12 % en lugar de 10 %).',
-  Q3_COMUN + ' En lo financiero, el CPI estuvo en 1,01 en los dos cortes intermedios, pero no era ahorro: era trabajo que se había corrido. Cuando se completó, el gasto volvió a la base. La API cerró en US$ 0, porque C-05 se difirió y el techo no subió a US$ 21.040.',
+  Q3_COMUN + ' En lo financiero, el gasto fue igual al plan en cada corte, el CPI quedó en 1,00 y la regla de detener el gasto no comprometido sobre 10 % nunca se activó. La API cerró en US$ 0, porque C-05 se difirió y el techo no subió a US$ 21.040.',
   'Mi rol fue infraestructura y nube: ambientes, accesos, despliegue y control del gasto. Llevé el Excel financiero, los topes de API y la lectura de consumo, y la estimación del costo variable de C-05 (US$ 200 a 340, estimación interna). Dejé dos ambientes en Google Cloud, pruebas y piloto, y el 9 de diciembre traspasé los accesos de administración a la dirección de la empresa social. Aprendí que un beneficio sin forma de medirlo no sirve para decidir; por eso no declaramos un ahorro fijo en dólares.',
  ],
  'Skarlett Tropan': [
@@ -231,19 +232,19 @@ RESPUESTAS = {
 BORR = {'Giannina Guerrero': '[RESUMEN · de su guion]', 'Nicolás Barra': '[BORRADOR · Nicolás revisa]',
         'Ari Araya': '[BORRADOR · Ari revisa]', 'Skarlett Tropan': '[BORRADOR · Skarlett revisa]'}
 
-# Supuestos del escenario de cierre (Kiran es un proyecto ficticio). Cada uno con su fuente en la Eva 2.
+# Acuerdos del equipo para el cierre (Kiran es un proyecto ficticio). EQ-01 a EQ-04 son acuerdos; el resto, supuestos de apoyo con fuente en la Eva 2.
 SUPUESTOS = [
-    ['S-01 · Fecha de cierre (EQ-01)', '9 de diciembre de 2026, con acta firmada ese día.', 'Hito «Cierre y traspaso, 5 al 9 dic» (informe Eva 2, §2.4) y material de Giannina.'],
-    ['S-02 · Regla del valor ganado', 'PV = base × avance planificado en % entero; EV = base × avance real con la misma regla; AC = gasto del Excel.', 'Nota de lectura del Tablero-KPI (Eva 2): «gasto planificado = base × avance planificado en porcentaje entero».'],
-    ['S-03 · Corte del 9 nov', 'Avance 76,7 % (102 de 133 días-actividad) contra 78,2 % del plan. EV US$ 14.484, AC US$ 14.380, SPI 0,99, CPI 1,01. Hito aceptado en fecha con 4 / 5.', 'Plan 78,2 % y US$ 14.672 del Tablero-KPI. El atraso de 2 días-actividad va en el camino C (indicadores 5.1–5.2, holgura 25 d), por la carga de Giannina (133,3 %) en la fase del tablero.'],
-    ['S-04 · Corte del 4 dic', 'Avance 96,2 % (128 de 133) contra 97,7 %. EV US$ 18.058, AC US$ 17.930, SPI 0,98, CPI 1,01. Hito aceptado en fecha con 4 / 5.', 'Plan 97,7 % y US$ 18.434. La prueba en terreno (4.4) tomó 9 días, dentro del PERT 5 / 7 / 13, y se cubrió con el 20 % de capacidad libre del sprint. Quedaron 2 días-actividad no críticos (formato final de la exportación 5.3 y la guía 7.1).'],
-    ['S-05 · Cierre del 9 dic', '100 %, AC US$ 18.810 igual a la base, SPI y CPI 1,00, desviación 0 %, contingencia sin uso, puntaje 5 / 5.', 'Base US$ 18.810 y techo US$ 20.700 (Eva 2, §3.3); cierre según el material de Giannina. El costo de la semana de cierre incluye los 4 puntos de avance pendientes y el taller.'],
+    ['S-01 · Fecha de cierre (EQ-01)', 'Cierre informado al 9 de diciembre de 2026, con acta firmada ese día.', 'Acuerdo del equipo. Coincide con el hito «Cierre y traspaso, 5 al 9 dic» (informe Eva 2, §2.4) y con el material de Giannina.'],
+    ['S-02 · Cifras posteriores al 19 oct (EQ-02)', 'Cifras conformes al plan en cada corte: avance y gasto iguales a lo planificado, SPI y CPI 1,00, desviación 0 %. PV = base × avance planificado en % entero; EV y AC coinciden con el PV.', 'Acuerdo del equipo. La regla de cálculo es la del Tablero-KPI (Eva 2): «gasto planificado = base × avance planificado en porcentaje entero».'],
+    ['S-03 · Corte del 9 nov', 'Avance 78,2 %, gasto US$ 14.672, SPI 1,00, CPI 1,00. Hito aceptado en fecha con 4 / 5.', 'Acuerdo del equipo. Valores planificados del Tablero-KPI (Eva 2) y de la tabla 3 del guion de Giannina.'],
+    ['S-04 · Corte del 4 dic', 'Avance 97,7 %, gasto US$ 18.434, SPI 1,00, CPI 1,00. Hito aceptado en fecha con 4 / 5. La prueba en terreno (4.4) se ejecutó en los 8 días planificados.', 'Acuerdo del equipo. Valores planificados del Tablero-KPI (Eva 2) y de la tabla 3 del guion de Giannina.'],
+    ['S-05 · Cierre del 9 dic', '100 %, gasto US$ 18.810 igual a la base, SPI y CPI 1,00, desviación 0 %, contingencia sin uso, puntaje 5 / 5.', 'Acuerdo del equipo. Base US$ 18.810 y techo US$ 20.700 (Eva 2, §3.3); coincide con el material de Giannina.'],
     ['S-06 · Calidad y sprints', 'Defectos 3, 4, 2 y 1 por 1.000 líneas, sin bloqueantes. Sprints 88, 81, 84 y 90 %. Reapertura 10, 17, 12 y 8 %. Integridad de kits 100 % en cada corte.', 'Metas del informe Eva 2, §2.5: ≤ 5 defectos y 0 bloqueantes, sprint ≥ 80 %, reapertura < 20 %, sin cierre de hito si falla la integridad.'],
-    ['S-07 · C-05 y techo (EQ-03)', 'Diferido a una segunda fase en la revisión del 9 nov. Techo vigente US$ 20.700; API US$ 0.', 'Regla de viabilidad Eva 2, §3.5: solo con capacidad, hitos intactos y financiamiento autorizado. Con S2 en 81 % y el técnico local planificado en 144,7 %, no había 13–22 días-persona.'],
+    ['S-07 · C-05 y techo (EQ-03)', 'Canal de asistencia (chatbot FAQ) diferido a una segunda fase en la revisión del 9 nov. Techo vigente US$ 20.700; API US$ 0.', 'Acuerdo del equipo. La Eva 2, §3.5, condiciona C-05 a capacidad, hitos intactos y financiamiento. Con S2 en 81 % y el técnico local planificado en 144,7 %, no había 13–22 días-persona.'],
     ['S-08 · Otros cambios', 'C-01b y C-06 implementados; C-04 aplicado en S2; C-02 fuera de ventana; C-03 rechazado.', 'Registro de cambios C-01 a C-06 (Eva 2, §2.2.2).'],
     ['S-09 · Capacitación y traspaso', 'Taller en tres sesiones (19 nov, 2 y 3 dic), guía breve entregada el 9 dic, accesos de administración traspasados a la dirección ese día.', 'Fechas del taller propuestas en la Eva 2 por la carga del técnico local.'],
     ['S-10 · Tecnología', 'Aplicación web en Google Cloud (ambientes de pruebas y piloto), con registro sin señal y sincronización por lotes.', 'Recursos técnicos (Eva 2, §3.4) e insumo de presupuesto de C-05 (Google Cloud).'],
-    ['S-11 · Formato de la reunión (EQ-04)', 'Mixto: tres láminas HTML proyectadas y la lámina 2 en papel kraft con tarjetas por hito.', 'Actividad 3.4.2 de la Unidad 3, que pide apoyo visual análogo.'],
+    ['S-11 · Formato de la reunión (EQ-04)', 'Mixto: tres láminas HTML proyectadas y la lámina 2 en papel kraft con tarjetas por hito.', 'Acuerdo del equipo. La actividad 3.4.2 de la Unidad 3 pide apoyo visual análogo.'],
     ['S-12 · Retrospectiva', 'Sesión de 45 minutos el 7 dic con estrella de mar, alimentada por las retrospectivas de sprint S1 a S4. Los resultados son una propuesta para validar en la reunión.', 'Actividad 3.2.2 de la Unidad 3.'],
     ['S-13 · Pruebas ejecutadas y actas de hito', 'Seis pruebas (estados, integración, registro sin señal, accesos, informe y aceptación), todas aprobadas en su sprint; acta del 9 nov con los acuerdos sobre C-05, C-06 y C-04.', 'Definition of Done, metas de calidad y reglas de aceptación del Tablero-KPI (Eva 2); fechas de los sprints de la capa Scrum (Eva 1).'],
     ['S-14 · Código y continuidad', 'Repositorio de la aplicación con frontend, backend, infra y docs; rama principal = piloto. Desde el 9 dic la dirección administra y el soporte local opera.', 'EDT 6.3 y 6.4 y frontera proyecto / operación del acta (Eva 1); ambientes de Ari (S-10).'],

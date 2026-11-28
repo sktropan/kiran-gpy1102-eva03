@@ -74,7 +74,7 @@ Niveles: **Logrado** (equivale a muy buen desempeño), **Parcial** (bueno o acep
 | Ítem | Criterio | Dónde | Nivel | Qué falta |
 |---|---|---|---|---|
 | EQ-01 | Fecha de corte escrita y todas las cifras al mismo corte | Cap. 8; Anexo B, S-01 | Logrado | — |
-| EQ-02 | Regla común para las cifras y Excel como fuente única | §4.1 y §4.4; Anexo B, S-02 a S-06 | Logrado | El Tablero-KPI de la Eva 2 no se recargó con el escenario (el doc es la fuente del escenario) |
+| EQ-02 | Regla común para las cifras y Excel como fuente única | §4.1 y §4.4; Anexo B, S-02 a S-06 | Logrado | El Tablero-KPI de la Eva 2 no se recargó con las cifras acordadas (el doc es la fuente del acuerdo) |
 | EQ-03 | C-05 aprobado, rechazado o diferido, con condiciones y efecto en el techo | §4.5, tabla 18; acta del 9-nov (tabla 8); S-07 | Logrado | — |
 | EQ-04 | Formato decidido y aplicado | Cap. 8; §7; S-11 | Logrado | — |
 | L2-05 | Infografía con hitos esperado vs. logrado, avance, gasto vs. techo, desviación, contingencia, puntajes, calidad, sprints, cambios y 2–3 áreas de éxito | Lámina 2 | Logrado | Sprints van en el doc (tabla 16) y como lectura breve en la lámina |
@@ -89,7 +89,7 @@ Niveles: **Logrado** (equivale a muy buen desempeño), **Parcial** (bueno o acep
 ## 4. Brechas cerradas en esta revisión
 
 1. **Estrategia y plan de acción de integración** (3.1.2-P3): nuevo §2.4 con tabla de acción, responsable, fecha y resultado.
-2. **Documentos de respaldo y acta de reunión** (3.1.2-P4): nuevo §2.5 con la lista de documentos y el acta de la revisión del hito del 9-nov, coherente con el escenario (C-05 diferido, C-06 entregado, C-04 vigente).
+2. **Documentos de respaldo y acta de reunión** (3.1.2-P4): nuevo §2.5 con la lista de documentos y el acta de la revisión del hito del 9-nov, coherente con el acuerdo del equipo (C-05 diferido, C-06 entregado, C-04 vigente).
 3. **Pruebas realizadas** (3.3.2-P3): tabla de pruebas ejecutadas con resultado, consistente con las metas y cifras de calidad.
 4. **Código fuente, despliegue y continuidad** (3.3.2-P3): nuevo §3.3 con la estructura del repositorio, despliegue con DoD, datos y quién mantiene desde el 9-dic.
 5. **Manual de usuario para no técnicos** (3.3.2-P4): §3.4 ahora incluye «Qué hacer si…».
@@ -98,7 +98,7 @@ Niveles: **Logrado** (equivale a muy buen desempeño), **Parcial** (bueno o acep
 8. **Diseño del apoyo analógico** (3.4.2-P3): tabla con las zonas del papel kraft.
 9. Supuestos nuevos **S-13** (pruebas y actas) y **S-14** (código y continuidad) en el Anexo B; S-12 menciona las retrospectivas de sprint. Tablas y figuras del documento se numeran solas.
 
-No se agregaron cifras nuevas: todo lo cuantitativo sale de `_comun.py` (Eva 2 al 19-oct + escenario ya acordado).
+No se agregaron cifras nuevas: todo lo cuantitativo sale de `_comun.py` (Eva 2 al 19-oct + acuerdo del equipo: cifras conformes al plan).
 
 ## 5. Lo que solo puede cerrar el equipo
 
@@ -106,7 +106,7 @@ No se agregaron cifras nuevas: todo lo cuantitativo sale de `_comun.py` (Eva 2 a
 - Revisar los **borradores** de Nicolás, Ari y Skarlett y **validar la retrospectiva propuesta** en la reunión.
 - **Ensayar** con cronómetro y preguntas cruzadas (fecha por confirmar).
 - Armar el **papel kraft** según la tabla 24.
-- Opcional para Giannina: su tabla 3 del guion usa los valores planificados del 9-nov y 4-dic; los reales del escenario son 76,7 % y 96,2 %.
+- Las cifras coinciden con la tabla 3 del guion de Giannina (78,2 % y US$ 14.672 al 9-nov; 97,7 % y US$ 18.434 al 4-dic).
 
 ## 6. Nota estimada
 
